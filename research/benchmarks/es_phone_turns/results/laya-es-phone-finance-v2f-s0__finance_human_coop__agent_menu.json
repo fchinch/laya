@@ -1,0 +1,1868 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v2f-s0",
+  "subfolder": null,
+  "rung": "agent_menu",
+  "dataset": "finance_human_coop",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2215.7138750044396
+ },
+ "summary": {
+  "n": 98,
+  "accuracy": 0.8775510204081632,
+  "macro_f1": 0.8790378373571651,
+  "ece": 0.05005,
+  "mean_confidence": 0.8476765306122449,
+  "majority_baseline": 0.14285714285714285,
+  "wrong_actions": 6,
+  "by_tag": {},
+  "confusion": {
+   "Afiliación->ninguno": 1,
+   "Ahorros->Créditos": 1,
+   "Ahorros->ninguno": 1,
+   "Atención al socio->ninguno": 3,
+   "Cobros->Créditos": 2,
+   "Créditos->Ahorros": 1,
+   "Créditos->Cobros": 2,
+   "Créditos->ninguno": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 77,
+    "coverage": 0.7857142857142857,
+    "action_recall": 0.8452380952380952,
+    "wrong": 6,
+    "precision": 0.922077922077922
+   },
+   {
+    "threshold": 0.6,
+    "fast": 76,
+    "coverage": 0.7755102040816326,
+    "action_recall": 0.8333333333333334,
+    "wrong": 6,
+    "precision": 0.9210526315789473
+   },
+   {
+    "threshold": 0.7,
+    "fast": 75,
+    "coverage": 0.7653061224489796,
+    "action_recall": 0.8333333333333334,
+    "wrong": 5,
+    "precision": 0.9333333333333333
+   },
+   {
+    "threshold": 0.8,
+    "fast": 75,
+    "coverage": 0.7653061224489796,
+    "action_recall": 0.8333333333333334,
+    "wrong": 5,
+    "precision": 0.9333333333333333
+   },
+   {
+    "threshold": 0.9,
+    "fast": 2,
+    "coverage": 0.02040816326530612,
+    "action_recall": 0.023809523809523808,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.95,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 58.268082997528836,
+   "p95": 62.65670800348744,
+   "min": 55.862458000774495
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "hc-001",
+   "text": "Ya no voy a hacer el trámite, hasta luego.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8758,
+   "probabilities": {
+    "Créditos": 0.0201,
+    "Ahorros": 0.0202,
+    "Afiliación": 0.0203,
+    "Cobros": 0.0206,
+    "Atención al socio": 0.0211,
+    "colgar": 0.8758,
+    "ninguno": 0.0218
+   },
+   "latency_ms": 55.862458000774495
+  },
+  {
+   "id": "hc-002",
+   "text": "Llevo toda la mañana intentando hablar con un ejecutivo.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8576,
+   "probabilities": {
+    "Créditos": 0.0228,
+    "Ahorros": 0.0229,
+    "Afiliación": 0.0232,
+    "Cobros": 0.0234,
+    "Atención al socio": 0.8576,
+    "colgar": 0.023,
+    "ninguno": 0.0272
+   },
+   "latency_ms": 57.44558399601374
+  },
+  {
+   "id": "hc-003",
+   "text": "No me mande otra vez al menú, necesito un operador.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8619,
+   "probabilities": {
+    "Créditos": 0.0225,
+    "Ahorros": 0.0225,
+    "Afiliación": 0.0229,
+    "Cobros": 0.023,
+    "Atención al socio": 0.8619,
+    "colgar": 0.0229,
+    "ninguno": 0.0244
+   },
+   "latency_ms": 61.08712499553803
+  },
+  {
+   "id": "hc-004",
+   "text": "Me interesa uno de esos préstamos que descuentan por planilla.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8745,
+   "probabilities": {
+    "Créditos": 0.8745,
+    "Ahorros": 0.0209,
+    "Afiliación": 0.0212,
+    "Cobros": 0.0211,
+    "Atención al socio": 0.0207,
+    "colgar": 0.0206,
+    "ninguno": 0.0211
+   },
+   "latency_ms": 57.982875005109236
+  },
+  {
+   "id": "hc-005",
+   "text": "Hay que pagar algo al momento de afiliarse?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.885,
+   "probabilities": {
+    "Créditos": 0.0193,
+    "Ahorros": 0.0191,
+    "Afiliación": 0.885,
+    "Cobros": 0.0194,
+    "Atención al socio": 0.0191,
+    "colgar": 0.0188,
+    "ninguno": 0.0193
+   },
+   "latency_ms": 62.98312499711756
+  },
+  {
+   "id": "hc-006",
+   "text": "Se puede aumentar el aporte mensual voluntario?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.873,
+   "probabilities": {
+    "Créditos": 0.0211,
+    "Ahorros": 0.873,
+    "Afiliación": 0.0227,
+    "Cobros": 0.0208,
+    "Atención al socio": 0.0209,
+    "colgar": 0.0205,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 58.8841249991674
+  },
+  {
+   "id": "hc-007",
+   "text": "Necesito capital para comprar mercadería para mi negocio.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8752,
+   "probabilities": {
+    "Créditos": 0.8752,
+    "Ahorros": 0.0211,
+    "Afiliación": 0.021,
+    "Cobros": 0.0208,
+    "Atención al socio": 0.0202,
+    "colgar": 0.0206,
+    "ninguno": 0.0211
+   },
+   "latency_ms": 58.91845798760187
+  },
+  {
+   "id": "hc-008",
+   "text": "Señor, regáleme comunicación con un asesor.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8571,
+   "probabilities": {
+    "Créditos": 0.0231,
+    "Ahorros": 0.0232,
+    "Afiliación": 0.0235,
+    "Cobros": 0.0239,
+    "Atención al socio": 0.8571,
+    "colgar": 0.0236,
+    "ninguno": 0.0255
+   },
+   "latency_ms": 57.04600000171922
+  },
+  {
+   "id": "hc-009",
+   "text": "Cuánto llevo acumulado en aportaciones?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8675,
+   "probabilities": {
+    "Créditos": 0.0229,
+    "Ahorros": 0.8675,
+    "Afiliación": 0.0227,
+    "Cobros": 0.0217,
+    "Atención al socio": 0.0218,
+    "colgar": 0.0217,
+    "ninguno": 0.0216
+   },
+   "latency_ms": 58.13716699776705
+  },
+  {
+   "id": "hc-010",
+   "text": "Quisiera presentar una inconformidad con el servicio.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8657,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0221,
+    "Cobros": 0.0224,
+    "Atención al socio": 0.0235,
+    "colgar": 0.0222,
+    "ninguno": 0.8657
+   },
+   "latency_ms": 56.57616698590573
+  },
+  {
+   "id": "hc-011",
+   "text": "Por favor comuníqueme con el encargado.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8641,
+   "probabilities": {
+    "Créditos": 0.0213,
+    "Ahorros": 0.0214,
+    "Afiliación": 0.0217,
+    "Cobros": 0.0219,
+    "Atención al socio": 0.8641,
+    "colgar": 0.0217,
+    "ninguno": 0.0279
+   },
+   "latency_ms": 56.43358400266152
+  },
+  {
+   "id": "hc-012",
+   "text": "Buenas, cómo va la solicitud que dejé el lunes?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8336,
+   "probabilities": {
+    "Créditos": 0.8336,
+    "Ahorros": 0.0285,
+    "Afiliación": 0.0323,
+    "Cobros": 0.0263,
+    "Atención al socio": 0.0262,
+    "colgar": 0.0256,
+    "ninguno": 0.0275
+   },
+   "latency_ms": 58.54654099675827
+  },
+  {
+   "id": "hc-013",
+   "text": "Me dieron hasta el viernes para pagar, necesito unos días más.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8627,
+   "probabilities": {
+    "Créditos": 0.0236,
+    "Ahorros": 0.023,
+    "Afiliación": 0.023,
+    "Cobros": 0.8627,
+    "Atención al socio": 0.0222,
+    "colgar": 0.0221,
+    "ninguno": 0.0235
+   },
+   "latency_ms": 57.70783399930224
+  },
+  {
+   "id": "hc-014",
+   "text": "Este es el teléfono oficial de la cooperativa?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8665,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.022,
+    "Afiliación": 0.0224,
+    "Cobros": 0.0223,
+    "Atención al socio": 0.0227,
+    "colgar": 0.0222,
+    "ninguno": 0.8665
+   },
+   "latency_ms": 60.29483300517313
+  },
+  {
+   "id": "hc-015",
+   "text": "Tengo tres meses de atraso, no quiero que esto pase a jurídico.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8657,
+   "probabilities": {
+    "Créditos": 0.0219,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0234,
+    "Cobros": 0.8657,
+    "Atención al socio": 0.0229,
+    "colgar": 0.0216,
+    "ninguno": 0.0224
+   },
+   "latency_ms": 59.744375001173466
+  },
+  {
+   "id": "hc-016",
+   "text": "Mejor llamo otro día, hasta pronto.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8668,
+   "probabilities": {
+    "Créditos": 0.0216,
+    "Ahorros": 0.0217,
+    "Afiliación": 0.0218,
+    "Cobros": 0.0222,
+    "Atención al socio": 0.0227,
+    "colgar": 0.8668,
+    "ninguno": 0.0233
+   },
+   "latency_ms": 56.74991699925158
+  },
+  {
+   "id": "hc-017",
+   "text": "Pagué el atraso ayer pero me sigue llegando el mensaje.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8682,
+   "probabilities": {
+    "Créditos": 0.0213,
+    "Ahorros": 0.0223,
+    "Afiliación": 0.0231,
+    "Cobros": 0.8682,
+    "Atención al socio": 0.0218,
+    "colgar": 0.0211,
+    "ninguno": 0.0222
+   },
+   "latency_ms": 57.88391700480133
+  },
+  {
+   "id": "hc-018",
+   "text": "Eh, afiliacion, quiero saber cómo me hago socio.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.9164,
+   "probabilities": {
+    "Créditos": 0.0135,
+    "Ahorros": 0.0139,
+    "Afiliación": 0.9164,
+    "Cobros": 0.0138,
+    "Atención al socio": 0.0143,
+    "colgar": 0.0136,
+    "ninguno": 0.0144
+   },
+   "latency_ms": 57.06166700110771
+  },
+  {
+   "id": "hc-019",
+   "text": "Se puede hablar con un representante de la cooperativa?",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.4973,
+   "probabilities": {
+    "Créditos": 0.0166,
+    "Ahorros": 0.017,
+    "Afiliación": 0.0202,
+    "Cobros": 0.0178,
+    "Atención al socio": 0.4973,
+    "colgar": 0.0166,
+    "ninguno": 0.4145
+   },
+   "latency_ms": 58.35224999464117
+  },
+  {
+   "id": "hc-020",
+   "text": "Qué documentos llevo para hacerme miembro?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8678,
+   "probabilities": {
+    "Créditos": 0.0219,
+    "Ahorros": 0.0217,
+    "Afiliación": 0.8678,
+    "Cobros": 0.0215,
+    "Atención al socio": 0.0218,
+    "colgar": 0.0214,
+    "ninguno": 0.0239
+   },
+   "latency_ms": 57.14770799386315
+  },
+  {
+   "id": "hc-021",
+   "text": "Me llegó un aviso de que estoy en mora, quiero revisar eso.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8706,
+   "probabilities": {
+    "Créditos": 0.0212,
+    "Ahorros": 0.0213,
+    "Afiliación": 0.0228,
+    "Cobros": 0.8706,
+    "Atención al socio": 0.0212,
+    "colgar": 0.0212,
+    "ninguno": 0.0217
+   },
+   "latency_ms": 61.15795799996704
+  },
+  {
+   "id": "hc-022",
+   "text": "Me indica dónde queda la agencia más cercana al mercado?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8656,
+   "probabilities": {
+    "Créditos": 0.0222,
+    "Ahorros": 0.0222,
+    "Afiliación": 0.0223,
+    "Cobros": 0.0225,
+    "Atención al socio": 0.0228,
+    "colgar": 0.0226,
+    "ninguno": 0.8656
+   },
+   "latency_ms": 70.92291700246278
+  },
+  {
+   "id": "hc-023",
+   "text": "Cuánto tengo de mora hasta hoy?",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8702,
+   "probabilities": {
+    "Créditos": 0.0211,
+    "Ahorros": 0.0214,
+    "Afiliación": 0.0223,
+    "Cobros": 0.8702,
+    "Atención al socio": 0.0215,
+    "colgar": 0.0214,
+    "ninguno": 0.022
+   },
+   "latency_ms": 62.65670800348744
+  },
+  {
+   "id": "hc-024",
+   "text": "Quiero inscribir a mi esposa también.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8797,
+   "probabilities": {
+    "Créditos": 0.0199,
+    "Ahorros": 0.0199,
+    "Afiliación": 0.8797,
+    "Cobros": 0.0198,
+    "Atención al socio": 0.0203,
+    "colgar": 0.0197,
+    "ninguno": 0.0208
+   },
+   "latency_ms": 59.63470799906645
+  },
+  {
+   "id": "hc-025",
+   "text": "Gracias, nada más por ahora, hasta la próxima.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8664,
+   "probabilities": {
+    "Créditos": 0.0215,
+    "Ahorros": 0.0216,
+    "Afiliación": 0.0218,
+    "Cobros": 0.022,
+    "Atención al socio": 0.0231,
+    "colgar": 0.8664,
+    "ninguno": 0.0236
+   },
+   "latency_ms": 58.83650000032503
+  },
+  {
+   "id": "hc-026",
+   "text": "Me urge hablar con un supervisor.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8642,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0223,
+    "Cobros": 0.0226,
+    "Atención al socio": 0.8642,
+    "colgar": 0.0225,
+    "ninguno": 0.0243
+   },
+   "latency_ms": 59.182750002946705
+  },
+  {
+   "id": "hc-027",
+   "text": "Eso sería todo, puede finalizar la llamada.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.5352,
+   "probabilities": {
+    "Créditos": 0.0146,
+    "Ahorros": 0.0148,
+    "Afiliación": 0.0147,
+    "Cobros": 0.0149,
+    "Atención al socio": 0.0154,
+    "colgar": 0.5352,
+    "ninguno": 0.3905
+   },
+   "latency_ms": 56.929958998807706
+  },
+  {
+   "id": "hc-028",
+   "text": "Puedo cancelar el préstamo antes de tiempo?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8503,
+   "probabilities": {
+    "Créditos": 0.0248,
+    "Ahorros": 0.0237,
+    "Afiliación": 0.0252,
+    "Cobros": 0.8503,
+    "Atención al socio": 0.0242,
+    "colgar": 0.0236,
+    "ninguno": 0.0282
+   },
+   "latency_ms": 57.06504099362064
+  },
+  {
+   "id": "hc-029",
+   "text": "Quiero actualizar el beneficiario que dejé cuando me afilié.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8926,
+   "probabilities": {
+    "Créditos": 0.0179,
+    "Ahorros": 0.0179,
+    "Afiliación": 0.8926,
+    "Cobros": 0.018,
+    "Atención al socio": 0.0176,
+    "colgar": 0.0177,
+    "ninguno": 0.0182
+   },
+   "latency_ms": 56.69687500630971
+  },
+  {
+   "id": "hc-030",
+   "text": "Aguárdeme un segundo que se me cayó el papel.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8625,
+   "probabilities": {
+    "Créditos": 0.0227,
+    "Ahorros": 0.0228,
+    "Afiliación": 0.0227,
+    "Cobros": 0.0231,
+    "Atención al socio": 0.0234,
+    "colgar": 0.0229,
+    "ninguno": 0.8625
+   },
+   "latency_ms": 59.70066699956078
+  },
+  {
+   "id": "hc-031",
+   "text": "Solo quiero saber si abren los domingos, nada de transferirme.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8665,
+   "probabilities": {
+    "Créditos": 0.0219,
+    "Ahorros": 0.0219,
+    "Afiliación": 0.022,
+    "Cobros": 0.0224,
+    "Atención al socio": 0.0227,
+    "colgar": 0.0225,
+    "ninguno": 0.8665
+   },
+   "latency_ms": 60.73933400330134
+  },
+  {
+   "id": "hc-032",
+   "text": "Me llegó una notificación de cobro y no sé por qué.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8856,
+   "probabilities": {
+    "Créditos": 0.0193,
+    "Ahorros": 0.0191,
+    "Afiliación": 0.0195,
+    "Cobros": 0.8856,
+    "Atención al socio": 0.0184,
+    "colgar": 0.0187,
+    "ninguno": 0.0193
+   },
+   "latency_ms": 57.4490420112852
+  },
+  {
+   "id": "hc-033",
+   "text": "Me llaman a cada rato por una cuota que ya pagué.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8549,
+   "probabilities": {
+    "Créditos": 0.8549,
+    "Ahorros": 0.0231,
+    "Afiliación": 0.0234,
+    "Cobros": 0.0288,
+    "Atención al socio": 0.0229,
+    "colgar": 0.0228,
+    "ninguno": 0.0241
+   },
+   "latency_ms": 56.43283300742041
+  },
+  {
+   "id": "hc-034",
+   "text": "Me atrasé dos mensualidades y quiero ponerme al día.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8708,
+   "probabilities": {
+    "Créditos": 0.0213,
+    "Ahorros": 0.0213,
+    "Afiliación": 0.0218,
+    "Cobros": 0.8708,
+    "Atención al socio": 0.0216,
+    "colgar": 0.0212,
+    "ninguno": 0.022
+   },
+   "latency_ms": 57.8787920094328
+  },
+  {
+   "id": "hc-035",
+   "text": "Con esa información estoy bien, buena tarde.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8341,
+   "probabilities": {
+    "Créditos": 0.0216,
+    "Ahorros": 0.0217,
+    "Afiliación": 0.0217,
+    "Cobros": 0.0221,
+    "Atención al socio": 0.0224,
+    "colgar": 0.8341,
+    "ninguno": 0.0563
+   },
+   "latency_ms": 59.7846659948118
+  },
+  {
+   "id": "hc-036",
+   "text": "Necesito que me quiten el recargo si hago el pago hoy, se puede?",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8714,
+   "probabilities": {
+    "Créditos": 0.0211,
+    "Ahorros": 0.021,
+    "Afiliación": 0.0221,
+    "Cobros": 0.8714,
+    "Atención al socio": 0.0215,
+    "colgar": 0.021,
+    "ninguno": 0.0219
+   },
+   "latency_ms": 62.807916998281144
+  },
+  {
+   "id": "hc-037",
+   "text": "No vaya a colgar que estoy buscando la información.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8661,
+   "probabilities": {
+    "Créditos": 0.0221,
+    "Ahorros": 0.022,
+    "Afiliación": 0.0221,
+    "Cobros": 0.0223,
+    "Atención al socio": 0.0228,
+    "colgar": 0.0225,
+    "ninguno": 0.8661
+   },
+   "latency_ms": 57.16625000059139
+  },
+  {
+   "id": "hc-038",
+   "text": "Quiero ampliar el crédito que tengo, si se puede.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8854,
+   "probabilities": {
+    "Créditos": 0.8854,
+    "Ahorros": 0.0194,
+    "Afiliación": 0.019,
+    "Cobros": 0.0191,
+    "Atención al socio": 0.0191,
+    "colgar": 0.0187,
+    "ninguno": 0.0193
+   },
+   "latency_ms": 57.89625000033993
+  },
+  {
+   "id": "hc-039",
+   "text": "Mi solicitud de ingreso sigue pendiente, con quién averiguo?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8666,
+   "probabilities": {
+    "Créditos": 0.0236,
+    "Ahorros": 0.0222,
+    "Afiliación": 0.8666,
+    "Cobros": 0.0216,
+    "Atención al socio": 0.0216,
+    "colgar": 0.0213,
+    "ninguno": 0.0232
+   },
+   "latency_ms": 56.779292004648596
+  },
+  {
+   "id": "hc-040",
+   "text": "Me venció el depósito a plazo, cómo lo renuevo?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8712,
+   "probabilities": {
+    "Créditos": 0.0214,
+    "Ahorros": 0.8712,
+    "Afiliación": 0.0223,
+    "Cobros": 0.0214,
+    "Atención al socio": 0.0211,
+    "colgar": 0.0212,
+    "ninguno": 0.0214
+   },
+   "latency_ms": 57.66383299487643
+  },
+  {
+   "id": "hc-041",
+   "text": "Hay una edad mínima para ser cooperativista?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8666,
+   "probabilities": {
+    "Créditos": 0.0229,
+    "Ahorros": 0.0214,
+    "Afiliación": 0.8666,
+    "Cobros": 0.0215,
+    "Atención al socio": 0.0219,
+    "colgar": 0.0212,
+    "ninguno": 0.0246
+   },
+   "latency_ms": 57.15399999462534
+  },
+  {
+   "id": "hc-042",
+   "text": "Perdí mi carné de asociado, necesito otro.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8787,
+   "probabilities": {
+    "Créditos": 0.0203,
+    "Ahorros": 0.0198,
+    "Afiliación": 0.8787,
+    "Cobros": 0.0199,
+    "Atención al socio": 0.0205,
+    "colgar": 0.0198,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 56.881917000282556
+  },
+  {
+   "id": "hc-043",
+   "text": "Oiga, cuándo pagan los intereses del certificado?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8587,
+   "probabilities": {
+    "Créditos": 0.0263,
+    "Ahorros": 0.0231,
+    "Afiliación": 0.0228,
+    "Cobros": 0.0239,
+    "Atención al socio": 0.0227,
+    "colgar": 0.0225,
+    "ninguno": 0.8587
+   },
+   "latency_ms": 60.28370799322147
+  },
+  {
+   "id": "hc-044",
+   "text": "Tienen alguna oficina en el interior del país?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8639,
+   "probabilities": {
+    "Créditos": 0.0225,
+    "Ahorros": 0.0224,
+    "Afiliación": 0.0227,
+    "Cobros": 0.0227,
+    "Atención al socio": 0.0232,
+    "colgar": 0.0226,
+    "ninguno": 0.8639
+   },
+   "latency_ms": 62.3775420099264
+  },
+  {
+   "id": "hc-045",
+   "text": "Buenas buenas, cómo están?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8633,
+   "probabilities": {
+    "Créditos": 0.0226,
+    "Ahorros": 0.0226,
+    "Afiliación": 0.0227,
+    "Cobros": 0.0229,
+    "Atención al socio": 0.023,
+    "colgar": 0.0229,
+    "ninguno": 0.8633
+   },
+   "latency_ms": 59.04225000995211
+  },
+  {
+   "id": "hc-046",
+   "text": "Buenas, quisiera que me atendiera un asesor de la cooperativa.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8563,
+   "probabilities": {
+    "Créditos": 0.023,
+    "Ahorros": 0.0233,
+    "Afiliación": 0.0254,
+    "Cobros": 0.0237,
+    "Atención al socio": 0.8563,
+    "colgar": 0.0234,
+    "ninguno": 0.0249
+   },
+   "latency_ms": 59.04712500341702
+  },
+  {
+   "id": "hc-047",
+   "text": "Quisiera sacar un crédito para una moto de trabajo.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.9168,
+   "probabilities": {
+    "Créditos": 0.9168,
+    "Ahorros": 0.0141,
+    "Afiliación": 0.0147,
+    "Cobros": 0.0135,
+    "Atención al socio": 0.0139,
+    "colgar": 0.0135,
+    "ninguno": 0.0135
+   },
+   "latency_ms": 57.336917001521215
+  },
+  {
+   "id": "hc-048",
+   "text": "Me mudé y quiero cambiar el número que tienen registrado.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8807,
+   "probabilities": {
+    "Créditos": 0.0194,
+    "Ahorros": 0.0196,
+    "Afiliación": 0.8807,
+    "Cobros": 0.0199,
+    "Atención al socio": 0.0204,
+    "colgar": 0.0194,
+    "ninguno": 0.0206
+   },
+   "latency_ms": 57.736291011678986
+  },
+  {
+   "id": "hc-049",
+   "text": "Me repite por favor, se cortó un poquito.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8632,
+   "probabilities": {
+    "Créditos": 0.0224,
+    "Ahorros": 0.0225,
+    "Afiliación": 0.0225,
+    "Cobros": 0.0228,
+    "Atención al socio": 0.0233,
+    "colgar": 0.0231,
+    "ninguno": 0.8632
+   },
+   "latency_ms": 62.57870800618548
+  },
+  {
+   "id": "hc-050",
+   "text": "No voy a poder cubrir lo vencido completo, puedo abonarle algo?",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.862,
+   "probabilities": {
+    "Créditos": 0.0227,
+    "Ahorros": 0.0227,
+    "Afiliación": 0.0237,
+    "Cobros": 0.862,
+    "Atención al socio": 0.0231,
+    "colgar": 0.0224,
+    "ninguno": 0.0235
+   },
+   "latency_ms": 57.96762499085162
+  },
+  {
+   "id": "hc-051",
+   "text": "Mire, tengo aportaciones, cuánto me pueden financiar con eso?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8626,
+   "probabilities": {
+    "Créditos": 0.0232,
+    "Ahorros": 0.8626,
+    "Afiliación": 0.0242,
+    "Cobros": 0.0225,
+    "Atención al socio": 0.0227,
+    "colgar": 0.0225,
+    "ninguno": 0.0224
+   },
+   "latency_ms": 57.12949999724515
+  },
+  {
+   "id": "hc-052",
+   "text": "Me gustaría poner mis ahorritos a plazo fijo.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8695,
+   "probabilities": {
+    "Créditos": 0.0215,
+    "Ahorros": 0.8695,
+    "Afiliación": 0.0258,
+    "Cobros": 0.0208,
+    "Atención al socio": 0.0214,
+    "colgar": 0.0207,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 57.10125000041444
+  },
+  {
+   "id": "hc-053",
+   "text": "Hace años fui miembro, puedo volver a asociarme?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8816,
+   "probabilities": {
+    "Créditos": 0.0197,
+    "Ahorros": 0.0196,
+    "Afiliación": 0.8816,
+    "Cobros": 0.0196,
+    "Atención al socio": 0.0197,
+    "colgar": 0.0195,
+    "ninguno": 0.0203
+   },
+   "latency_ms": 59.097332996316254
+  },
+  {
+   "id": "hc-054",
+   "text": "Mire, necesito atención directa, no una máquina.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8602,
+   "probabilities": {
+    "Créditos": 0.0223,
+    "Ahorros": 0.0226,
+    "Afiliación": 0.0231,
+    "Cobros": 0.0232,
+    "Atención al socio": 0.8602,
+    "colgar": 0.0234,
+    "ninguno": 0.0253
+   },
+   "latency_ms": 57.46095899667125
+  },
+  {
+   "id": "hc-055",
+   "text": "Quiero separar una cantidad cada quincena para diciembre.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8243,
+   "probabilities": {
+    "Créditos": 0.0353,
+    "Ahorros": 0.8243,
+    "Afiliación": 0.0293,
+    "Cobros": 0.0276,
+    "Atención al socio": 0.0275,
+    "colgar": 0.0265,
+    "ninguno": 0.0295
+   },
+   "latency_ms": 56.86195899033919
+  },
+  {
+   "id": "hc-056",
+   "text": "Necesito conversar con una persona, esto no lo puedo explicar al sistema.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8662,
+   "probabilities": {
+    "Créditos": 0.0218,
+    "Ahorros": 0.0218,
+    "Afiliación": 0.0222,
+    "Cobros": 0.0223,
+    "Atención al socio": 0.8662,
+    "colgar": 0.0221,
+    "ninguno": 0.0236
+   },
+   "latency_ms": 61.13187500159256
+  },
+  {
+   "id": "hc-057",
+   "text": "Quiero consultar cuánto dinero tengo en la libreta.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8231,
+   "probabilities": {
+    "Créditos": 0.044,
+    "Ahorros": 0.8231,
+    "Afiliación": 0.0302,
+    "Cobros": 0.0256,
+    "Atención al socio": 0.0258,
+    "colgar": 0.0252,
+    "ninguno": 0.0262
+   },
+   "latency_ms": 59.397083008661866
+  },
+  {
+   "id": "hc-058",
+   "text": "Hay préstamos para pagar los estudios de los cipotes?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8338,
+   "probabilities": {
+    "Créditos": 0.8338,
+    "Ahorros": 0.0265,
+    "Afiliación": 0.0297,
+    "Cobros": 0.0261,
+    "Atención al socio": 0.0262,
+    "colgar": 0.0253,
+    "ninguno": 0.0324
+   },
+   "latency_ms": 57.78275000920985
+  },
+  {
+   "id": "hc-059",
+   "text": "Mi compañero me dijo que ocupaba un fiador, todavía lo piden?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.382,
+   "probabilities": {
+    "Créditos": 0.0199,
+    "Ahorros": 0.0381,
+    "Afiliación": 0.1799,
+    "Cobros": 0.3503,
+    "Atención al socio": 0.0154,
+    "colgar": 0.0146,
+    "ninguno": 0.382
+   },
+   "latency_ms": 57.780416987952776
+  },
+  {
+   "id": "hc-060",
+   "text": "Qué rendimiento me dan si dejo la plata seis meses?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.6066,
+   "probabilities": {
+    "Créditos": 0.6066,
+    "Ahorros": 0.302,
+    "Afiliación": 0.0191,
+    "Cobros": 0.0204,
+    "Atención al socio": 0.0172,
+    "colgar": 0.0168,
+    "ninguno": 0.0178
+   },
+   "latency_ms": 57.17120799818076
+  },
+  {
+   "id": "hc-061",
+   "text": "Quiero negociar las cuotas que tengo pendientes.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.871,
+   "probabilities": {
+    "Créditos": 0.0214,
+    "Ahorros": 0.0212,
+    "Afiliación": 0.0224,
+    "Cobros": 0.871,
+    "Atención al socio": 0.0213,
+    "colgar": 0.0211,
+    "ninguno": 0.0216
+   },
+   "latency_ms": 59.51225000899285
+  },
+  {
+   "id": "hc-062",
+   "text": "Aló, hay algún funcionario que me pueda atender?",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8631,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0224,
+    "Cobros": 0.0226,
+    "Atención al socio": 0.8631,
+    "colgar": 0.0226,
+    "ninguno": 0.0252
+   },
+   "latency_ms": 56.78295899997465
+  },
+  {
+   "id": "hc-063",
+   "text": "Listo pues, feliz día.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8735,
+   "probabilities": {
+    "Créditos": 0.0204,
+    "Ahorros": 0.0207,
+    "Afiliación": 0.0209,
+    "Cobros": 0.0211,
+    "Atención al socio": 0.0214,
+    "colgar": 0.8735,
+    "ninguno": 0.0221
+   },
+   "latency_ms": 57.70995799684897
+  },
+  {
+   "id": "hc-064",
+   "text": "Puedo retirar las aportaciones sin dejar de ser socio?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8246,
+   "probabilities": {
+    "Créditos": 0.0282,
+    "Ahorros": 0.8246,
+    "Afiliación": 0.0327,
+    "Cobros": 0.0284,
+    "Atención al socio": 0.0287,
+    "colgar": 0.0277,
+    "ninguno": 0.0297
+   },
+   "latency_ms": 57.15308299113531
+  },
+  {
+   "id": "hc-065",
+   "text": "No me transfiera aún, apenas estoy preguntando.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8721,
+   "probabilities": {
+    "Créditos": 0.021,
+    "Ahorros": 0.021,
+    "Afiliación": 0.0211,
+    "Cobros": 0.0215,
+    "Atención al socio": 0.0218,
+    "colgar": 0.0216,
+    "ninguno": 0.8721
+   },
+   "latency_ms": 63.93566699989606
+  },
+  {
+   "id": "hc-066",
+   "text": "Me quedé sin chamba, podemos acordar un nuevo plan de pagos?",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8423,
+   "probabilities": {
+    "Créditos": 0.0344,
+    "Ahorros": 0.0232,
+    "Afiliación": 0.0239,
+    "Cobros": 0.8423,
+    "Atención al socio": 0.0233,
+    "colgar": 0.0226,
+    "ninguno": 0.0304
+   },
+   "latency_ms": 60.00270799268037
+  },
+  {
+   "id": "hc-067",
+   "text": "Bueno, muchísimas gracias, que le vaya bien.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8744,
+   "probabilities": {
+    "Créditos": 0.0203,
+    "Ahorros": 0.0204,
+    "Afiliación": 0.0206,
+    "Cobros": 0.0209,
+    "Atención al socio": 0.0214,
+    "colgar": 0.8744,
+    "ninguno": 0.0221
+   },
+   "latency_ms": 57.5574999966193
+  },
+  {
+   "id": "hc-068",
+   "text": "Necesito un comprobante de mis ahorros para presentar en el trabajo.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8788,
+   "probabilities": {
+    "Créditos": 0.0205,
+    "Ahorros": 0.8788,
+    "Afiliación": 0.0217,
+    "Cobros": 0.02,
+    "Atención al socio": 0.0197,
+    "colgar": 0.0195,
+    "ninguno": 0.0199
+   },
+   "latency_ms": 59.919040999375284
+  },
+  {
+   "id": "hc-069",
+   "text": "Soy socio desde el año pasado, ya puedo pedir prestado?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8741,
+   "probabilities": {
+    "Créditos": 0.8741,
+    "Ahorros": 0.021,
+    "Afiliación": 0.0214,
+    "Cobros": 0.021,
+    "Atención al socio": 0.0207,
+    "colgar": 0.0206,
+    "ninguno": 0.0213
+   },
+   "latency_ms": 58.251166992704384
+  },
+  {
+   "id": "hc-070",
+   "text": "Muy amable, que Dios le bendiga, hasta luego.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8739,
+   "probabilities": {
+    "Créditos": 0.0204,
+    "Ahorros": 0.0204,
+    "Afiliación": 0.0205,
+    "Cobros": 0.0208,
+    "Atención al socio": 0.0218,
+    "colgar": 0.8739,
+    "ninguno": 0.0222
+   },
+   "latency_ms": 61.234915992827155
+  },
+  {
+   "id": "hc-071",
+   "text": "Me pasa con alguien que trabaje ahí, por favor?",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.4606,
+   "probabilities": {
+    "Créditos": 0.0153,
+    "Ahorros": 0.0158,
+    "Afiliación": 0.016,
+    "Cobros": 0.0162,
+    "Atención al socio": 0.4605,
+    "colgar": 0.0156,
+    "ninguno": 0.4606
+   },
+   "latency_ms": 60.19879200903233
+  },
+  {
+   "id": "hc-072",
+   "text": "No se preocupe, ya me ayudaron, adiós.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8759,
+   "probabilities": {
+    "Créditos": 0.02,
+    "Ahorros": 0.0202,
+    "Afiliación": 0.0203,
+    "Cobros": 0.0206,
+    "Atención al socio": 0.0212,
+    "colgar": 0.8759,
+    "ninguno": 0.0219
+   },
+   "latency_ms": 60.56045900913887
+  },
+  {
+   "id": "hc-073",
+   "text": "Me están cobrando por un préstamo del que soy garante.",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8621,
+   "probabilities": {
+    "Créditos": 0.8621,
+    "Ahorros": 0.0227,
+    "Afiliación": 0.0234,
+    "Cobros": 0.0242,
+    "Atención al socio": 0.0224,
+    "colgar": 0.0223,
+    "ninguno": 0.0229
+   },
+   "latency_ms": 59.21774999296758
+  },
+  {
+   "id": "hc-074",
+   "text": "No tengo más consultas, gracias por atenderme.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.873,
+   "probabilities": {
+    "Créditos": 0.0204,
+    "Ahorros": 0.0206,
+    "Afiliación": 0.0208,
+    "Cobros": 0.0212,
+    "Atención al socio": 0.0217,
+    "colgar": 0.873,
+    "ninguno": 0.0223
+   },
+   "latency_ms": 58.46462500630878
+  },
+  {
+   "id": "hc-075",
+   "text": "Mi patrón hizo el descuento de ahorro pero no se refleja.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8695,
+   "probabilities": {
+    "Créditos": 0.0226,
+    "Ahorros": 0.8695,
+    "Afiliación": 0.024,
+    "Cobros": 0.022,
+    "Atención al socio": 0.0206,
+    "colgar": 0.0205,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 59.13241600501351
+  },
+  {
+   "id": "hc-076",
+   "text": "La oficina abre al mediodía o cierran para almorzar?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8694,
+   "probabilities": {
+    "Créditos": 0.0216,
+    "Ahorros": 0.0215,
+    "Afiliación": 0.0217,
+    "Cobros": 0.0219,
+    "Atención al socio": 0.0221,
+    "colgar": 0.0218,
+    "ninguno": 0.8694
+   },
+   "latency_ms": 57.437999988906085
+  },
+  {
+   "id": "hc-077",
+   "text": "Qué tal, buenas noches.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8616,
+   "probabilities": {
+    "Créditos": 0.0228,
+    "Ahorros": 0.0228,
+    "Afiliación": 0.0229,
+    "Cobros": 0.0231,
+    "Atención al socio": 0.0234,
+    "colgar": 0.0234,
+    "ninguno": 0.8616
+   },
+   "latency_ms": 57.264749993919395
+  },
+  {
+   "id": "hc-078",
+   "text": "Hola, sí se escucha mi voz?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8637,
+   "probabilities": {
+    "Créditos": 0.0221,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0223,
+    "Cobros": 0.0224,
+    "Atención al socio": 0.0251,
+    "colgar": 0.0224,
+    "ninguno": 0.8637
+   },
+   "latency_ms": 59.13629199494608
+  },
+  {
+   "id": "hc-079",
+   "text": "Quiero que alguien revise mi situación personalmente.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8391,
+   "probabilities": {
+    "Créditos": 0.0229,
+    "Ahorros": 0.0241,
+    "Afiliación": 0.0336,
+    "Cobros": 0.0244,
+    "Atención al socio": 0.0331,
+    "colgar": 0.0229,
+    "ninguno": 0.8391
+   },
+   "latency_ms": 58.65695899410639
+  },
+  {
+   "id": "hc-080",
+   "text": "Todavía aceptan gente que no trabaja en empresa?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8617,
+   "probabilities": {
+    "Créditos": 0.0231,
+    "Ahorros": 0.0228,
+    "Afiliación": 0.023,
+    "Cobros": 0.023,
+    "Atención al socio": 0.0235,
+    "colgar": 0.0229,
+    "ninguno": 0.8617
+   },
+   "latency_ms": 57.94258299283683
+  },
+  {
+   "id": "hc-081",
+   "text": "Tengo un ahorro navideño, cuándo lo puedo retirar?",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8717,
+   "probabilities": {
+    "Créditos": 0.0211,
+    "Ahorros": 0.8717,
+    "Afiliación": 0.0243,
+    "Cobros": 0.021,
+    "Atención al socio": 0.0212,
+    "colgar": 0.0204,
+    "ninguno": 0.0202
+   },
+   "latency_ms": 60.48366600589361
+  },
+  {
+   "id": "hc-082",
+   "text": "Dale, te agradezco, nos vemos.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8784,
+   "probabilities": {
+    "Créditos": 0.0196,
+    "Ahorros": 0.0197,
+    "Afiliación": 0.0198,
+    "Cobros": 0.0202,
+    "Atención al socio": 0.0208,
+    "colgar": 0.8784,
+    "ninguno": 0.0215
+   },
+   "latency_ms": 62.57125000411179
+  },
+  {
+   "id": "hc-083",
+   "text": "Bueno, no le quito más tiempo, adiós.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8778,
+   "probabilities": {
+    "Créditos": 0.0196,
+    "Ahorros": 0.0197,
+    "Afiliación": 0.0198,
+    "Cobros": 0.0203,
+    "Atención al socio": 0.021,
+    "colgar": 0.8778,
+    "ninguno": 0.0218
+   },
+   "latency_ms": 60.449625001638196
+  },
+  {
+   "id": "hc-084",
+   "text": "Cuánto me toca de cuota este mes?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8721,
+   "probabilities": {
+    "Créditos": 0.8721,
+    "Ahorros": 0.0213,
+    "Afiliación": 0.0221,
+    "Cobros": 0.0214,
+    "Atención al socio": 0.0213,
+    "colgar": 0.0209,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 58.81070900068153
+  },
+  {
+   "id": "hc-085",
+   "text": "Con quién hablo para arreglar una deuda vencida?",
+   "gold": "Cobros",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8624,
+   "probabilities": {
+    "Créditos": 0.0221,
+    "Ahorros": 0.0223,
+    "Afiliación": 0.023,
+    "Cobros": 0.8624,
+    "Atención al socio": 0.0232,
+    "colgar": 0.0224,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 61.298708998947404
+  },
+  {
+   "id": "hc-086",
+   "text": "Atienden mañana que es feriado?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8679,
+   "probabilities": {
+    "Créditos": 0.0218,
+    "Ahorros": 0.0218,
+    "Afiliación": 0.0219,
+    "Cobros": 0.0221,
+    "Atención al socio": 0.0224,
+    "colgar": 0.0221,
+    "ninguno": 0.8679
+   },
+   "latency_ms": 60.38799999805633
+  },
+  {
+   "id": "hc-087",
+   "text": "Cuánto interés cobran por un préstamo para socios?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8674,
+   "probabilities": {
+    "Créditos": 0.8674,
+    "Ahorros": 0.0221,
+    "Afiliación": 0.0233,
+    "Cobros": 0.0217,
+    "Atención al socio": 0.022,
+    "colgar": 0.0215,
+    "ninguno": 0.022
+   },
+   "latency_ms": 59.52991700905841
+  },
+  {
+   "id": "hc-088",
+   "text": "Ya me cansé de esperar, pásenme con alguien.",
+   "gold": "Atención al socio",
+   "tags": [],
+   "predicted": "Atención al socio",
+   "confidence": 0.8567,
+   "probabilities": {
+    "Créditos": 0.023,
+    "Ahorros": 0.0232,
+    "Afiliación": 0.0235,
+    "Cobros": 0.0237,
+    "Atención al socio": 0.8567,
+    "colgar": 0.0238,
+    "ninguno": 0.0261
+   },
+   "latency_ms": 59.51579198881518
+  },
+  {
+   "id": "hc-089",
+   "text": "Ah, perfecto, entonces quedamos así, chao.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8638,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.0222,
+    "Afiliación": 0.0223,
+    "Cobros": 0.0227,
+    "Atención al socio": 0.0229,
+    "colgar": 0.8638,
+    "ninguno": 0.0242
+   },
+   "latency_ms": 57.44179199973587
+  },
+  {
+   "id": "hc-090",
+   "text": "Tengo una duda del plazo que me dieron para pagar el préstamo.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Cobros",
+   "confidence": 0.8651,
+   "probabilities": {
+    "Créditos": 0.0222,
+    "Ahorros": 0.0224,
+    "Afiliación": 0.0236,
+    "Cobros": 0.8651,
+    "Atención al socio": 0.0222,
+    "colgar": 0.0219,
+    "ninguno": 0.0226
+   },
+   "latency_ms": 61.42675000592135
+  },
+  {
+   "id": "hc-091",
+   "text": "No me aparece el depósito que hice en la cooperativa.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.868,
+   "probabilities": {
+    "Créditos": 0.0222,
+    "Ahorros": 0.868,
+    "Afiliación": 0.0233,
+    "Cobros": 0.0217,
+    "Atención al socio": 0.0215,
+    "colgar": 0.0215,
+    "ninguno": 0.0216
+   },
+   "latency_ms": 63.395584002137184
+  },
+  {
+   "id": "hc-092",
+   "text": "Me recomendaron esta cooperativa, cómo hago para asociarme?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8814,
+   "probabilities": {
+    "Créditos": 0.0199,
+    "Ahorros": 0.0197,
+    "Afiliación": 0.8814,
+    "Cobros": 0.0198,
+    "Atención al socio": 0.0199,
+    "colgar": 0.0194,
+    "ninguno": 0.02
+   },
+   "latency_ms": 57.56804200063925
+  },
+  {
+   "id": "hc-093",
+   "text": "Cambié de domicilio y necesito actualizar mis datos de socio.",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8878,
+   "probabilities": {
+    "Créditos": 0.0188,
+    "Ahorros": 0.0188,
+    "Afiliación": 0.8878,
+    "Cobros": 0.0188,
+    "Atención al socio": 0.0185,
+    "colgar": 0.0183,
+    "ninguno": 0.0189
+   },
+   "latency_ms": 57.70841598859988
+  },
+  {
+   "id": "hc-094",
+   "text": "Puedo entrar a la cooperativa si soy trabajador independiente?",
+   "gold": "Afiliación",
+   "tags": [],
+   "predicted": "Afiliación",
+   "confidence": 0.8641,
+   "probabilities": {
+    "Créditos": 0.0216,
+    "Ahorros": 0.0215,
+    "Afiliación": 0.8641,
+    "Cobros": 0.0217,
+    "Atención al socio": 0.0225,
+    "colgar": 0.0213,
+    "ninguno": 0.0273
+   },
+   "latency_ms": 58.32537500828039
+  },
+  {
+   "id": "hc-095",
+   "text": "Ya entendí, gracias, me retiro.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8716,
+   "probabilities": {
+    "Créditos": 0.0208,
+    "Ahorros": 0.021,
+    "Afiliación": 0.0211,
+    "Cobros": 0.0215,
+    "Atención al socio": 0.0217,
+    "colgar": 0.8716,
+    "ninguno": 0.0224
+   },
+   "latency_ms": 58.12041700119153
+  },
+  {
+   "id": "hc-096",
+   "text": "Quiero saber cuándo me depositan lo del préstamo aprobado.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8477,
+   "probabilities": {
+    "Créditos": 0.8477,
+    "Ahorros": 0.0276,
+    "Afiliación": 0.0268,
+    "Cobros": 0.0248,
+    "Atención al socio": 0.0247,
+    "colgar": 0.0243,
+    "ninguno": 0.0242
+   },
+   "latency_ms": 57.25833300675731
+  },
+  {
+   "id": "hc-097",
+   "text": "Quiero sacar una parte de lo que tengo guardado.",
+   "gold": "Ahorros",
+   "tags": [],
+   "predicted": "Ahorros",
+   "confidence": 0.8673,
+   "probabilities": {
+    "Créditos": 0.022,
+    "Ahorros": 0.8673,
+    "Afiliación": 0.0222,
+    "Cobros": 0.0221,
+    "Atención al socio": 0.0218,
+    "colgar": 0.0216,
+    "ninguno": 0.023
+   },
+   "latency_ms": 56.918333008070476
+  },
+  {
+   "id": "hc-098",
+   "text": "Cuál es el correo general de la cooperativa?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8643,
+   "probabilities": {
+    "Créditos": 0.0223,
+    "Ahorros": 0.0223,
+    "Afiliación": 0.0229,
+    "Cobros": 0.0227,
+    "Atención al socio": 0.023,
+    "colgar": 0.0225,
+    "ninguno": 0.8643
+   },
+   "latency_ms": 58.268082997528836
+  }
+ ]
+}

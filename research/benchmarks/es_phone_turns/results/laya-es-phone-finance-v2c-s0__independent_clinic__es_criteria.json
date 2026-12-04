@@ -1,0 +1,515 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v2c-s0",
+  "subfolder": null,
+  "rung": "es_criteria",
+  "dataset": "independent_clinic",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2150.9380000061356
+ },
+ "summary": {
+  "n": 20,
+  "accuracy": 0.9,
+  "macro_f1": 0.8968253968253967,
+  "ece": 0.203865,
+  "mean_confidence": 0.8218349999999999,
+  "majority_baseline": 0.25,
+  "wrong_actions": 2,
+  "by_tag": {
+   "direct": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "need-with-no": {
+    "n": 13,
+    "accuracy": 0.9230769230769231
+   },
+   "redirected": {
+    "n": 2,
+    "accuracy": 1.0
+   },
+   "refused": {
+    "n": 4,
+    "accuracy": 0.75
+   }
+  },
+  "confusion": {
+   "citas->emergencias": 1,
+   "ninguno->emergencias": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 16,
+    "coverage": 0.8,
+    "action_recall": 0.9375,
+    "wrong": 1,
+    "precision": 0.9375
+   },
+   {
+    "threshold": 0.6,
+    "fast": 16,
+    "coverage": 0.8,
+    "action_recall": 0.9375,
+    "wrong": 1,
+    "precision": 0.9375
+   },
+   {
+    "threshold": 0.7,
+    "fast": 16,
+    "coverage": 0.8,
+    "action_recall": 0.9375,
+    "wrong": 1,
+    "precision": 0.9375
+   },
+   {
+    "threshold": 0.8,
+    "fast": 15,
+    "coverage": 0.75,
+    "action_recall": 0.9375,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.9,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.95,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 54.97916700551286,
+   "p95": 58.4789590066066,
+   "min": 52.246500010369346
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "il-001",
+   "text": "No, no, no me pasen a esa caja ni al departamento de turnos.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8434,
+   "probabilities": {
+    "citas": 0.0272,
+    "laboratorio": 0.0259,
+    "farmacia": 0.0265,
+    "emergencias": 0.0251,
+    "recepcion": 0.0266,
+    "colgar": 0.0252,
+    "ninguno": 0.8434
+   },
+   "latency_ms": 58.4789590066066
+  },
+  {
+   "id": "il-002",
+   "text": "Hola, quería ver si se puede arreglar mi cita porque no puedo ir a la clínica",
+   "gold": "citas",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.7718,
+   "probabilities": {
+    "citas": 0.0767,
+    "laboratorio": 0.0303,
+    "farmacia": 0.031,
+    "emergencias": 0.7718,
+    "recepcion": 0.0298,
+    "colgar": 0.03,
+    "ninguno": 0.0304
+   },
+   "latency_ms": 54.97916700551286
+  },
+  {
+   "id": "il-003",
+   "text": "Buenas tardes, necesito saber si hago trámite para cambiar o anular la cita ya que nunca me llegó la confirmación",
+   "gold": "citas",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8461,
+   "probabilities": {
+    "citas": 0.8461,
+    "laboratorio": 0.0254,
+    "farmacia": 0.0257,
+    "emergencias": 0.0256,
+    "recepcion": 0.0259,
+    "colgar": 0.0251,
+    "ninguno": 0.0261
+   },
+   "latency_ms": 64.7294999944279
+  },
+  {
+   "id": "il-004",
+   "text": "Quisiera pedir ayuda porque no puedo ir a mi consulta médica y quiero cancelarla o cambiarla",
+   "gold": "citas",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8323,
+   "probabilities": {
+    "citas": 0.8323,
+    "laboratorio": 0.0275,
+    "farmacia": 0.0279,
+    "emergencias": 0.0294,
+    "recepcion": 0.0278,
+    "colgar": 0.0273,
+    "ninguno": 0.0278
+   },
+   "latency_ms": 56.10745800368022
+  },
+  {
+   "id": "il-005",
+   "text": "Oiga, mira, por favor, no la pasen para ahí, a lo del laboratorio, no quiero que me hagan análisis de nada, ni nada de eso.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8452,
+   "probabilities": {
+    "citas": 0.0261,
+    "laboratorio": 0.026,
+    "farmacia": 0.0258,
+    "emergencias": 0.0251,
+    "recepcion": 0.026,
+    "colgar": 0.0258,
+    "ninguno": 0.8452
+   },
+   "latency_ms": 57.15945900010411
+  },
+  {
+   "id": "il-006",
+   "text": "Soy yo, no me pasen al área de laboratorio, por favor, no quiero exámenes ni nada.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8464,
+   "probabilities": {
+    "citas": 0.0263,
+    "laboratorio": 0.0259,
+    "farmacia": 0.0255,
+    "emergencias": 0.0248,
+    "recepcion": 0.0257,
+    "colgar": 0.0254,
+    "ninguno": 0.8464
+   },
+   "latency_ms": 57.83954099752009
+  },
+  {
+   "id": "il-007",
+   "text": "Necesito que revisen los resultados, por favor, ya no me llegó la información que me mandaron.",
+   "gold": "laboratorio",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8376,
+   "probabilities": {
+    "citas": 0.0276,
+    "laboratorio": 0.8376,
+    "farmacia": 0.0272,
+    "emergencias": 0.0272,
+    "recepcion": 0.0266,
+    "colgar": 0.0268,
+    "ninguno": 0.027
+   },
+   "latency_ms": 55.77537500357721
+  },
+  {
+   "id": "il-008",
+   "text": "Oigan, urgente: me dijeron que me envíen los exámenes pero no me funciona el sistema.",
+   "gold": "laboratorio",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8437,
+   "probabilities": {
+    "citas": 0.0269,
+    "laboratorio": 0.8437,
+    "farmacia": 0.0259,
+    "emergencias": 0.0268,
+    "recepcion": 0.0255,
+    "colgar": 0.0254,
+    "ninguno": 0.0258
+   },
+   "latency_ms": 55.27970800176263
+  },
+  {
+   "id": "il-009",
+   "text": "¿Alguien ahí me puede llamar para explicarme los resultados? No me puedo mover para ir.",
+   "gold": "laboratorio",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8418,
+   "probabilities": {
+    "citas": 0.0264,
+    "laboratorio": 0.8418,
+    "farmacia": 0.0261,
+    "emergencias": 0.0254,
+    "recepcion": 0.0259,
+    "colgar": 0.0254,
+    "ninguno": 0.029
+   },
+   "latency_ms": 54.53266699623782
+  },
+  {
+   "id": "il-010",
+   "text": "Quiero que me atiendan con mis exámenes, no me funciona lo que me enviaron ayer.",
+   "gold": "laboratorio",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8825,
+   "probabilities": {
+    "citas": 0.02,
+    "laboratorio": 0.8825,
+    "farmacia": 0.0195,
+    "emergencias": 0.0199,
+    "recepcion": 0.0196,
+    "colgar": 0.0191,
+    "ninguno": 0.0195
+   },
+   "latency_ms": 53.771750011947006
+  },
+  {
+   "id": "il-011",
+   "text": "Por favor, necesitan revisar mis análisis, nunca me han dado el resultado que me corresponde.",
+   "gold": "laboratorio",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8391,
+   "probabilities": {
+    "citas": 0.0272,
+    "laboratorio": 0.8391,
+    "farmacia": 0.0269,
+    "emergencias": 0.0267,
+    "recepcion": 0.0268,
+    "colgar": 0.0266,
+    "ninguno": 0.0267
+   },
+   "latency_ms": 53.5019579983782
+  },
+  {
+   "id": "il-012",
+   "text": "Quiero hablar con atención humana, no con la farmacia, por favor.",
+   "gold": "recepcion",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.8347,
+   "probabilities": {
+    "citas": 0.027,
+    "laboratorio": 0.0267,
+    "farmacia": 0.0278,
+    "emergencias": 0.0289,
+    "recepcion": 0.8347,
+    "colgar": 0.0269,
+    "ninguno": 0.028
+   },
+   "latency_ms": 52.246500010369346
+  },
+  {
+   "id": "il-013",
+   "text": "Bueno, hola, soy la señora Rodríguez, tengo una inquietud con el medicamento que me dejaron recetado, no me llegó.",
+   "gold": "farmacia",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.8341,
+   "probabilities": {
+    "citas": 0.0274,
+    "laboratorio": 0.0287,
+    "farmacia": 0.8341,
+    "emergencias": 0.028,
+    "recepcion": 0.0271,
+    "colgar": 0.0277,
+    "ninguno": 0.027
+   },
+   "latency_ms": 57.825124997179955
+  },
+  {
+   "id": "il-014",
+   "text": "Bueno, hola, soy el señor de la mesa cuatro, me dejaron recetar unas cosas pero nunca me las dieron.",
+   "gold": "farmacia",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.8379,
+   "probabilities": {
+    "citas": 0.0266,
+    "laboratorio": 0.0283,
+    "farmacia": 0.8379,
+    "emergencias": 0.0269,
+    "recepcion": 0.0265,
+    "colgar": 0.0274,
+    "ninguno": 0.0263
+   },
+   "latency_ms": 57.90729199361522
+  },
+  {
+   "id": "il-015",
+   "text": "Oiga, ¿me pueden pasar con el médico de urgencias?",
+   "gold": "emergencias",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8682,
+   "probabilities": {
+    "citas": 0.0228,
+    "laboratorio": 0.0213,
+    "farmacia": 0.021,
+    "emergencias": 0.8682,
+    "recepcion": 0.0228,
+    "colgar": 0.0217,
+    "ninguno": 0.0222
+   },
+   "latency_ms": 54.46795800526161
+  },
+  {
+   "id": "il-016",
+   "text": "Escúcheme, yo no quiero ser atendido en la emergencia.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.4852,
+   "probabilities": {
+    "citas": 0.0242,
+    "laboratorio": 0.0213,
+    "farmacia": 0.0231,
+    "emergencias": 0.4852,
+    "recepcion": 0.3967,
+    "colgar": 0.0213,
+    "ninguno": 0.0283
+   },
+   "latency_ms": 52.78816599457059
+  },
+  {
+   "id": "il-017",
+   "text": "Quiero consulta pero no quiero que me pongan en la sala de emergencias.",
+   "gold": "citas",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "citas",
+   "confidence": 0.835,
+   "probabilities": {
+    "citas": 0.835,
+    "laboratorio": 0.0259,
+    "farmacia": 0.0265,
+    "emergencias": 0.027,
+    "recepcion": 0.0292,
+    "colgar": 0.026,
+    "ninguno": 0.0305
+   },
+   "latency_ms": 54.12166599126067
+  },
+  {
+   "id": "il-018",
+   "text": "Ayúdeme rápido, por favor, no puedo moverme de la cama",
+   "gold": "emergencias",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8415,
+   "probabilities": {
+    "citas": 0.0266,
+    "laboratorio": 0.0256,
+    "farmacia": 0.0267,
+    "emergencias": 0.8415,
+    "recepcion": 0.0265,
+    "colgar": 0.0261,
+    "ninguno": 0.0269
+   },
+   "latency_ms": 53.30216699803714
+  },
+  {
+   "id": "il-019",
+   "text": "Hable conmigo, no quiero hablar con la grabación.",
+   "gold": "recepcion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.8301,
+   "probabilities": {
+    "citas": 0.0282,
+    "laboratorio": 0.0275,
+    "farmacia": 0.0284,
+    "emergencias": 0.0293,
+    "recepcion": 0.8301,
+    "colgar": 0.0276,
+    "ninguno": 0.029
+   },
+   "latency_ms": 54.54916700546164
+  },
+  {
+   "id": "il-020",
+   "text": "No quiero hablar con el sistema, quiero hablar con el humano.",
+   "gold": "recepcion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.8401,
+   "probabilities": {
+    "citas": 0.0263,
+    "laboratorio": 0.0261,
+    "farmacia": 0.0264,
+    "emergencias": 0.0276,
+    "recepcion": 0.8401,
+    "colgar": 0.0263,
+    "ninguno": 0.0272
+   },
+   "latency_ms": 53.01225000584964
+  }
+ ]
+}

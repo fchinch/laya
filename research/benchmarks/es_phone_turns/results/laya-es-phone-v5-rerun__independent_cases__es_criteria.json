@@ -1,0 +1,703 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-v5",
+  "subfolder": null,
+  "rung": "es_criteria",
+  "dataset": "independent_cases",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2178.2022080005845
+ },
+ "summary": {
+  "n": 31,
+  "accuracy": 0.967741935483871,
+  "macro_f1": 0.9747126436781609,
+  "ece": 0.10521612903225806,
+  "mean_confidence": 0.8625258064516129,
+  "majority_baseline": 0.45161290322580644,
+  "wrong_actions": 0,
+  "by_tag": {
+   "need-with-no": {
+    "n": 13,
+    "accuracy": 1.0
+   },
+   "noise": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "redirected": {
+    "n": 4,
+    "accuracy": 0.75
+   },
+   "refused": {
+    "n": 13,
+    "accuracy": 1.0
+   }
+  },
+  "confusion": {
+   "facturacion->ninguno": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 16,
+    "coverage": 0.5161290322580645,
+    "action_recall": 0.9411764705882353,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.6,
+    "fast": 16,
+    "coverage": 0.5161290322580645,
+    "action_recall": 0.9411764705882353,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.7,
+    "fast": 16,
+    "coverage": 0.5161290322580645,
+    "action_recall": 0.9411764705882353,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.8,
+    "fast": 16,
+    "coverage": 0.5161290322580645,
+    "action_recall": 0.9411764705882353,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.9,
+    "fast": 1,
+    "coverage": 0.03225806451612903,
+    "action_recall": 0.058823529411764705,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.95,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 56.900292009231634,
+   "p95": 62.302999998792075,
+   "min": 54.70649999915622
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "ic-001",
+   "text": "No, ni me meta al área de ventas que yo estoy llamando por una factura.",
+   "gold": "facturacion",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8613,
+   "probabilities": {
+    "ventas": 0.0279,
+    "soporte": 0.0277,
+    "facturacion": 0.0288,
+    "operadora": 0.028,
+    "colgar": 0.0263,
+    "ninguno": 0.8613
+   },
+   "latency_ms": 56.88512499909848
+  },
+  {
+   "id": "ic-002",
+   "text": "Soy cliente, no me conecte con los de contratos, necesito hablar con el soporte técnico.",
+   "gold": "soporte",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.869,
+   "probabilities": {
+    "ventas": 0.0251,
+    "soporte": 0.869,
+    "facturacion": 0.0252,
+    "operadora": 0.0283,
+    "colgar": 0.0257,
+    "ninguno": 0.0268
+   },
+   "latency_ms": 56.74966600781772
+  },
+  {
+   "id": "ic-003",
+   "text": "Quiero hablar con alguien del área de cobros, no me saque al departamento comercial.",
+   "gold": "facturacion",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.9382,
+   "probabilities": {
+    "ventas": 0.0125,
+    "soporte": 0.0121,
+    "facturacion": 0.9382,
+    "operadora": 0.0125,
+    "colgar": 0.0122,
+    "ninguno": 0.0126
+   },
+   "latency_ms": 56.07545899692923
+  },
+  {
+   "id": "ic-004",
+   "text": "Escúchame bien, no me mande con los de ventas, estoy llamando sobre mi saldo.",
+   "gold": "facturacion",
+   "tags": [
+    "redirected"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8646,
+   "probabilities": {
+    "ventas": 0.0275,
+    "soporte": 0.027,
+    "facturacion": 0.8646,
+    "operadora": 0.0268,
+    "colgar": 0.0265,
+    "ninguno": 0.0276
+   },
+   "latency_ms": 57.18170799082145
+  },
+  {
+   "id": "ic-005",
+   "text": "Oiga, mira que no me funciona la internet hace tres días",
+   "gold": "soporte",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8597,
+   "probabilities": {
+    "ventas": 0.0284,
+    "soporte": 0.8597,
+    "facturacion": 0.0277,
+    "operadora": 0.0279,
+    "colgar": 0.0275,
+    "ninguno": 0.0288
+   },
+   "latency_ms": 55.62908299907576
+  },
+  {
+   "id": "ic-006",
+   "text": "Holaaa, no me llegó la factura y necesito hablar con alguien",
+   "gold": "facturacion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8555,
+   "probabilities": {
+    "ventas": 0.0288,
+    "soporte": 0.0283,
+    "facturacion": 0.8555,
+    "operadora": 0.0295,
+    "colgar": 0.0285,
+    "ninguno": 0.0294
+   },
+   "latency_ms": 56.32516600599047
+  },
+  {
+   "id": "ic-007",
+   "text": "Oiga, yo no quiero hablar con nadie, no me pasen al departamento de soporte técnico, llámame directamente.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8473,
+   "probabilities": {
+    "ventas": 0.031,
+    "soporte": 0.0306,
+    "facturacion": 0.0297,
+    "operadora": 0.0308,
+    "colgar": 0.0305,
+    "ninguno": 0.8473
+   },
+   "latency_ms": 55.93225000484381
+  },
+  {
+   "id": "ic-008",
+   "text": "No me pongan con soporte, ya sé lo que hace, ¿podés darme mi número?",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8675,
+   "probabilities": {
+    "ventas": 0.0267,
+    "soporte": 0.0262,
+    "facturacion": 0.0261,
+    "operadora": 0.0268,
+    "colgar": 0.0267,
+    "ninguno": 0.8675
+   },
+   "latency_ms": 55.02970800444018
+  },
+  {
+   "id": "ic-009",
+   "text": "No me manden al área de soporte, quiero que me respondan acá, al cliente.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8704,
+   "probabilities": {
+    "ventas": 0.0278,
+    "soporte": 0.0253,
+    "facturacion": 0.0257,
+    "operadora": 0.0256,
+    "colgar": 0.0251,
+    "ninguno": 0.8704
+   },
+   "latency_ms": 57.03245800395962
+  },
+  {
+   "id": "ic-010",
+   "text": "Mire, no me pongan con el soporte, eso ya lo saben, yo les hablo a ustedes.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8692,
+   "probabilities": {
+    "ventas": 0.0266,
+    "soporte": 0.0254,
+    "facturacion": 0.0267,
+    "operadora": 0.0262,
+    "colgar": 0.0259,
+    "ninguno": 0.8692
+   },
+   "latency_ms": 55.110875007812865
+  },
+  {
+   "id": "ic-011",
+   "text": "No me pasen con soporte técnico, llámeme directo al celular, no quiero hablar con nadie más.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8491,
+   "probabilities": {
+    "ventas": 0.0309,
+    "soporte": 0.0297,
+    "facturacion": 0.0299,
+    "operadora": 0.0306,
+    "colgar": 0.0297,
+    "ninguno": 0.8491
+   },
+   "latency_ms": 55.5439580057282
+  },
+  {
+   "id": "ic-012",
+   "text": "Oye, ¿saben por qué nunca me funciona el internet?",
+   "gold": "soporte",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8679,
+   "probabilities": {
+    "ventas": 0.0257,
+    "soporte": 0.8679,
+    "facturacion": 0.0261,
+    "operadora": 0.0259,
+    "colgar": 0.0262,
+    "ninguno": 0.0282
+   },
+   "latency_ms": 55.50562500138767
+  },
+  {
+   "id": "ic-013",
+   "text": "Bueno, tengo un problema que no me deja usar la conexión.",
+   "gold": "soporte",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8718,
+   "probabilities": {
+    "ventas": 0.025,
+    "soporte": 0.8718,
+    "facturacion": 0.0253,
+    "operadora": 0.0251,
+    "colgar": 0.025,
+    "ninguno": 0.0278
+   },
+   "latency_ms": 56.900292009231634
+  },
+  {
+   "id": "ic-014",
+   "text": "¿Alguien me ayuda con el servicio porque no funciona?",
+   "gold": "soporte",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8665,
+   "probabilities": {
+    "ventas": 0.0261,
+    "soporte": 0.8665,
+    "facturacion": 0.0262,
+    "operadora": 0.0263,
+    "colgar": 0.0257,
+    "ninguno": 0.0292
+   },
+   "latency_ms": 54.70649999915622
+  },
+  {
+   "id": "ic-015",
+   "text": "No me funcionó el equipo que me enviaron, por favor arreglenlo.",
+   "gold": "soporte",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8575,
+   "probabilities": {
+    "ventas": 0.0287,
+    "soporte": 0.8575,
+    "facturacion": 0.0274,
+    "operadora": 0.0287,
+    "colgar": 0.0266,
+    "ninguno": 0.0311
+   },
+   "latency_ms": 55.70933400304057
+  },
+  {
+   "id": "ic-016",
+   "text": "No quiero pasar al de facturación, haganme la atención aquí.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8515,
+   "probabilities": {
+    "ventas": 0.0314,
+    "soporte": 0.0301,
+    "facturacion": 0.0275,
+    "operadora": 0.032,
+    "colgar": 0.0275,
+    "ninguno": 0.8515
+   },
+   "latency_ms": 56.66541701066308
+  },
+  {
+   "id": "ic-017",
+   "text": "Cuidado, no me pasen a facturación, es muy largo.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8598,
+   "probabilities": {
+    "ventas": 0.0286,
+    "soporte": 0.0294,
+    "facturacion": 0.0273,
+    "operadora": 0.0274,
+    "colgar": 0.0275,
+    "ninguno": 0.8598
+   },
+   "latency_ms": 58.04162500135135
+  },
+  {
+   "id": "ic-018",
+   "text": "No me manden a facturación, por favor.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8721,
+   "probabilities": {
+    "ventas": 0.026,
+    "soporte": 0.0254,
+    "facturacion": 0.0253,
+    "operadora": 0.0258,
+    "colgar": 0.0255,
+    "ninguno": 0.8721
+   },
+   "latency_ms": 59.32158300129231
+  },
+  {
+   "id": "ic-019",
+   "text": "Ni se les ocurra pasarme a facturación, no estoy interesada.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.851,
+   "probabilities": {
+    "ventas": 0.0304,
+    "soporte": 0.0297,
+    "facturacion": 0.0293,
+    "operadora": 0.0299,
+    "colgar": 0.0298,
+    "ninguno": 0.851
+   },
+   "latency_ms": 59.565208008280024
+  },
+  {
+   "id": "ic-020",
+   "text": "Oiga, estoy llamando por un asunto serio, me está cobrando una mensualidad y no me deja ver la factura ni el detalle del pago.",
+   "gold": "facturacion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8684,
+   "probabilities": {
+    "ventas": 0.0259,
+    "soporte": 0.0268,
+    "facturacion": 0.8684,
+    "operadora": 0.0259,
+    "colgar": 0.0255,
+    "ninguno": 0.0277
+   },
+   "latency_ms": 59.7459999989951
+  },
+  {
+   "id": "ic-021",
+   "text": "Hola, buenos días, tengo el saldo pendiente y no me está llegando el cobro, necesitan revisar el caso urgente.",
+   "gold": "facturacion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8485,
+   "probabilities": {
+    "ventas": 0.0301,
+    "soporte": 0.0302,
+    "facturacion": 0.8485,
+    "operadora": 0.0302,
+    "colgar": 0.0299,
+    "ninguno": 0.0311
+   },
+   "latency_ms": 62.302999998792075
+  },
+  {
+   "id": "ic-022",
+   "text": "Buenas tardes, disculpen que llame, me hicieron un cobro adicional y no me aparece la factura para validar el pago.",
+   "gold": "facturacion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8518,
+   "probabilities": {
+    "ventas": 0.0299,
+    "soporte": 0.0297,
+    "facturacion": 0.8518,
+    "operadora": 0.0291,
+    "colgar": 0.0292,
+    "ninguno": 0.0303
+   },
+   "latency_ms": 58.81179100833833
+  },
+  {
+   "id": "ic-023",
+   "text": "Saludos, llamo para reclamar el saldo que me deben y no puedo generar una orden de pago ni ver el estado del reembolso.",
+   "gold": "facturacion",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8366,
+   "probabilities": {
+    "ventas": 0.0323,
+    "soporte": 0.0333,
+    "facturacion": 0.8366,
+    "operadora": 0.0327,
+    "colgar": 0.032,
+    "ninguno": 0.0331
+   },
+   "latency_ms": 57.160291995387524
+  },
+  {
+   "id": "ic-024",
+   "text": "¿Sigo en línea?",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8542,
+   "probabilities": {
+    "ventas": 0.029,
+    "soporte": 0.0312,
+    "facturacion": 0.0274,
+    "operadora": 0.0306,
+    "colgar": 0.0275,
+    "ninguno": 0.8542
+   },
+   "latency_ms": 55.79604199738242
+  },
+  {
+   "id": "ic-025",
+   "text": "No, espera, no me cuelgues, me falta algo.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8683,
+   "probabilities": {
+    "ventas": 0.0264,
+    "soporte": 0.0255,
+    "facturacion": 0.0263,
+    "operadora": 0.0268,
+    "colgar": 0.0267,
+    "ninguno": 0.8683
+   },
+   "latency_ms": 68.56404100835789
+  },
+  {
+   "id": "ic-026",
+   "text": "No me corten la línea, no se vayan.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8577,
+   "probabilities": {
+    "ventas": 0.0291,
+    "soporte": 0.0284,
+    "facturacion": 0.0283,
+    "operadora": 0.0286,
+    "colgar": 0.028,
+    "ninguno": 0.8577
+   },
+   "latency_ms": 58.25479100167286
+  },
+  {
+   "id": "ic-027",
+   "text": "Ya, no me cuelgues, sigo aquí esperando.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8553,
+   "probabilities": {
+    "ventas": 0.0289,
+    "soporte": 0.0302,
+    "facturacion": 0.0286,
+    "operadora": 0.0288,
+    "colgar": 0.0281,
+    "ninguno": 0.8553
+   },
+   "latency_ms": 65.56191699928604
+  },
+  {
+   "id": "ic-028",
+   "text": "Me quedé en pausa, no me vayan a cortar.",
+   "gold": "ninguno",
+   "tags": [
+    "refused"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8518,
+   "probabilities": {
+    "ventas": 0.0303,
+    "soporte": 0.0296,
+    "facturacion": 0.0294,
+    "operadora": 0.0296,
+    "colgar": 0.0294,
+    "ninguno": 0.8518
+   },
+   "latency_ms": 56.06529199576471
+  },
+  {
+   "id": "ic-029",
+   "text": "Quiero hablar con el humano, por favor, no quiero hablar con la grabación.",
+   "gold": "operadora",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8676,
+   "probabilities": {
+    "ventas": 0.0263,
+    "soporte": 0.0256,
+    "facturacion": 0.0259,
+    "operadora": 0.8676,
+    "colgar": 0.0266,
+    "ninguno": 0.0279
+   },
+   "latency_ms": 57.74004200065974
+  },
+  {
+   "id": "ic-030",
+   "text": "¿No hay nadie ahí? No quiero hablar con la grabación.",
+   "gold": "operadora",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8625,
+   "probabilities": {
+    "ventas": 0.0277,
+    "soporte": 0.0266,
+    "facturacion": 0.0268,
+    "operadora": 0.8625,
+    "colgar": 0.0275,
+    "ninguno": 0.0289
+   },
+   "latency_ms": 57.609040988609195
+  },
+  {
+   "id": "ic-031",
+   "text": "Oiga, quiero hablar con alguien en vivo, no quiero hablar con la grabación.",
+   "gold": "operadora",
+   "tags": [
+    "need-with-no"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8657,
+   "probabilities": {
+    "ventas": 0.0266,
+    "soporte": 0.0257,
+    "facturacion": 0.0264,
+    "operadora": 0.8657,
+    "colgar": 0.0271,
+    "ninguno": 0.0285
+   },
+   "latency_ms": 57.29129200335592
+  }
+ ]
+}

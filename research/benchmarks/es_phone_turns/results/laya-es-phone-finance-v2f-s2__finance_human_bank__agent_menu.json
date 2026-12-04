@@ -1,0 +1,1851 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v2f-s2",
+  "subfolder": null,
+  "rung": "agent_menu",
+  "dataset": "finance_human_bank",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2137.8945000033127
+ },
+ "summary": {
+  "n": 97,
+  "accuracy": 0.8247422680412371,
+  "macro_f1": 0.830477313235934,
+  "ece": 0.037513402061855605,
+  "mean_confidence": 0.834579381443299,
+  "majority_baseline": 0.14432989690721648,
+  "wrong_actions": 7,
+  "by_tag": {},
+  "confusion": {
+   "Banca en línea->Servicio al cliente": 2,
+   "Banca en línea->Tarjetas": 1,
+   "Banca en línea->ninguno": 1,
+   "Créditos->ninguno": 2,
+   "Cuentas->Créditos": 3,
+   "Servicio al cliente->ninguno": 3,
+   "Tarjetas->Cuentas": 1,
+   "Tarjetas->ninguno": 2,
+   "colgar->ninguno": 2
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 74,
+    "coverage": 0.7628865979381443,
+    "action_recall": 0.7976190476190477,
+    "wrong": 7,
+    "precision": 0.9054054054054054
+   },
+   {
+    "threshold": 0.6,
+    "fast": 74,
+    "coverage": 0.7628865979381443,
+    "action_recall": 0.7976190476190477,
+    "wrong": 7,
+    "precision": 0.9054054054054054
+   },
+   {
+    "threshold": 0.7,
+    "fast": 73,
+    "coverage": 0.7525773195876289,
+    "action_recall": 0.7857142857142857,
+    "wrong": 7,
+    "precision": 0.9041095890410958
+   },
+   {
+    "threshold": 0.8,
+    "fast": 69,
+    "coverage": 0.711340206185567,
+    "action_recall": 0.7619047619047619,
+    "wrong": 5,
+    "precision": 0.927536231884058
+   },
+   {
+    "threshold": 0.9,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.95,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 64.0795000072103,
+   "p95": 70.50524999795016,
+   "min": 59.112208007718436
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "hb-001",
+   "text": "Bueno, era nada más, hasta luego.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8557,
+   "probabilities": {
+    "Créditos": 0.0236,
+    "Cuentas": 0.0235,
+    "Tarjetas": 0.0234,
+    "Banca en línea": 0.0233,
+    "Servicio al cliente": 0.0248,
+    "colgar": 0.8557,
+    "ninguno": 0.0258
+   },
+   "latency_ms": 64.4817080028588
+  },
+  {
+   "id": "hb-002",
+   "text": "No quiero seguir hablando con la grabación.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8482,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.0241,
+    "Tarjetas": 0.0245,
+    "Banca en línea": 0.0245,
+    "Servicio al cliente": 0.8482,
+    "colgar": 0.0259,
+    "ninguno": 0.0282
+   },
+   "latency_ms": 70.50524999795016
+  },
+  {
+   "id": "hb-003",
+   "text": "Mire, esto prefiero explicárselo a una persona.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8536,
+   "probabilities": {
+    "Créditos": 0.0241,
+    "Cuentas": 0.0236,
+    "Tarjetas": 0.0238,
+    "Banca en línea": 0.0236,
+    "Servicio al cliente": 0.8536,
+    "colgar": 0.0249,
+    "ninguno": 0.0264
+   },
+   "latency_ms": 69.5771250029793
+  },
+  {
+   "id": "hb-004",
+   "text": "Necesito unos pesitos para arreglar el techo, cómo le hago?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.7267,
+   "probabilities": {
+    "Créditos": 0.7267,
+    "Cuentas": 0.022,
+    "Tarjetas": 0.023,
+    "Banca en línea": 0.0219,
+    "Servicio al cliente": 0.0245,
+    "colgar": 0.0226,
+    "ninguno": 0.1594
+   },
+   "latency_ms": 67.55420799890999
+  },
+  {
+   "id": "hb-005",
+   "text": "Pagué la tarjeta el viernes y todavía me figura deuda.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8458,
+   "probabilities": {
+    "Créditos": 0.0262,
+    "Cuentas": 0.0268,
+    "Tarjetas": 0.8458,
+    "Banca en línea": 0.0252,
+    "Servicio al cliente": 0.025,
+    "colgar": 0.0254,
+    "ninguno": 0.0256
+   },
+   "latency_ms": 64.3038330017589
+  },
+  {
+   "id": "hb-006",
+   "text": "Hice un depósito en ventanilla y el saldo no cambió.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.855,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.855,
+    "Tarjetas": 0.0241,
+    "Banca en línea": 0.0235,
+    "Servicio al cliente": 0.0239,
+    "colgar": 0.0243,
+    "ninguno": 0.0246
+   },
+   "latency_ms": 64.66812499274965
+  },
+  {
+   "id": "hb-007",
+   "text": "Oiga, si trabajo por mi cuenta igual me prestan plata?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.671,
+   "probabilities": {
+    "Créditos": 0.223,
+    "Cuentas": 0.0217,
+    "Tarjetas": 0.0215,
+    "Banca en línea": 0.0205,
+    "Servicio al cliente": 0.021,
+    "colgar": 0.0213,
+    "ninguno": 0.671
+   },
+   "latency_ms": 66.55595799384173
+  },
+  {
+   "id": "hb-008",
+   "text": "Con quién puedo hablar directamente?",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8467,
+   "probabilities": {
+    "Créditos": 0.0251,
+    "Cuentas": 0.0245,
+    "Tarjetas": 0.0246,
+    "Banca en línea": 0.0245,
+    "Servicio al cliente": 0.0287,
+    "colgar": 0.0259,
+    "ninguno": 0.8467
+   },
+   "latency_ms": 64.33583400212228
+  },
+  {
+   "id": "hb-009",
+   "text": "Qué necesito para abrir una cuenta para mi hijo?",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8425,
+   "probabilities": {
+    "Créditos": 0.0291,
+    "Cuentas": 0.8425,
+    "Tarjetas": 0.0256,
+    "Banca en línea": 0.025,
+    "Servicio al cliente": 0.025,
+    "colgar": 0.0255,
+    "ninguno": 0.0273
+   },
+   "latency_ms": 63.03608299640473
+  },
+  {
+   "id": "hb-010",
+   "text": "Necesito que alguien se haga cargo de mi caso.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8486,
+   "probabilities": {
+    "Créditos": 0.0256,
+    "Cuentas": 0.0248,
+    "Tarjetas": 0.0251,
+    "Banca en línea": 0.0244,
+    "Servicio al cliente": 0.8486,
+    "colgar": 0.0253,
+    "ninguno": 0.0262
+   },
+   "latency_ms": 63.66200000047684
+  },
+  {
+   "id": "hb-011",
+   "text": "Póngame con un ejecutivo, es urgente.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8584,
+   "probabilities": {
+    "Créditos": 0.0232,
+    "Cuentas": 0.023,
+    "Tarjetas": 0.0232,
+    "Banca en línea": 0.0231,
+    "Servicio al cliente": 0.8584,
+    "colgar": 0.0242,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 62.81170800502878
+  },
+  {
+   "id": "hb-012",
+   "text": "La mensualidad del préstamo me salió más alta este mes.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8524,
+   "probabilities": {
+    "Créditos": 0.8524,
+    "Cuentas": 0.0247,
+    "Tarjetas": 0.0248,
+    "Banca en línea": 0.024,
+    "Servicio al cliente": 0.0245,
+    "colgar": 0.0246,
+    "ninguno": 0.025
+   },
+   "latency_ms": 65.31795799674
+  },
+  {
+   "id": "hb-013",
+   "text": "Oiga, el código de seguridad me llega a un número que ya no tengo.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8512,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.0244,
+    "Tarjetas": 0.025,
+    "Banca en línea": 0.8512,
+    "Servicio al cliente": 0.0248,
+    "colgar": 0.0249,
+    "ninguno": 0.0254
+   },
+   "latency_ms": 63.77237499691546
+  },
+  {
+   "id": "hb-014",
+   "text": "Oiga, este número es del banco?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8509,
+   "probabilities": {
+    "Créditos": 0.0251,
+    "Cuentas": 0.0244,
+    "Tarjetas": 0.0244,
+    "Banca en línea": 0.0244,
+    "Servicio al cliente": 0.0253,
+    "colgar": 0.0256,
+    "ninguno": 0.8509
+   },
+   "latency_ms": 63.5889999975916
+  },
+  {
+   "id": "hb-015",
+   "text": "Me pide verificar la cara y nunca me reconoce.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8425,
+   "probabilities": {
+    "Créditos": 0.0247,
+    "Cuentas": 0.0237,
+    "Tarjetas": 0.0273,
+    "Banca en línea": 0.0242,
+    "Servicio al cliente": 0.0332,
+    "colgar": 0.0244,
+    "ninguno": 0.8425
+   },
+   "latency_ms": 63.308833006885834
+  },
+  {
+   "id": "hb-016",
+   "text": "Sale, ahí estamos, bye.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8599,
+   "probabilities": {
+    "Créditos": 0.0226,
+    "Cuentas": 0.0227,
+    "Tarjetas": 0.0226,
+    "Banca en línea": 0.0226,
+    "Servicio al cliente": 0.0239,
+    "colgar": 0.8599,
+    "ninguno": 0.0256
+   },
+   "latency_ms": 62.876790994778275
+  },
+  {
+   "id": "hb-017",
+   "text": "Se me olvidó hasta el nombre de usuario de la banca virtual.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8572,
+   "probabilities": {
+    "Créditos": 0.0235,
+    "Cuentas": 0.0238,
+    "Tarjetas": 0.0238,
+    "Banca en línea": 0.8572,
+    "Servicio al cliente": 0.0237,
+    "colgar": 0.0239,
+    "ninguno": 0.0241
+   },
+   "latency_ms": 64.85024999710731
+  },
+  {
+   "id": "hb-018",
+   "text": "Me ofrecieron una tarjeta sin anualidad y ahora me están cobrando.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8584,
+   "probabilities": {
+    "Créditos": 0.0238,
+    "Cuentas": 0.0242,
+    "Tarjetas": 0.8584,
+    "Banca en línea": 0.0233,
+    "Servicio al cliente": 0.0232,
+    "colgar": 0.0233,
+    "ninguno": 0.0238
+   },
+   "latency_ms": 64.23550000181422
+  },
+  {
+   "id": "hb-019",
+   "text": "Quiero poner una queja con un supervisor.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8519,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.0239,
+    "Tarjetas": 0.0242,
+    "Banca en línea": 0.024,
+    "Servicio al cliente": 0.8519,
+    "colgar": 0.0251,
+    "ninguno": 0.0266
+   },
+   "latency_ms": 62.4332500010496
+  },
+  {
+   "id": "hb-020",
+   "text": "La tarjeta nueva me llegó sin activar, qué hago?",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8537,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.0245,
+    "Tarjetas": 0.8537,
+    "Banca en línea": 0.0243,
+    "Servicio al cliente": 0.0244,
+    "colgar": 0.024,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 63.913082994986326
+  },
+  {
+   "id": "hb-021",
+   "text": "Eh, banca en lina, no me deja poner la contraseña.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8565,
+   "probabilities": {
+    "Créditos": 0.0232,
+    "Cuentas": 0.0234,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.8565,
+    "Servicio al cliente": 0.0242,
+    "colgar": 0.0243,
+    "ninguno": 0.0245
+   },
+   "latency_ms": 62.94758399599232
+  },
+  {
+   "id": "hb-022",
+   "text": "Dónde queda la sucursal del centro?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8589,
+   "probabilities": {
+    "Créditos": 0.0238,
+    "Cuentas": 0.023,
+    "Tarjetas": 0.0231,
+    "Banca en línea": 0.0228,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.0245,
+    "ninguno": 0.8589
+   },
+   "latency_ms": 63.25445800030138
+  },
+  {
+   "id": "hb-023",
+   "text": "La app se queda dando vueltas y no abre nada.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8624,
+   "probabilities": {
+    "Créditos": 0.0223,
+    "Cuentas": 0.0222,
+    "Tarjetas": 0.0225,
+    "Banca en línea": 0.8624,
+    "Servicio al cliente": 0.0233,
+    "colgar": 0.0231,
+    "ninguno": 0.0242
+   },
+   "latency_ms": 65.13829200412147
+  },
+  {
+   "id": "hb-024",
+   "text": "Oiga, el cajero se tragó mi tarjeta.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8544,
+   "probabilities": {
+    "Créditos": 0.024,
+    "Cuentas": 0.0244,
+    "Tarjetas": 0.8544,
+    "Banca en línea": 0.0235,
+    "Servicio al cliente": 0.0241,
+    "colgar": 0.0239,
+    "ninguno": 0.0257
+   },
+   "latency_ms": 63.00566600111779
+  },
+  {
+   "id": "hb-025",
+   "text": "Eso era todo lo que quería, feliz noche.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8555,
+   "probabilities": {
+    "Créditos": 0.0238,
+    "Cuentas": 0.0237,
+    "Tarjetas": 0.0235,
+    "Banca en línea": 0.0232,
+    "Servicio al cliente": 0.0246,
+    "colgar": 0.8555,
+    "ninguno": 0.0257
+   },
+   "latency_ms": 63.06779201258905
+  },
+  {
+   "id": "hb-026",
+   "text": "Ya marqué todas las opciones, atiéndame alguien por favor.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8302,
+   "probabilities": {
+    "Créditos": 0.0382,
+    "Cuentas": 0.0257,
+    "Tarjetas": 0.0262,
+    "Banca en línea": 0.0253,
+    "Servicio al cliente": 0.8302,
+    "colgar": 0.0256,
+    "ninguno": 0.0288
+   },
+   "latency_ms": 63.55404200439807
+  },
+  {
+   "id": "hb-027",
+   "text": "Ya no hace falta, puede cortar.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.613,
+   "probabilities": {
+    "Créditos": 0.0193,
+    "Cuentas": 0.0184,
+    "Tarjetas": 0.0188,
+    "Banca en línea": 0.0184,
+    "Servicio al cliente": 0.0202,
+    "colgar": 0.613,
+    "ninguno": 0.2919
+   },
+   "latency_ms": 62.02108300931286
+  },
+  {
+   "id": "hb-028",
+   "text": "Me dijeron que ya salió aprobado, con quién veo lo del crédito?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8459,
+   "probabilities": {
+    "Créditos": 0.8459,
+    "Cuentas": 0.0236,
+    "Tarjetas": 0.0238,
+    "Banca en línea": 0.0233,
+    "Servicio al cliente": 0.0242,
+    "colgar": 0.0242,
+    "ninguno": 0.0351
+   },
+   "latency_ms": 68.44512499810662
+  },
+  {
+   "id": "hb-029",
+   "text": "Qué día corta mi tarjeta de crédito?",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8463,
+   "probabilities": {
+    "Créditos": 0.0266,
+    "Cuentas": 0.0248,
+    "Tarjetas": 0.0269,
+    "Banca en línea": 0.0247,
+    "Servicio al cliente": 0.0252,
+    "colgar": 0.0254,
+    "ninguno": 0.8463
+   },
+   "latency_ms": 64.47320900042541
+  },
+  {
+   "id": "hb-030",
+   "text": "Un momentico, estoy buscando un papel, no cuelgue.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.845,
+   "probabilities": {
+    "Créditos": 0.0259,
+    "Cuentas": 0.0254,
+    "Tarjetas": 0.0257,
+    "Banca en línea": 0.0252,
+    "Servicio al cliente": 0.0262,
+    "colgar": 0.0267,
+    "ninguno": 0.845
+   },
+   "latency_ms": 65.9331250062678
+  },
+  {
+   "id": "hb-031",
+   "text": "No quiero que me transfiera, solo dígame el horario.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.88,
+   "probabilities": {
+    "Créditos": 0.0201,
+    "Cuentas": 0.0197,
+    "Tarjetas": 0.0196,
+    "Banca en línea": 0.0196,
+    "Servicio al cliente": 0.0205,
+    "colgar": 0.0205,
+    "ninguno": 0.88
+   },
+   "latency_ms": 66.98804200277664
+  },
+  {
+   "id": "hb-032",
+   "text": "Cómo activo ese token digital que me pide la página?",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8502,
+   "probabilities": {
+    "Créditos": 0.0248,
+    "Cuentas": 0.0245,
+    "Tarjetas": 0.0249,
+    "Banca en línea": 0.8502,
+    "Servicio al cliente": 0.0249,
+    "colgar": 0.025,
+    "ninguno": 0.0256
+   },
+   "latency_ms": 65.60574998729862
+  },
+  {
+   "id": "hb-033",
+   "text": "No me llega el numerito para confirmar el ingreso.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.704,
+   "probabilities": {
+    "Créditos": 0.0638,
+    "Cuentas": 0.0472,
+    "Tarjetas": 0.704,
+    "Banca en línea": 0.0514,
+    "Servicio al cliente": 0.0447,
+    "colgar": 0.0427,
+    "ninguno": 0.0461
+   },
+   "latency_ms": 68.2662080071168
+  },
+  {
+   "id": "hb-034",
+   "text": "Cambié de celular y ya no puedo entrar a la aplicación.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8603,
+   "probabilities": {
+    "Créditos": 0.0226,
+    "Cuentas": 0.0231,
+    "Tarjetas": 0.0233,
+    "Banca en línea": 0.8603,
+    "Servicio al cliente": 0.0236,
+    "colgar": 0.0234,
+    "ninguno": 0.0238
+   },
+   "latency_ms": 65.73349999962375
+  },
+  {
+   "id": "hb-035",
+   "text": "Ya quedó claro todo, nos vemos.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8606,
+   "probabilities": {
+    "Créditos": 0.0227,
+    "Cuentas": 0.0228,
+    "Tarjetas": 0.0226,
+    "Banca en línea": 0.0229,
+    "Servicio al cliente": 0.0237,
+    "colgar": 0.8606,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 62.38287499581929
+  },
+  {
+   "id": "hb-036",
+   "text": "Desde la actualización me saca cada vez que inicio sesión.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8568,
+   "probabilities": {
+    "Créditos": 0.0236,
+    "Cuentas": 0.0237,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.8568,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.0239,
+    "ninguno": 0.0242
+   },
+   "latency_ms": 63.1299590022536
+  },
+  {
+   "id": "hb-037",
+   "text": "Espéreme tantito, no corte por favor.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8404,
+   "probabilities": {
+    "Créditos": 0.0277,
+    "Cuentas": 0.0261,
+    "Tarjetas": 0.0267,
+    "Banca en línea": 0.0257,
+    "Servicio al cliente": 0.0264,
+    "colgar": 0.0269,
+    "ninguno": 0.8404
+   },
+   "latency_ms": 64.46295799105428
+  },
+  {
+   "id": "hb-038",
+   "text": "Eh, lo de la plata que me iban a prestar, no me han llamado.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8398,
+   "probabilities": {
+    "Créditos": 0.8398,
+    "Cuentas": 0.0297,
+    "Tarjetas": 0.0285,
+    "Banca en línea": 0.0252,
+    "Servicio al cliente": 0.0252,
+    "colgar": 0.0254,
+    "ninguno": 0.0262
+   },
+   "latency_ms": 68.3055839908775
+  },
+  {
+   "id": "hb-039",
+   "text": "No me pasa la tarjeta ni en la farmacia ni en ningún lado.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8455,
+   "probabilities": {
+    "Créditos": 0.0257,
+    "Cuentas": 0.0253,
+    "Tarjetas": 0.0269,
+    "Banca en línea": 0.025,
+    "Servicio al cliente": 0.0257,
+    "colgar": 0.026,
+    "ninguno": 0.8455
+   },
+   "latency_ms": 64.47162500990089
+  },
+  {
+   "id": "hb-040",
+   "text": "Buenas, tengo un cheque que todavía no se hace efectivo.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8547,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.8547,
+    "Tarjetas": 0.025,
+    "Banca en línea": 0.0236,
+    "Servicio al cliente": 0.0237,
+    "colgar": 0.0242,
+    "ninguno": 0.0245
+   },
+   "latency_ms": 63.23166699439753
+  },
+  {
+   "id": "hb-041",
+   "text": "Mire, no encuentro el plástico, capaz lo dejé en un taxi.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8552,
+   "probabilities": {
+    "Créditos": 0.024,
+    "Cuentas": 0.0249,
+    "Tarjetas": 0.8552,
+    "Banca en línea": 0.0235,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.024,
+    "ninguno": 0.0245
+   },
+   "latency_ms": 64.43887499335688
+  },
+  {
+   "id": "hb-042",
+   "text": "Necesito hablar con alguien por el PIN de mi tarjeta.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8565,
+   "probabilities": {
+    "Créditos": 0.0233,
+    "Cuentas": 0.023,
+    "Tarjetas": 0.8565,
+    "Banca en línea": 0.0264,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.0232,
+    "ninguno": 0.0236
+   },
+   "latency_ms": 63.36987500253599
+  },
+  {
+   "id": "hb-043",
+   "text": "Necesito el extracto de los últimos tres meses para un trámite.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8355,
+   "probabilities": {
+    "Créditos": 0.8355,
+    "Cuentas": 0.029,
+    "Tarjetas": 0.0283,
+    "Banca en línea": 0.0259,
+    "Servicio al cliente": 0.0267,
+    "colgar": 0.0267,
+    "ninguno": 0.0278
+   },
+   "latency_ms": 66.852290998213
+  },
+  {
+   "id": "hb-044",
+   "text": "Tienen estacionamiento en la agencia principal?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8591,
+   "probabilities": {
+    "Créditos": 0.024,
+    "Cuentas": 0.0229,
+    "Tarjetas": 0.0231,
+    "Banca en línea": 0.0228,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.0241,
+    "ninguno": 0.8591
+   },
+   "latency_ms": 62.99362500431016
+  },
+  {
+   "id": "hb-045",
+   "text": "Buen día, me escucha bien?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8565,
+   "probabilities": {
+    "Créditos": 0.0242,
+    "Cuentas": 0.0235,
+    "Tarjetas": 0.0236,
+    "Banca en línea": 0.0233,
+    "Servicio al cliente": 0.0244,
+    "colgar": 0.0245,
+    "ninguno": 0.8565
+   },
+   "latency_ms": 62.90258400258608
+  },
+  {
+   "id": "hb-046",
+   "text": "Por favor, con una persona de carne y hueso.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8507,
+   "probabilities": {
+    "Créditos": 0.0247,
+    "Cuentas": 0.0241,
+    "Tarjetas": 0.0244,
+    "Banca en línea": 0.0243,
+    "Servicio al cliente": 0.8507,
+    "colgar": 0.0256,
+    "ninguno": 0.0263
+   },
+   "latency_ms": 63.83045800612308
+  },
+  {
+   "id": "hb-047",
+   "text": "Hola, ustedes financian autos usados o solo nuevos?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.5025,
+   "probabilities": {
+    "Créditos": 0.4159,
+    "Cuentas": 0.0162,
+    "Tarjetas": 0.0176,
+    "Banca en línea": 0.0156,
+    "Servicio al cliente": 0.0159,
+    "colgar": 0.0163,
+    "ninguno": 0.5025
+   },
+   "latency_ms": 65.05504199594725
+  },
+  {
+   "id": "hb-048",
+   "text": "Me están cobrando dos veces una compra del supermercado.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8523,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.0278,
+    "Tarjetas": 0.8523,
+    "Banca en línea": 0.0231,
+    "Servicio al cliente": 0.0232,
+    "colgar": 0.0234,
+    "ninguno": 0.0255
+   },
+   "latency_ms": 65.1499589876039
+  },
+  {
+   "id": "hb-049",
+   "text": "Me puede repetir lo que dijo más despacio?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8515,
+   "probabilities": {
+    "Créditos": 0.025,
+    "Cuentas": 0.0243,
+    "Tarjetas": 0.0243,
+    "Banca en línea": 0.0241,
+    "Servicio al cliente": 0.0252,
+    "colgar": 0.0257,
+    "ninguno": 0.8515
+   },
+   "latency_ms": 63.22941700636875
+  },
+  {
+   "id": "hb-050",
+   "text": "Me bloquearon el usuario por intentar varias veces.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8555,
+   "probabilities": {
+    "Créditos": 0.0236,
+    "Cuentas": 0.0238,
+    "Tarjetas": 0.0243,
+    "Banca en línea": 0.8555,
+    "Servicio al cliente": 0.0242,
+    "colgar": 0.0241,
+    "ninguno": 0.0245
+   },
+   "latency_ms": 62.859625002602115
+  },
+  {
+   "id": "hb-051",
+   "text": "Me aprobaron lo del carro pero todavía no veo el desembolso.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8436,
+   "probabilities": {
+    "Créditos": 0.8436,
+    "Cuentas": 0.0263,
+    "Tarjetas": 0.026,
+    "Banca en línea": 0.0252,
+    "Servicio al cliente": 0.026,
+    "colgar": 0.0265,
+    "ninguno": 0.0264
+   },
+   "latency_ms": 64.44816599832848
+  },
+  {
+   "id": "hb-052",
+   "text": "Oiga, mandé una transferencia a otra persona por equivocación.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8515,
+   "probabilities": {
+    "Créditos": 0.0249,
+    "Cuentas": 0.8515,
+    "Tarjetas": 0.0245,
+    "Banca en línea": 0.0241,
+    "Servicio al cliente": 0.0245,
+    "colgar": 0.0248,
+    "ninguno": 0.0257
+   },
+   "latency_ms": 65.36879100895021
+  },
+  {
+   "id": "hb-053",
+   "text": "Quiero quitar un cobro recurrente que entra en la tarjeta.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8522,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.0249,
+    "Tarjetas": 0.8522,
+    "Banca en línea": 0.0243,
+    "Servicio al cliente": 0.0245,
+    "colgar": 0.0244,
+    "ninguno": 0.025
+   },
+   "latency_ms": 68.37945799634326
+  },
+  {
+   "id": "hb-054",
+   "text": "No entiendo el menú, necesito asistencia humana.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8485,
+   "probabilities": {
+    "Créditos": 0.0245,
+    "Cuentas": 0.0242,
+    "Tarjetas": 0.0246,
+    "Banca en línea": 0.0251,
+    "Servicio al cliente": 0.8485,
+    "colgar": 0.0258,
+    "ninguno": 0.0274
+   },
+   "latency_ms": 63.82574999588542
+  },
+  {
+   "id": "hb-055",
+   "text": "Me pagan la nómina mañana, a qué hora suele caer el depósito?",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.7088,
+   "probabilities": {
+    "Créditos": 0.0273,
+    "Cuentas": 0.7088,
+    "Tarjetas": 0.0254,
+    "Banca en línea": 0.023,
+    "Servicio al cliente": 0.0232,
+    "colgar": 0.0235,
+    "ninguno": 0.1687
+   },
+   "latency_ms": 65.29495799622964
+  },
+  {
+   "id": "hb-056",
+   "text": "Me comunica con un asesor, porfa?",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8521,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.024,
+    "Tarjetas": 0.0242,
+    "Banca en línea": 0.0237,
+    "Servicio al cliente": 0.8521,
+    "colgar": 0.0249,
+    "ninguno": 0.0266
+   },
+   "latency_ms": 62.22029199125245
+  },
+  {
+   "id": "hb-057",
+   "text": "Me puede comunicar con alguien? Es por una transferencia retenida.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8504,
+   "probabilities": {
+    "Créditos": 0.0247,
+    "Cuentas": 0.8504,
+    "Tarjetas": 0.0257,
+    "Banca en línea": 0.0243,
+    "Servicio al cliente": 0.0254,
+    "colgar": 0.0243,
+    "ninguno": 0.0251
+   },
+   "latency_ms": 63.18625000130851
+  },
+  {
+   "id": "hb-058",
+   "text": "Mire que necesito juntar todas mis deudas en una sola cuota.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8391,
+   "probabilities": {
+    "Créditos": 0.8391,
+    "Cuentas": 0.0283,
+    "Tarjetas": 0.0292,
+    "Banca en línea": 0.0255,
+    "Servicio al cliente": 0.0258,
+    "colgar": 0.0259,
+    "ninguno": 0.0263
+   },
+   "latency_ms": 63.36137499602046
+  },
+  {
+   "id": "hb-059",
+   "text": "Qué papeles piden para sacar un préstamo de libre inversión?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8197,
+   "probabilities": {
+    "Créditos": 0.8197,
+    "Cuentas": 0.025,
+    "Tarjetas": 0.0254,
+    "Banca en línea": 0.0244,
+    "Servicio al cliente": 0.0251,
+    "colgar": 0.0252,
+    "ninguno": 0.0552
+   },
+   "latency_ms": 66.011625007377
+  },
+  {
+   "id": "hb-060",
+   "text": "Mire, quiero cerrar una cuenta que abrí hace años.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8494,
+   "probabilities": {
+    "Créditos": 0.0263,
+    "Cuentas": 0.8494,
+    "Tarjetas": 0.0253,
+    "Banca en línea": 0.0244,
+    "Servicio al cliente": 0.0245,
+    "colgar": 0.0247,
+    "ninguno": 0.0254
+   },
+   "latency_ms": 66.50654099939857
+  },
+  {
+   "id": "hb-061",
+   "text": "Buenas, quiero registrarme para manejar todo desde el teléfono.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8378,
+   "probabilities": {
+    "Créditos": 0.0263,
+    "Cuentas": 0.0258,
+    "Tarjetas": 0.0258,
+    "Banca en línea": 0.0302,
+    "Servicio al cliente": 0.8378,
+    "colgar": 0.0264,
+    "ninguno": 0.0278
+   },
+   "latency_ms": 64.42912499187514
+  },
+  {
+   "id": "hb-062",
+   "text": "Che, hay algún operador disponible?",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8533,
+   "probabilities": {
+    "Créditos": 0.0243,
+    "Cuentas": 0.0237,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.0238,
+    "Servicio al cliente": 0.8533,
+    "colgar": 0.0249,
+    "ninguno": 0.0262
+   },
+   "latency_ms": 62.61379200441297
+  },
+  {
+   "id": "hb-063",
+   "text": "Dejémoslo así por hoy, gracias.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8606,
+   "probabilities": {
+    "Créditos": 0.0227,
+    "Cuentas": 0.0227,
+    "Tarjetas": 0.0226,
+    "Banca en línea": 0.0224,
+    "Servicio al cliente": 0.0238,
+    "colgar": 0.8606,
+    "ninguno": 0.0252
+   },
+   "latency_ms": 65.64250000519678
+  },
+  {
+   "id": "hb-064",
+   "text": "Me están cobrando mantenimiento de una cuenta que ni uso.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8326,
+   "probabilities": {
+    "Créditos": 0.0274,
+    "Cuentas": 0.8326,
+    "Tarjetas": 0.0368,
+    "Banca en línea": 0.0253,
+    "Servicio al cliente": 0.0251,
+    "colgar": 0.0254,
+    "ninguno": 0.0273
+   },
+   "latency_ms": 67.50945799285546
+  },
+  {
+   "id": "hb-065",
+   "text": "No me pase a nadie todavía, déjeme terminar.",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8565,
+   "probabilities": {
+    "Créditos": 0.0238,
+    "Cuentas": 0.0234,
+    "Tarjetas": 0.0236,
+    "Banca en línea": 0.0234,
+    "Servicio al cliente": 0.0244,
+    "colgar": 0.0248,
+    "ninguno": 0.8565
+   },
+   "latency_ms": 68.25279199983925
+  },
+  {
+   "id": "hb-066",
+   "text": "La clave me sale incorrecta aunque la acabo de cambiar.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8552,
+   "probabilities": {
+    "Créditos": 0.0239,
+    "Cuentas": 0.0236,
+    "Tarjetas": 0.024,
+    "Banca en línea": 0.8552,
+    "Servicio al cliente": 0.0242,
+    "colgar": 0.0242,
+    "ninguno": 0.0248
+   },
+   "latency_ms": 64.95124999491964
+  },
+  {
+   "id": "hb-067",
+   "text": "Listo, con eso me basta, muchas gracias.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8528,
+   "probabilities": {
+    "Créditos": 0.0242,
+    "Cuentas": 0.0243,
+    "Tarjetas": 0.024,
+    "Banca en línea": 0.0239,
+    "Servicio al cliente": 0.0249,
+    "colgar": 0.8528,
+    "ninguno": 0.0258
+   },
+   "latency_ms": 64.0795000072103
+  },
+  {
+   "id": "hb-068",
+   "text": "Puedo recibir dólares en mi cuenta de ahorros?",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8582,
+   "probabilities": {
+    "Créditos": 0.0244,
+    "Cuentas": 0.8582,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.0228,
+    "Servicio al cliente": 0.0229,
+    "colgar": 0.0234,
+    "ninguno": 0.0244
+   },
+   "latency_ms": 63.98987499414943
+  },
+  {
+   "id": "hb-069",
+   "text": "Buenas, ando buscando financiamiento para comprar un terrenito.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8469,
+   "probabilities": {
+    "Créditos": 0.8469,
+    "Cuentas": 0.0243,
+    "Tarjetas": 0.0292,
+    "Banca en línea": 0.024,
+    "Servicio al cliente": 0.0247,
+    "colgar": 0.0248,
+    "ninguno": 0.0261
+   },
+   "latency_ms": 66.16304199269507
+  },
+  {
+   "id": "hb-070",
+   "text": "Gracias por su tiempo, hasta mañana.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8557,
+   "probabilities": {
+    "Créditos": 0.0238,
+    "Cuentas": 0.0239,
+    "Tarjetas": 0.0236,
+    "Banca en línea": 0.0232,
+    "Servicio al cliente": 0.0243,
+    "colgar": 0.8557,
+    "ninguno": 0.0255
+   },
+   "latency_ms": 61.92024999472778
+  },
+  {
+   "id": "hb-071",
+   "text": "Ya llevo tres llamadas y nadie me atiende.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8431,
+   "probabilities": {
+    "Créditos": 0.0261,
+    "Cuentas": 0.0257,
+    "Tarjetas": 0.0258,
+    "Banca en línea": 0.0258,
+    "Servicio al cliente": 0.027,
+    "colgar": 0.0266,
+    "ninguno": 0.8431
+   },
+   "latency_ms": 60.64137500652578
+  },
+  {
+   "id": "hb-072",
+   "text": "Bueno pues, me despido.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8629,
+   "probabilities": {
+    "Créditos": 0.0223,
+    "Cuentas": 0.0225,
+    "Tarjetas": 0.0223,
+    "Banca en línea": 0.0223,
+    "Servicio al cliente": 0.0235,
+    "colgar": 0.8629,
+    "ninguno": 0.0243
+   },
+   "latency_ms": 60.54749999020714
+  },
+  {
+   "id": "hb-073",
+   "text": "Necesito que un técnico me ayude a entrar al portal.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Banca en línea",
+   "confidence": 0.8607,
+   "probabilities": {
+    "Créditos": 0.0227,
+    "Cuentas": 0.0227,
+    "Tarjetas": 0.023,
+    "Banca en línea": 0.8607,
+    "Servicio al cliente": 0.024,
+    "colgar": 0.0233,
+    "ninguno": 0.0235
+   },
+   "latency_ms": 60.982208990026265
+  },
+  {
+   "id": "hb-074",
+   "text": "Perfecto, que tenga bonita tarde.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8538,
+   "probabilities": {
+    "Créditos": 0.0241,
+    "Cuentas": 0.0238,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.0236,
+    "Servicio al cliente": 0.0248,
+    "colgar": 0.8538,
+    "ninguno": 0.026
+   },
+   "latency_ms": 61.48862501140684
+  },
+  {
+   "id": "hb-075",
+   "text": "Quiero poner a mi mamá como titular también de la cuenta.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8542,
+   "probabilities": {
+    "Créditos": 0.8542,
+    "Cuentas": 0.0258,
+    "Tarjetas": 0.0237,
+    "Banca en línea": 0.0231,
+    "Servicio al cliente": 0.0238,
+    "colgar": 0.024,
+    "ninguno": 0.0254
+   },
+   "latency_ms": 65.41362499410752
+  },
+  {
+   "id": "hb-076",
+   "text": "Hola hola, ahí me oyen?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8533,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.024,
+    "Tarjetas": 0.0242,
+    "Banca en línea": 0.0239,
+    "Servicio al cliente": 0.0251,
+    "colgar": 0.025,
+    "ninguno": 0.8533
+   },
+   "latency_ms": 61.63537499378435
+  },
+  {
+   "id": "hb-077",
+   "text": "Buenas tardes, qué tal?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8524,
+   "probabilities": {
+    "Créditos": 0.0249,
+    "Cuentas": 0.0242,
+    "Tarjetas": 0.0243,
+    "Banca en línea": 0.0239,
+    "Servicio al cliente": 0.025,
+    "colgar": 0.0254,
+    "ninguno": 0.8524
+   },
+   "latency_ms": 62.37133400281891
+  },
+  {
+   "id": "hb-078",
+   "text": "Aló, me puede pasar con un representante?",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8517,
+   "probabilities": {
+    "Créditos": 0.0246,
+    "Cuentas": 0.024,
+    "Tarjetas": 0.0242,
+    "Banca en línea": 0.024,
+    "Servicio al cliente": 0.8517,
+    "colgar": 0.0249,
+    "ninguno": 0.0267
+   },
+   "latency_ms": 62.16591699921992
+  },
+  {
+   "id": "hb-079",
+   "text": "Bloquéenme el plástico por favor, me robaron la cartera.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8519,
+   "probabilities": {
+    "Créditos": 0.0248,
+    "Cuentas": 0.0252,
+    "Tarjetas": 0.8519,
+    "Banca en línea": 0.0243,
+    "Servicio al cliente": 0.0244,
+    "colgar": 0.0245,
+    "ninguno": 0.0249
+   },
+   "latency_ms": 64.38029199489392
+  },
+  {
+   "id": "hb-080",
+   "text": "Cómo hago para que me manden el estado de cuenta al correo?",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8514,
+   "probabilities": {
+    "Créditos": 0.0252,
+    "Cuentas": 0.8514,
+    "Tarjetas": 0.0243,
+    "Banca en línea": 0.0237,
+    "Servicio al cliente": 0.0242,
+    "colgar": 0.0244,
+    "ninguno": 0.0268
+   },
+   "latency_ms": 61.20041699614376
+  },
+  {
+   "id": "hb-081",
+   "text": "No, no necesito otra cosa, chao.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8231,
+   "probabilities": {
+    "Créditos": 0.0251,
+    "Cuentas": 0.0248,
+    "Tarjetas": 0.025,
+    "Banca en línea": 0.0246,
+    "Servicio al cliente": 0.0256,
+    "colgar": 0.0517,
+    "ninguno": 0.8231
+   },
+   "latency_ms": 60.126083000795916
+  },
+  {
+   "id": "hb-082",
+   "text": "Voy a dejarlo para después, adiós.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.8613,
+   "probabilities": {
+    "Créditos": 0.0226,
+    "Cuentas": 0.0226,
+    "Tarjetas": 0.0225,
+    "Banca en línea": 0.0224,
+    "Servicio al cliente": 0.0238,
+    "colgar": 0.8613,
+    "ninguno": 0.0248
+   },
+   "latency_ms": 59.112208007718436
+  },
+  {
+   "id": "hb-083",
+   "text": "Che, puedo adelantar cuotas del préstamo sin recargo?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8582,
+   "probabilities": {
+    "Créditos": 0.8582,
+    "Cuentas": 0.0235,
+    "Tarjetas": 0.0236,
+    "Banca en línea": 0.0231,
+    "Servicio al cliente": 0.0236,
+    "colgar": 0.0238,
+    "ninguno": 0.0241
+   },
+   "latency_ms": 61.66954200307373
+  },
+  {
+   "id": "hb-084",
+   "text": "La aplicación dice servicio no disponible desde ayer.",
+   "gold": "Banca en línea",
+   "tags": [],
+   "predicted": "Servicio al cliente",
+   "confidence": 0.8339,
+   "probabilities": {
+    "Créditos": 0.0249,
+    "Cuentas": 0.0245,
+    "Tarjetas": 0.0247,
+    "Banca en línea": 0.0389,
+    "Servicio al cliente": 0.8339,
+    "colgar": 0.026,
+    "ninguno": 0.0271
+   },
+   "latency_ms": 61.60320799972396
+  },
+  {
+   "id": "hb-085",
+   "text": "Hay atención en feriados?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8583,
+   "probabilities": {
+    "Créditos": 0.0239,
+    "Cuentas": 0.0233,
+    "Tarjetas": 0.0233,
+    "Banca en línea": 0.023,
+    "Servicio al cliente": 0.0241,
+    "colgar": 0.0241,
+    "ninguno": 0.8583
+   },
+   "latency_ms": 63.06691700592637
+  },
+  {
+   "id": "hb-086",
+   "text": "Si mi señora y yo juntamos los sueldos nos alcanza para una hipoteca?",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8453,
+   "probabilities": {
+    "Créditos": 0.8453,
+    "Cuentas": 0.0286,
+    "Tarjetas": 0.0251,
+    "Banca en línea": 0.0247,
+    "Servicio al cliente": 0.0252,
+    "colgar": 0.0255,
+    "ninguno": 0.0256
+   },
+   "latency_ms": 63.46708298951853
+  },
+  {
+   "id": "hb-087",
+   "text": "Señorita, transfiérame a atención por favor.",
+   "gold": "Servicio al cliente",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.644,
+   "probabilities": {
+    "Créditos": 0.0245,
+    "Cuentas": 0.0226,
+    "Tarjetas": 0.0229,
+    "Banca en línea": 0.0223,
+    "Servicio al cliente": 0.2396,
+    "colgar": 0.0241,
+    "ninguno": 0.644
+   },
+   "latency_ms": 62.022458005230874
+  },
+  {
+   "id": "hb-088",
+   "text": "Ya lo resolví por otro lado, gracias igual.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "colgar",
+   "confidence": 0.848,
+   "probabilities": {
+    "Créditos": 0.0242,
+    "Cuentas": 0.024,
+    "Tarjetas": 0.0239,
+    "Banca en línea": 0.0235,
+    "Servicio al cliente": 0.0246,
+    "colgar": 0.848,
+    "ninguno": 0.0317
+   },
+   "latency_ms": 62.05770900123753
+  },
+  {
+   "id": "hb-089",
+   "text": "Páseme con alguien que me explique cómo refinanciar mi préstamo.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8546,
+   "probabilities": {
+    "Créditos": 0.8546,
+    "Cuentas": 0.024,
+    "Tarjetas": 0.024,
+    "Banca en línea": 0.0238,
+    "Servicio al cliente": 0.0248,
+    "colgar": 0.0244,
+    "ninguno": 0.0244
+   },
+   "latency_ms": 71.70324999606237
+  },
+  {
+   "id": "hb-090",
+   "text": "Quisiera saber cuánto tengo disponible en mi cuenta corriente.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.7265,
+   "probabilities": {
+    "Créditos": 0.7265,
+    "Cuentas": 0.0306,
+    "Tarjetas": 0.0289,
+    "Banca en línea": 0.0269,
+    "Servicio al cliente": 0.0275,
+    "colgar": 0.0278,
+    "ninguno": 0.1318
+   },
+   "latency_ms": 72.31987499108072
+  },
+  {
+   "id": "hb-091",
+   "text": "Me acaban de llegar avisos de compras que yo no hice.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8554,
+   "probabilities": {
+    "Créditos": 0.0242,
+    "Cuentas": 0.0283,
+    "Tarjetas": 0.8554,
+    "Banca en línea": 0.0226,
+    "Servicio al cliente": 0.0229,
+    "colgar": 0.0229,
+    "ninguno": 0.0238
+   },
+   "latency_ms": 67.43970800016541
+  },
+  {
+   "id": "hb-092",
+   "text": "Quiero aumentar el cupo porque voy a viajar.",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Tarjetas",
+   "confidence": 0.8472,
+   "probabilities": {
+    "Créditos": 0.0258,
+    "Cuentas": 0.0255,
+    "Tarjetas": 0.8472,
+    "Banca en línea": 0.0249,
+    "Servicio al cliente": 0.0254,
+    "colgar": 0.0252,
+    "ninguno": 0.026
+   },
+   "latency_ms": 64.68045798828825
+  },
+  {
+   "id": "hb-093",
+   "text": "Se me vence la de débito este mes, me mandan otra?",
+   "gold": "Tarjetas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8155,
+   "probabilities": {
+    "Créditos": 0.0253,
+    "Cuentas": 0.8155,
+    "Tarjetas": 0.0667,
+    "Banca en línea": 0.0225,
+    "Servicio al cliente": 0.0226,
+    "colgar": 0.0227,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 64.03395799861755
+  },
+  {
+   "id": "hb-094",
+   "text": "Nada más de mi parte, buen día.",
+   "gold": "colgar",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8157,
+   "probabilities": {
+    "Créditos": 0.0245,
+    "Cuentas": 0.0241,
+    "Tarjetas": 0.0242,
+    "Banca en línea": 0.0239,
+    "Servicio al cliente": 0.0249,
+    "colgar": 0.0627,
+    "ninguno": 0.8157
+   },
+   "latency_ms": 64.08050000027288
+  },
+  {
+   "id": "hb-095",
+   "text": "Quería saber cuánto me queda por pagar de la casa.",
+   "gold": "Créditos",
+   "tags": [],
+   "predicted": "Créditos",
+   "confidence": 0.8408,
+   "probabilities": {
+    "Créditos": 0.8408,
+    "Cuentas": 0.0264,
+    "Tarjetas": 0.0284,
+    "Banca en línea": 0.026,
+    "Servicio al cliente": 0.0259,
+    "colgar": 0.026,
+    "ninguno": 0.0264
+   },
+   "latency_ms": 77.53941699047573
+  },
+  {
+   "id": "hb-096",
+   "text": "Me depositaron ayer y sigue sin aparecer la plata.",
+   "gold": "Cuentas",
+   "tags": [],
+   "predicted": "Cuentas",
+   "confidence": 0.8522,
+   "probabilities": {
+    "Créditos": 0.0255,
+    "Cuentas": 0.8522,
+    "Tarjetas": 0.0256,
+    "Banca en línea": 0.0238,
+    "Servicio al cliente": 0.0238,
+    "colgar": 0.0245,
+    "ninguno": 0.0247
+   },
+   "latency_ms": 79.13820799149107
+  },
+  {
+   "id": "hb-097",
+   "text": "Cuál es la página oficial de ustedes?",
+   "gold": "ninguno",
+   "tags": [],
+   "predicted": "ninguno",
+   "confidence": 0.8479,
+   "probabilities": {
+    "Créditos": 0.0257,
+    "Cuentas": 0.0248,
+    "Tarjetas": 0.0249,
+    "Banca en línea": 0.0248,
+    "Servicio al cliente": 0.0258,
+    "colgar": 0.026,
+    "ninguno": 0.8479
+   },
+   "latency_ms": 77.45145799708553
+  }
+ ]
+}

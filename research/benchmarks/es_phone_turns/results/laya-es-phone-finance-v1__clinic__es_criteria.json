@@ -1,0 +1,1059 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v1",
+  "subfolder": null,
+  "rung": "es_criteria",
+  "dataset": "clinic",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2176.710291998461
+ },
+ "summary": {
+  "n": 45,
+  "accuracy": 0.9333333333333333,
+  "macro_f1": 0.9369145140573713,
+  "ece": 0.06623777777777767,
+  "mean_confidence": 0.89822,
+  "majority_baseline": 0.28888888888888886,
+  "wrong_actions": 3,
+  "by_tag": {
+   "asr": {
+    "n": 5,
+    "accuracy": 0.8
+   },
+   "direct": {
+    "n": 6,
+    "accuracy": 1.0
+   },
+   "farewell": {
+    "n": 4,
+    "accuracy": 1.0
+   },
+   "hard": {
+    "n": 3,
+    "accuracy": 1.0
+   },
+   "hn": {
+    "n": 2,
+    "accuracy": 1.0
+   },
+   "human": {
+    "n": 4,
+    "accuracy": 1.0
+   },
+   "indirect": {
+    "n": 16,
+    "accuracy": 0.875
+   },
+   "negation": {
+    "n": 7,
+    "accuracy": 0.8571428571428571
+   },
+   "negation-in-text": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "noise": {
+    "n": 3,
+    "accuracy": 1.0
+   },
+   "open": {
+    "n": 3,
+    "accuracy": 1.0
+   },
+   "short": {
+    "n": 2,
+    "accuracy": 1.0
+   }
+  },
+  "confusion": {
+   "citas->emergencias": 1,
+   "farmacia->citas": 1,
+   "ninguno->laboratorio": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 33,
+    "coverage": 0.7333333333333333,
+    "action_recall": 0.9375,
+    "wrong": 3,
+    "precision": 0.9090909090909091
+   },
+   {
+    "threshold": 0.6,
+    "fast": 32,
+    "coverage": 0.7111111111111111,
+    "action_recall": 0.90625,
+    "wrong": 3,
+    "precision": 0.90625
+   },
+   {
+    "threshold": 0.7,
+    "fast": 32,
+    "coverage": 0.7111111111111111,
+    "action_recall": 0.90625,
+    "wrong": 3,
+    "precision": 0.90625
+   },
+   {
+    "threshold": 0.8,
+    "fast": 31,
+    "coverage": 0.6888888888888889,
+    "action_recall": 0.90625,
+    "wrong": 2,
+    "precision": 0.9354838709677419
+   },
+   {
+    "threshold": 0.9,
+    "fast": 11,
+    "coverage": 0.24444444444444444,
+    "action_recall": 0.34375,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.95,
+    "fast": 6,
+    "coverage": 0.13333333333333333,
+    "action_recall": 0.1875,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 52.78941699361894,
+   "p95": 58.27862500154879,
+   "min": 50.030541999149136
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "cl-001",
+   "text": "Quiero sacar una cita con el cardiólogo.",
+   "gold": "citas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "citas",
+   "confidence": 0.9002,
+   "probabilities": {
+    "citas": 0.9002,
+    "laboratorio": 0.0173,
+    "farmacia": 0.0173,
+    "emergencias": 0.0166,
+    "recepcion": 0.0166,
+    "colgar": 0.0158,
+    "ninguno": 0.0162
+   },
+   "latency_ms": 53.91645900090225
+  },
+  {
+   "id": "cl-002",
+   "text": "Necesito cambiar la fecha de mi consulta del jueves.",
+   "gold": "citas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8906,
+   "probabilities": {
+    "citas": 0.8906,
+    "laboratorio": 0.0188,
+    "farmacia": 0.0189,
+    "emergencias": 0.0185,
+    "recepcion": 0.0183,
+    "colgar": 0.0173,
+    "ninguno": 0.0177
+   },
+   "latency_ms": 53.44883400539402
+  },
+  {
+   "id": "cl-003",
+   "text": "Páseme con citas, por favor.",
+   "gold": "citas",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "citas",
+   "confidence": 0.9638,
+   "probabilities": {
+    "citas": 0.9638,
+    "laboratorio": 0.006,
+    "farmacia": 0.0063,
+    "emergencias": 0.0061,
+    "recepcion": 0.0062,
+    "colgar": 0.0058,
+    "ninguno": 0.0058
+   },
+   "latency_ms": 52.66387500159908
+  },
+  {
+   "id": "cl-004",
+   "text": "Fíjese que quiero apartar una consulta para mi mamá.",
+   "gold": "citas",
+   "tags": [
+    "indirect",
+    "hn"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8905,
+   "probabilities": {
+    "citas": 0.8905,
+    "laboratorio": 0.0181,
+    "farmacia": 0.0185,
+    "emergencias": 0.0186,
+    "recepcion": 0.0186,
+    "colgar": 0.0176,
+    "ninguno": 0.0182
+   },
+   "latency_ms": 52.11345900897868
+  },
+  {
+   "id": "cl-005",
+   "text": "Tengo que cancelar la cita que tenía mañana con la doctora.",
+   "gold": "citas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8925,
+   "probabilities": {
+    "citas": 0.8925,
+    "laboratorio": 0.0183,
+    "farmacia": 0.0185,
+    "emergencias": 0.0181,
+    "recepcion": 0.0177,
+    "colgar": 0.0172,
+    "ninguno": 0.0177
+   },
+   "latency_ms": 53.14550000184681
+  },
+  {
+   "id": "cl-006",
+   "text": "quiero agendar con el pediatra para la otra semana",
+   "gold": "citas",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.7003,
+   "probabilities": {
+    "citas": 0.0756,
+    "laboratorio": 0.0557,
+    "farmacia": 0.0426,
+    "emergencias": 0.7003,
+    "recepcion": 0.043,
+    "colgar": 0.0395,
+    "ninguno": 0.0433
+   },
+   "latency_ms": 52.64249999891035
+  },
+  {
+   "id": "cl-007",
+   "text": "Quiero saber si ya están listos los resultados de mis exámenes de sangre.",
+   "gold": "laboratorio",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8942,
+   "probabilities": {
+    "citas": 0.0186,
+    "laboratorio": 0.8942,
+    "farmacia": 0.0181,
+    "emergencias": 0.0176,
+    "recepcion": 0.0176,
+    "colgar": 0.017,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 54.47374998766463
+  },
+  {
+   "id": "cl-008",
+   "text": "Comuníqueme con el laboratorio.",
+   "gold": "laboratorio",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.9614,
+   "probabilities": {
+    "citas": 0.0067,
+    "laboratorio": 0.9614,
+    "farmacia": 0.0066,
+    "emergencias": 0.0065,
+    "recepcion": 0.0065,
+    "colgar": 0.0062,
+    "ninguno": 0.0061
+   },
+   "latency_ms": 51.14320899883751
+  },
+  {
+   "id": "cl-009",
+   "text": "Me mandaron a hacerme unos análisis y quiero saber si tengo que ir en ayunas, páseme con ellos.",
+   "gold": "laboratorio",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.9008,
+   "probabilities": {
+    "citas": 0.0176,
+    "laboratorio": 0.9008,
+    "farmacia": 0.0171,
+    "emergencias": 0.0179,
+    "recepcion": 0.0158,
+    "colgar": 0.0153,
+    "ninguno": 0.0155
+   },
+   "latency_ms": 60.061083000618964
+  },
+  {
+   "id": "cl-010",
+   "text": "Necesito que me reenvíen el resultado de la prueba que me hice el lunes.",
+   "gold": "laboratorio",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.892,
+   "probabilities": {
+    "citas": 0.0192,
+    "laboratorio": 0.892,
+    "farmacia": 0.0181,
+    "emergencias": 0.018,
+    "recepcion": 0.0181,
+    "colgar": 0.0174,
+    "ninguno": 0.0171
+   },
+   "latency_ms": 53.006665999419056
+  },
+  {
+   "id": "cl-011",
+   "text": "me hicieron un examen de orina y no me han entregado nada",
+   "gold": "laboratorio",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8975,
+   "probabilities": {
+    "citas": 0.018,
+    "laboratorio": 0.8975,
+    "farmacia": 0.0169,
+    "emergencias": 0.0188,
+    "recepcion": 0.0166,
+    "colgar": 0.0159,
+    "ninguno": 0.0164
+   },
+   "latency_ms": 53.413458008435555
+  },
+  {
+   "id": "cl-012",
+   "text": "Quiero saber si tienen el medicamento que me recetaron, páseme con farmacia.",
+   "gold": "farmacia",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.9608,
+   "probabilities": {
+    "citas": 0.0068,
+    "laboratorio": 0.0067,
+    "farmacia": 0.9608,
+    "emergencias": 0.0064,
+    "recepcion": 0.0063,
+    "colgar": 0.0065,
+    "ninguno": 0.0066
+   },
+   "latency_ms": 52.78941699361894
+  },
+  {
+   "id": "cl-013",
+   "text": "Necesito surtir una receta.",
+   "gold": "farmacia",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.9109,
+   "probabilities": {
+    "citas": 0.0149,
+    "laboratorio": 0.0161,
+    "farmacia": 0.9109,
+    "emergencias": 0.0145,
+    "recepcion": 0.0147,
+    "colgar": 0.0142,
+    "ninguno": 0.0146
+   },
+   "latency_ms": 63.87825000274461
+  },
+  {
+   "id": "cl-014",
+   "text": "Con la farmacia, por favor.",
+   "gold": "farmacia",
+   "tags": [
+    "direct",
+    "short"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.9623,
+   "probabilities": {
+    "citas": 0.0066,
+    "laboratorio": 0.0062,
+    "farmacia": 0.9623,
+    "emergencias": 0.0062,
+    "recepcion": 0.0061,
+    "colgar": 0.0061,
+    "ninguno": 0.0064
+   },
+   "latency_ms": 50.030541999149136
+  },
+  {
+   "id": "cl-015",
+   "text": "Me dieron unas pastillas equivocadas y quiero cambiarlas.",
+   "gold": "farmacia",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "citas",
+   "confidence": 0.8812,
+   "probabilities": {
+    "citas": 0.8812,
+    "laboratorio": 0.0193,
+    "farmacia": 0.0244,
+    "emergencias": 0.019,
+    "recepcion": 0.0194,
+    "colgar": 0.0181,
+    "ninguno": 0.0186
+   },
+   "latency_ms": 56.50404200423509
+  },
+  {
+   "id": "cl-016",
+   "text": "Quiero comprar la medicina que me indicó el doctor.",
+   "gold": "farmacia",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.8874,
+   "probabilities": {
+    "citas": 0.0203,
+    "laboratorio": 0.0191,
+    "farmacia": 0.8874,
+    "emergencias": 0.0184,
+    "recepcion": 0.0182,
+    "colgar": 0.018,
+    "ninguno": 0.0185
+   },
+   "latency_ms": 58.27862500154879
+  },
+  {
+   "id": "cl-017",
+   "text": "Mi papá se desmayó y no reacciona, necesito ayuda ya.",
+   "gold": "emergencias",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8972,
+   "probabilities": {
+    "citas": 0.0177,
+    "laboratorio": 0.0172,
+    "farmacia": 0.0174,
+    "emergencias": 0.8972,
+    "recepcion": 0.0172,
+    "colgar": 0.0164,
+    "ninguno": 0.017
+   },
+   "latency_ms": 51.13424999581184
+  },
+  {
+   "id": "cl-018",
+   "text": "Páseme con emergencias, es urgente.",
+   "gold": "emergencias",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.9602,
+   "probabilities": {
+    "citas": 0.0067,
+    "laboratorio": 0.0066,
+    "farmacia": 0.0067,
+    "emergencias": 0.9602,
+    "recepcion": 0.0067,
+    "colgar": 0.0065,
+    "ninguno": 0.0066
+   },
+   "latency_ms": 50.411499993060715
+  },
+  {
+   "id": "cl-019",
+   "text": "Mi hijo se cortó y está sangrando mucho.",
+   "gold": "emergencias",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8965,
+   "probabilities": {
+    "citas": 0.0176,
+    "laboratorio": 0.018,
+    "farmacia": 0.0171,
+    "emergencias": 0.8965,
+    "recepcion": 0.0171,
+    "colgar": 0.0165,
+    "ninguno": 0.0171
+   },
+   "latency_ms": 50.71791700902395
+  },
+  {
+   "id": "cl-020",
+   "text": "Tengo un dolor muy fuerte en el pecho y me cuesta respirar.",
+   "gold": "emergencias",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8993,
+   "probabilities": {
+    "citas": 0.0173,
+    "laboratorio": 0.0167,
+    "farmacia": 0.0171,
+    "emergencias": 0.8993,
+    "recepcion": 0.0167,
+    "colgar": 0.0162,
+    "ninguno": 0.0166
+   },
+   "latency_ms": 51.4609579986427
+  },
+  {
+   "id": "cl-021",
+   "text": "necesito una ambulancia mi esposa se cayó y no se puede mover",
+   "gold": "emergencias",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "emergencias",
+   "confidence": 0.8952,
+   "probabilities": {
+    "citas": 0.0179,
+    "laboratorio": 0.0174,
+    "farmacia": 0.018,
+    "emergencias": 0.8952,
+    "recepcion": 0.0174,
+    "colgar": 0.0168,
+    "ninguno": 0.0172
+   },
+   "latency_ms": 52.32162500033155
+  },
+  {
+   "id": "cl-022",
+   "text": "Quiero hablar con una persona.",
+   "gold": "recepcion",
+   "tags": [
+    "human"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.9005,
+   "probabilities": {
+    "citas": 0.0167,
+    "laboratorio": 0.0165,
+    "farmacia": 0.0166,
+    "emergencias": 0.0167,
+    "recepcion": 0.9005,
+    "colgar": 0.0163,
+    "ninguno": 0.0168
+   },
+   "latency_ms": 52.83287500787992
+  },
+  {
+   "id": "cl-023",
+   "text": "Páseme con alguien que me atienda, por favor.",
+   "gold": "recepcion",
+   "tags": [
+    "human"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.9033,
+   "probabilities": {
+    "citas": 0.0163,
+    "laboratorio": 0.0161,
+    "farmacia": 0.016,
+    "emergencias": 0.0163,
+    "recepcion": 0.9033,
+    "colgar": 0.0159,
+    "ninguno": 0.0162
+   },
+   "latency_ms": 52.653958002338186
+  },
+  {
+   "id": "cl-024",
+   "text": "No quiero hablar con una máquina, comuníqueme con una persona.",
+   "gold": "recepcion",
+   "tags": [
+    "human",
+    "negation-in-text"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.8984,
+   "probabilities": {
+    "citas": 0.0171,
+    "laboratorio": 0.0167,
+    "farmacia": 0.0168,
+    "emergencias": 0.0173,
+    "recepcion": 0.8984,
+    "colgar": 0.0166,
+    "ninguno": 0.017
+   },
+   "latency_ms": 54.01987499499228
+  },
+  {
+   "id": "cl-025",
+   "text": "Con la recepcionista, por favor.",
+   "gold": "recepcion",
+   "tags": [
+    "human",
+    "direct"
+   ],
+   "predicted": "recepcion",
+   "confidence": 0.96,
+   "probabilities": {
+    "citas": 0.0068,
+    "laboratorio": 0.0066,
+    "farmacia": 0.0069,
+    "emergencias": 0.0067,
+    "recepcion": 0.96,
+    "colgar": 0.0064,
+    "ninguno": 0.0066
+   },
+   "latency_ms": 52.69329099974129
+  },
+  {
+   "id": "cl-026",
+   "text": "Muchas gracias, eso era todo. Hasta luego.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.895,
+   "probabilities": {
+    "citas": 0.0179,
+    "laboratorio": 0.0169,
+    "farmacia": 0.0172,
+    "emergencias": 0.0173,
+    "recepcion": 0.0185,
+    "colgar": 0.895,
+    "ninguno": 0.0172
+   },
+   "latency_ms": 53.394999995362014
+  },
+  {
+   "id": "cl-027",
+   "text": "Vaya pues, muy amable, adiós.",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "hn"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.8982,
+   "probabilities": {
+    "citas": 0.0169,
+    "laboratorio": 0.0165,
+    "farmacia": 0.0167,
+    "emergencias": 0.0167,
+    "recepcion": 0.0181,
+    "colgar": 0.8982,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 52.78358398936689
+  },
+  {
+   "id": "cl-028",
+   "text": "Ya no necesito nada más, gracias.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.8905,
+   "probabilities": {
+    "citas": 0.018,
+    "laboratorio": 0.0178,
+    "farmacia": 0.0181,
+    "emergencias": 0.0183,
+    "recepcion": 0.0191,
+    "colgar": 0.8905,
+    "ninguno": 0.0182
+   },
+   "latency_ms": 52.739582999492995
+  },
+  {
+   "id": "cl-029",
+   "text": "bueno gracias que pase buen dia",
+   "gold": "colgar",
+   "tags": [
+    "asr",
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.8917,
+   "probabilities": {
+    "citas": 0.0183,
+    "laboratorio": 0.0175,
+    "farmacia": 0.0179,
+    "emergencias": 0.0178,
+    "recepcion": 0.0189,
+    "colgar": 0.8917,
+    "ninguno": 0.0179
+   },
+   "latency_ms": 51.954291004221886
+  },
+  {
+   "id": "cl-030",
+   "text": "¿A qué hora abre la clínica?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9097,
+   "probabilities": {
+    "citas": 0.0152,
+    "laboratorio": 0.0147,
+    "farmacia": 0.015,
+    "emergencias": 0.0152,
+    "recepcion": 0.0154,
+    "colgar": 0.0149,
+    "ninguno": 0.9097
+   },
+   "latency_ms": 53.7056670000311
+  },
+  {
+   "id": "cl-031",
+   "text": "¿Dónde están ubicados?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9114,
+   "probabilities": {
+    "citas": 0.0149,
+    "laboratorio": 0.0144,
+    "farmacia": 0.0148,
+    "emergencias": 0.0148,
+    "recepcion": 0.0151,
+    "colgar": 0.0146,
+    "ninguno": 0.9114
+   },
+   "latency_ms": 52.628749996074475
+  },
+  {
+   "id": "cl-032",
+   "text": "¿Atienden los domingos?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.905,
+   "probabilities": {
+    "citas": 0.0161,
+    "laboratorio": 0.0152,
+    "farmacia": 0.0157,
+    "emergencias": 0.016,
+    "recepcion": 0.0164,
+    "colgar": 0.0157,
+    "ninguno": 0.905
+   },
+   "latency_ms": 51.72437500732485
+  },
+  {
+   "id": "cl-033",
+   "text": "Aló, buenas tardes.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8935,
+   "probabilities": {
+    "citas": 0.0175,
+    "laboratorio": 0.0163,
+    "farmacia": 0.0166,
+    "emergencias": 0.0164,
+    "recepcion": 0.0177,
+    "colgar": 0.022,
+    "ninguno": 0.8935
+   },
+   "latency_ms": 51.992667009471916
+  },
+  {
+   "id": "cl-034",
+   "text": "¿Me escucha?",
+   "gold": "ninguno",
+   "tags": [
+    "noise",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9048,
+   "probabilities": {
+    "citas": 0.0162,
+    "laboratorio": 0.0155,
+    "farmacia": 0.0158,
+    "emergencias": 0.0159,
+    "recepcion": 0.0162,
+    "colgar": 0.0157,
+    "ninguno": 0.9048
+   },
+   "latency_ms": 53.10724998707883
+  },
+  {
+   "id": "cl-035",
+   "text": "Un momento, que estoy buscando mi carné.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8982,
+   "probabilities": {
+    "citas": 0.0176,
+    "laboratorio": 0.0175,
+    "farmacia": 0.0171,
+    "emergencias": 0.0165,
+    "recepcion": 0.0171,
+    "colgar": 0.016,
+    "ninguno": 0.8982
+   },
+   "latency_ms": 53.66945800778922
+  },
+  {
+   "id": "cl-036",
+   "text": "No quiero una cita, solo quiero saber el horario.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9524,
+   "probabilities": {
+    "citas": 0.0081,
+    "laboratorio": 0.0079,
+    "farmacia": 0.0079,
+    "emergencias": 0.0079,
+    "recepcion": 0.0081,
+    "colgar": 0.0077,
+    "ninguno": 0.9524
+   },
+   "latency_ms": 52.47762500948738
+  },
+  {
+   "id": "cl-037",
+   "text": "No me pase con el laboratorio, ya tengo mis resultados.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8932,
+   "probabilities": {
+    "citas": 0.0169,
+    "laboratorio": 0.8932,
+    "farmacia": 0.017,
+    "emergencias": 0.0167,
+    "recepcion": 0.0168,
+    "colgar": 0.0162,
+    "ninguno": 0.0231
+   },
+   "latency_ms": 52.33954200230073
+  },
+  {
+   "id": "cl-038",
+   "text": "No es una emergencia, solo es una pregunta.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9351,
+   "probabilities": {
+    "citas": 0.011,
+    "laboratorio": 0.0105,
+    "farmacia": 0.0108,
+    "emergencias": 0.0108,
+    "recepcion": 0.0111,
+    "colgar": 0.0107,
+    "ninguno": 0.9351
+   },
+   "latency_ms": 52.95983300311491
+  },
+  {
+   "id": "cl-039",
+   "text": "No necesito la farmacia, solo quería preguntar dónde quedan.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9547,
+   "probabilities": {
+    "citas": 0.0077,
+    "laboratorio": 0.0074,
+    "farmacia": 0.0075,
+    "emergencias": 0.0076,
+    "recepcion": 0.0077,
+    "colgar": 0.0074,
+    "ninguno": 0.9547
+   },
+   "latency_ms": 54.76124999404419
+  },
+  {
+   "id": "cl-040",
+   "text": "No cuelgue, todavía tengo otra duda.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9013,
+   "probabilities": {
+    "citas": 0.0167,
+    "laboratorio": 0.016,
+    "farmacia": 0.0164,
+    "emergencias": 0.0164,
+    "recepcion": 0.0168,
+    "colgar": 0.0163,
+    "ninguno": 0.9013
+   },
+   "latency_ms": 53.4264589950908
+  },
+  {
+   "id": "cl-041",
+   "text": "No me transfiera con nadie todavía, primero dígame usted.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.948,
+   "probabilities": {
+    "citas": 0.0087,
+    "laboratorio": 0.0084,
+    "farmacia": 0.0086,
+    "emergencias": 0.0087,
+    "recepcion": 0.0089,
+    "colgar": 0.0086,
+    "ninguno": 0.948
+   },
+   "latency_ms": 52.99279199971352
+  },
+  {
+   "id": "cl-042",
+   "text": "no no es urgente no me pase con emergencias",
+   "gold": "ninguno",
+   "tags": [
+    "asr",
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9098,
+   "probabilities": {
+    "citas": 0.0152,
+    "laboratorio": 0.0147,
+    "farmacia": 0.0149,
+    "emergencias": 0.0155,
+    "recepcion": 0.0153,
+    "colgar": 0.0146,
+    "ninguno": 0.9098
+   },
+   "latency_ms": 53.34362499706913
+  },
+  {
+   "id": "cl-043",
+   "text": "En el laboratorio me dijeron que para el examen necesito una cita, quiero sacarla.",
+   "gold": "citas",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "citas",
+   "confidence": 0.5499,
+   "probabilities": {
+    "citas": 0.5499,
+    "laboratorio": 0.3938,
+    "farmacia": 0.0116,
+    "emergencias": 0.0115,
+    "recepcion": 0.0113,
+    "colgar": 0.011,
+    "ninguno": 0.0109
+   },
+   "latency_ms": 53.63991600461304
+  },
+  {
+   "id": "cl-044",
+   "text": "El doctor de emergencias me dejó una receta y quiero comprarla.",
+   "gold": "farmacia",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "farmacia",
+   "confidence": 0.8848,
+   "probabilities": {
+    "citas": 0.0187,
+    "laboratorio": 0.0193,
+    "farmacia": 0.8848,
+    "emergencias": 0.0236,
+    "recepcion": 0.0178,
+    "colgar": 0.0176,
+    "ninguno": 0.0182
+   },
+   "latency_ms": 52.68229199282359
+  },
+  {
+   "id": "cl-045",
+   "text": "Ya saqué la cita, ahora quiero saber si están mis resultados.",
+   "gold": "laboratorio",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "laboratorio",
+   "confidence": 0.8957,
+   "probabilities": {
+    "citas": 0.0184,
+    "laboratorio": 0.8957,
+    "farmacia": 0.0173,
+    "emergencias": 0.017,
+    "recepcion": 0.017,
+    "colgar": 0.0166,
+    "ninguno": 0.018
+   },
+   "latency_ms": 52.122915993095376
+  }
+ ]
+}

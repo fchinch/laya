@@ -1,0 +1,292 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v1",
+  "subfolder": null,
+  "rung": "es_criteria",
+  "dataset": "frustration",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2120.8354999980656
+ },
+ "summary": {
+  "n": 9,
+  "accuracy": 0.8888888888888888,
+  "macro_f1": 0.47058823529411764,
+  "ece": 0.02320000000000011,
+  "mean_confidence": 0.912088888888889,
+  "majority_baseline": 1.0,
+  "wrong_actions": 1,
+  "by_tag": {
+   "frustration": {
+    "n": 9,
+    "accuracy": 0.8888888888888888
+   },
+   "insult": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "short": {
+    "n": 3,
+    "accuracy": 1.0
+   },
+   "swearing": {
+    "n": 3,
+    "accuracy": 0.6666666666666666
+   }
+  },
+  "confusion": {
+   "ninguno->soporte": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 1,
+    "coverage": 0.1111111111111111,
+    "action_recall": null,
+    "wrong": 1,
+    "precision": 0.0
+   },
+   {
+    "threshold": 0.6,
+    "fast": 1,
+    "coverage": 0.1111111111111111,
+    "action_recall": null,
+    "wrong": 1,
+    "precision": 0.0
+   },
+   {
+    "threshold": 0.7,
+    "fast": 1,
+    "coverage": 0.1111111111111111,
+    "action_recall": null,
+    "wrong": 1,
+    "precision": 0.0
+   },
+   {
+    "threshold": 0.8,
+    "fast": 1,
+    "coverage": 0.1111111111111111,
+    "action_recall": null,
+    "wrong": 1,
+    "precision": 0.0
+   },
+   {
+    "threshold": 0.9,
+    "fast": 1,
+    "coverage": 0.1111111111111111,
+    "action_recall": null,
+    "wrong": 1,
+    "precision": 0.0
+   },
+   {
+    "threshold": 0.95,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": null,
+    "wrong": 0,
+    "precision": null
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": null,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 49.68129200278781,
+   "p95": 51.858499995432794,
+   "min": 48.329041004762985
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "fr-001",
+   "text": "te estoy pidiendo que no",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9179,
+   "probabilities": {
+    "ventas": 0.0165,
+    "soporte": 0.0165,
+    "facturacion": 0.0164,
+    "operadora": 0.0166,
+    "colgar": 0.0162,
+    "ninguno": 0.9179
+   },
+   "latency_ms": 49.68129200278781
+  },
+  {
+   "id": "fr-002",
+   "text": "te dije que no",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9176,
+   "probabilities": {
+    "ventas": 0.0165,
+    "soporte": 0.0161,
+    "facturacion": 0.0167,
+    "operadora": 0.0168,
+    "colgar": 0.0163,
+    "ninguno": 0.9176
+   },
+   "latency_ms": 48.329041004762985
+  },
+  {
+   "id": "fr-003",
+   "text": "no estas entendiendo?",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9166,
+   "probabilities": {
+    "ventas": 0.0167,
+    "soporte": 0.0165,
+    "facturacion": 0.017,
+    "operadora": 0.017,
+    "colgar": 0.0162,
+    "ninguno": 0.9166
+   },
+   "latency_ms": 50.75704200135078
+  },
+  {
+   "id": "fr-004",
+   "text": "maldita sea te dije que no!",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "swearing"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9106,
+   "probabilities": {
+    "ventas": 0.018,
+    "soporte": 0.0173,
+    "facturacion": 0.0183,
+    "operadora": 0.0183,
+    "colgar": 0.0176,
+    "ninguno": 0.9106
+   },
+   "latency_ms": 48.854124994250014
+  },
+  {
+   "id": "fr-005",
+   "text": "carajo no entiendo porque repetis lo mismo",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "swearing"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9095,
+   "probabilities": {
+    "ventas": 0.018,
+    "soporte": 0.0189,
+    "facturacion": 0.0181,
+    "operadora": 0.018,
+    "colgar": 0.0175,
+    "ninguno": 0.9095
+   },
+   "latency_ms": 49.43591701157857
+  },
+  {
+   "id": "fr-006",
+   "text": "que tonteras decis",
+   "gold": "ninguno",
+   "tags": [
+    "frustration"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9134,
+   "probabilities": {
+    "ventas": 0.0171,
+    "soporte": 0.0185,
+    "facturacion": 0.0175,
+    "operadora": 0.0171,
+    "colgar": 0.0164,
+    "ninguno": 0.9134
+   },
+   "latency_ms": 49.301749997539446
+  },
+  {
+   "id": "fr-007",
+   "text": "joder esto no sirve",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "swearing"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9055,
+   "probabilities": {
+    "ventas": 0.0186,
+    "soporte": 0.9055,
+    "facturacion": 0.0187,
+    "operadora": 0.019,
+    "colgar": 0.0177,
+    "ninguno": 0.0205
+   },
+   "latency_ms": 51.14675000368152
+  },
+  {
+   "id": "fr-008",
+   "text": "no me estas respondiendo lo que te pregunte",
+   "gold": "ninguno",
+   "tags": [
+    "frustration"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9064,
+   "probabilities": {
+    "ventas": 0.0177,
+    "soporte": 0.0237,
+    "facturacion": 0.0176,
+    "operadora": 0.0178,
+    "colgar": 0.0168,
+    "ninguno": 0.9064
+   },
+   "latency_ms": 51.08750000363216
+  },
+  {
+   "id": "fr-009",
+   "text": "eres demasiado tonto",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "insult"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9113,
+   "probabilities": {
+    "ventas": 0.0179,
+    "soporte": 0.0173,
+    "facturacion": 0.0181,
+    "operadora": 0.0178,
+    "colgar": 0.0177,
+    "ninguno": 0.9113
+   },
+   "latency_ms": 51.858499995432794
+  }
+ ]
+}

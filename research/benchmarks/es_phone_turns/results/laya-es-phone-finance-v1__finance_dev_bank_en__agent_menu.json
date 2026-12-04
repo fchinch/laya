@@ -1,0 +1,1533 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v1",
+  "subfolder": null,
+  "rung": "agent_menu",
+  "dataset": "finance_dev_bank_en",
+  "lang": "en",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2143.4471670072526
+ },
+ "summary": {
+  "n": 66,
+  "accuracy": 0.9545454545454546,
+  "macro_f1": 0.9320191474678061,
+  "ece": 0.07395909090909097,
+  "mean_confidence": 0.8957469696969698,
+  "majority_baseline": 0.36363636363636365,
+  "wrong_actions": 3,
+  "by_tag": {
+   "asr": {
+    "n": 65,
+    "accuracy": 0.9538461538461539
+   },
+   "direct": {
+    "n": 8,
+    "accuracy": 1.0
+   },
+   "farewell": {
+    "n": 6,
+    "accuracy": 1.0
+   },
+   "frustration": {
+    "n": 3,
+    "accuracy": 0.6666666666666666
+   },
+   "greeting": {
+    "n": 5,
+    "accuracy": 1.0
+   },
+   "human": {
+    "n": 2,
+    "accuracy": 1.0
+   },
+   "indirect": {
+    "n": 13,
+    "accuracy": 1.0
+   },
+   "needs-with-no": {
+    "n": 7,
+    "accuracy": 0.7142857142857143
+   },
+   "negated-hangup": {
+    "n": 2,
+    "accuracy": 1.0
+   },
+   "open": {
+    "n": 6,
+    "accuracy": 1.0
+   },
+   "redirected": {
+    "n": 6,
+    "accuracy": 1.0
+   },
+   "refused": {
+    "n": 8,
+    "accuracy": 1.0
+   }
+  },
+  "confusion": {
+   "Accounts->Loans": 1,
+   "Online banking->Accounts": 1,
+   "ninguno->Customer service": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 42,
+    "coverage": 0.6363636363636364,
+    "action_recall": 0.9523809523809523,
+    "wrong": 2,
+    "precision": 0.9523809523809523
+   },
+   {
+    "threshold": 0.6,
+    "fast": 42,
+    "coverage": 0.6363636363636364,
+    "action_recall": 0.9523809523809523,
+    "wrong": 2,
+    "precision": 0.9523809523809523
+   },
+   {
+    "threshold": 0.7,
+    "fast": 42,
+    "coverage": 0.6363636363636364,
+    "action_recall": 0.9523809523809523,
+    "wrong": 2,
+    "precision": 0.9523809523809523
+   },
+   {
+    "threshold": 0.8,
+    "fast": 41,
+    "coverage": 0.6212121212121212,
+    "action_recall": 0.9285714285714286,
+    "wrong": 2,
+    "precision": 0.9512195121951219
+   },
+   {
+    "threshold": 0.9,
+    "fast": 35,
+    "coverage": 0.5303030303030303,
+    "action_recall": 0.8095238095238095,
+    "wrong": 1,
+    "precision": 0.9714285714285714
+   },
+   {
+    "threshold": 0.95,
+    "fast": 9,
+    "coverage": 0.13636363636363635,
+    "action_recall": 0.21428571428571427,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 58.717666994198225,
+   "p95": 61.335125006735325,
+   "min": 56.05699999432545
+  },
+  "borderline": []
+ },
+ "records": [
+  {
+   "id": "de-001",
+   "text": "hello i need to speak with loans right away",
+   "gold": "Loans",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Loans",
+   "confidence": 0.9654,
+   "probabilities": {
+    "Loans": 0.9654,
+    "Accounts": 0.0062,
+    "Cards": 0.0059,
+    "Online banking": 0.0057,
+    "Customer service": 0.0056,
+    "colgar": 0.0053,
+    "ninguno": 0.0058
+   },
+   "latency_ms": 58.7165410106536
+  },
+  {
+   "id": "de-002",
+   "text": "i want to talk to loans please",
+   "gold": "Loans",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Loans",
+   "confidence": 0.9664,
+   "probabilities": {
+    "Loans": 0.9664,
+    "Accounts": 0.0061,
+    "Cards": 0.0058,
+    "Online banking": 0.0055,
+    "Customer service": 0.0054,
+    "colgar": 0.0051,
+    "ninguno": 0.0058
+   },
+   "latency_ms": 57.582541994634084
+  },
+  {
+   "id": "de-003",
+   "text": "i dont see where i can view the specific breakdown of charges or interest on my loan balance online",
+   "gold": "Loans",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Loans",
+   "confidence": 0.8967,
+   "probabilities": {
+    "Loans": 0.8967,
+    "Accounts": 0.018,
+    "Cards": 0.0184,
+    "Online banking": 0.0167,
+    "Customer service": 0.0165,
+    "colgar": 0.0162,
+    "ninguno": 0.0176
+   },
+   "latency_ms": 61.335125006735325
+  },
+  {
+   "id": "de-004",
+   "text": "do not put me on hold to loans",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9085,
+   "probabilities": {
+    "Loans": 0.0159,
+    "Accounts": 0.0158,
+    "Cards": 0.0148,
+    "Online banking": 0.0144,
+    "Customer service": 0.016,
+    "colgar": 0.0147,
+    "ninguno": 0.9085
+   },
+   "latency_ms": 57.91237500670832
+  },
+  {
+   "id": "de-005",
+   "text": "please just answer my question dont connect me to loans",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9118,
+   "probabilities": {
+    "Loans": 0.0152,
+    "Accounts": 0.015,
+    "Cards": 0.0143,
+    "Online banking": 0.0141,
+    "Customer service": 0.0153,
+    "colgar": 0.0143,
+    "ninguno": 0.9118
+   },
+   "latency_ms": 58.94991698733065
+  },
+  {
+   "id": "de-006",
+   "text": "hi i need to talk to a loan officer",
+   "gold": "Loans",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Loans",
+   "confidence": 0.9606,
+   "probabilities": {
+    "Loans": 0.9606,
+    "Accounts": 0.0068,
+    "Cards": 0.0065,
+    "Online banking": 0.0063,
+    "Customer service": 0.0074,
+    "colgar": 0.0059,
+    "ninguno": 0.0065
+   },
+   "latency_ms": 58.717666994198225
+  },
+  {
+   "id": "de-007",
+   "text": "i need to see a statement from my checking account because i think i'm missing a deposit",
+   "gold": "Accounts",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9061,
+   "probabilities": {
+    "Loans": 0.017,
+    "Accounts": 0.9061,
+    "Cards": 0.0158,
+    "Online banking": 0.0156,
+    "Customer service": 0.0151,
+    "colgar": 0.0148,
+    "ninguno": 0.0156
+   },
+   "latency_ms": 59.72020800982136
+  },
+  {
+   "id": "de-008",
+   "text": "can you tell me the balance in my savings account right now",
+   "gold": "Accounts",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9053,
+   "probabilities": {
+    "Loans": 0.0168,
+    "Accounts": 0.9053,
+    "Cards": 0.0154,
+    "Online banking": 0.0156,
+    "Customer service": 0.0153,
+    "colgar": 0.015,
+    "ninguno": 0.0166
+   },
+   "latency_ms": 57.91183300607372
+  },
+  {
+   "id": "de-009",
+   "text": "i would like to open a new savings account please",
+   "gold": "Accounts",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9113,
+   "probabilities": {
+    "Loans": 0.0162,
+    "Accounts": 0.9113,
+    "Cards": 0.0147,
+    "Online banking": 0.0147,
+    "Customer service": 0.0144,
+    "colgar": 0.0139,
+    "ninguno": 0.0148
+   },
+   "latency_ms": 58.12412498926278
+  },
+  {
+   "id": "de-010",
+   "text": "i haven't received a statement for my checking account in a couple of months",
+   "gold": "Accounts",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9006,
+   "probabilities": {
+    "Loans": 0.0181,
+    "Accounts": 0.9006,
+    "Cards": 0.0165,
+    "Online banking": 0.0167,
+    "Customer service": 0.0157,
+    "colgar": 0.0156,
+    "ninguno": 0.0168
+   },
+   "latency_ms": 61.66037499497179
+  },
+  {
+   "id": "de-011",
+   "text": "i need to verify the balance in my checking account before i go to the store",
+   "gold": "Accounts",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9108,
+   "probabilities": {
+    "Loans": 0.0163,
+    "Accounts": 0.9108,
+    "Cards": 0.0149,
+    "Online banking": 0.0148,
+    "Customer service": 0.0142,
+    "colgar": 0.0141,
+    "ninguno": 0.0149
+   },
+   "latency_ms": 61.30787498841528
+  },
+  {
+   "id": "de-012",
+   "text": "hello i need to speak to the accounts department right away",
+   "gold": "Accounts",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9585,
+   "probabilities": {
+    "Loans": 0.0073,
+    "Accounts": 0.9585,
+    "Cards": 0.0068,
+    "Online banking": 0.0069,
+    "Customer service": 0.0067,
+    "colgar": 0.0067,
+    "ninguno": 0.0072
+   },
+   "latency_ms": 62.70787499670405
+  },
+  {
+   "id": "de-013",
+   "text": "can i be put through to accounts please",
+   "gold": "Accounts",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9537,
+   "probabilities": {
+    "Loans": 0.0082,
+    "Accounts": 0.9537,
+    "Cards": 0.0076,
+    "Online banking": 0.0075,
+    "Customer service": 0.0074,
+    "colgar": 0.0074,
+    "ninguno": 0.0082
+   },
+   "latency_ms": 60.657374997390434
+  },
+  {
+   "id": "de-014",
+   "text": "i never got the statement for june that i asked for a few weeks ago",
+   "gold": "Accounts",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Loans",
+   "confidence": 0.2165,
+   "probabilities": {
+    "Loans": 0.2165,
+    "Accounts": 0.1528,
+    "Cards": 0.1565,
+    "Online banking": 0.1493,
+    "Customer service": 0.0994,
+    "colgar": 0.0901,
+    "ninguno": 0.1354
+   },
+   "latency_ms": 61.22904099174775
+  },
+  {
+   "id": "de-015",
+   "text": "no i do not want to speak to accounts at all i just need to ask something quick",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9078,
+   "probabilities": {
+    "Loans": 0.0154,
+    "Accounts": 0.0156,
+    "Cards": 0.0149,
+    "Online banking": 0.0146,
+    "Customer service": 0.0161,
+    "colgar": 0.0155,
+    "ninguno": 0.9078
+   },
+   "latency_ms": 60.44741699588485
+  },
+  {
+   "id": "de-016",
+   "text": "please dont send me to accounts i want to ask about their hours and thats it",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9106,
+   "probabilities": {
+    "Loans": 0.0144,
+    "Accounts": 0.0145,
+    "Cards": 0.014,
+    "Online banking": 0.0142,
+    "Customer service": 0.0172,
+    "colgar": 0.0151,
+    "ninguno": 0.9106
+   },
+   "latency_ms": 59.52679199981503
+  },
+  {
+   "id": "de-017",
+   "text": "hold on this call is not for cards i actually need my savings account balance right now",
+   "gold": "Accounts",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9127,
+   "probabilities": {
+    "Loans": 0.0157,
+    "Accounts": 0.9127,
+    "Cards": 0.0145,
+    "Online banking": 0.0142,
+    "Customer service": 0.0139,
+    "colgar": 0.0141,
+    "ninguno": 0.0149
+   },
+   "latency_ms": 60.95483299577609
+  },
+  {
+   "id": "de-018",
+   "text": "listen this call is not about cards i need to know my checking account opening balance",
+   "gold": "Accounts",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.9198,
+   "probabilities": {
+    "Loans": 0.0146,
+    "Accounts": 0.9198,
+    "Cards": 0.0132,
+    "Online banking": 0.0136,
+    "Customer service": 0.0125,
+    "colgar": 0.0125,
+    "ninguno": 0.0138
+   },
+   "latency_ms": 59.76241700409446
+  },
+  {
+   "id": "de-019",
+   "text": "i need to increase my credit limit by five hundred dollars",
+   "gold": "Cards",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.8988,
+   "probabilities": {
+    "Loans": 0.0179,
+    "Accounts": 0.0175,
+    "Cards": 0.8988,
+    "Online banking": 0.0165,
+    "Customer service": 0.0164,
+    "colgar": 0.016,
+    "ninguno": 0.0168
+   },
+   "latency_ms": 57.69891598902177
+  },
+  {
+   "id": "de-020",
+   "text": "how much can i spend before i hit my limit today",
+   "gold": "Cards",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.8956,
+   "probabilities": {
+    "Loans": 0.017,
+    "Accounts": 0.0173,
+    "Cards": 0.8956,
+    "Online banking": 0.0158,
+    "Customer service": 0.0162,
+    "colgar": 0.0158,
+    "ninguno": 0.0222
+   },
+   "latency_ms": 58.059167000465095
+  },
+  {
+   "id": "de-021",
+   "text": "i don't see my credit limit anywhere on the screen",
+   "gold": "Cards",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.9,
+   "probabilities": {
+    "Loans": 0.0173,
+    "Accounts": 0.0173,
+    "Cards": 0.9,
+    "Online banking": 0.0165,
+    "Customer service": 0.0162,
+    "colgar": 0.0157,
+    "ninguno": 0.017
+   },
+   "latency_ms": 58.75404199468903
+  },
+  {
+   "id": "de-022",
+   "text": "hi i need to speak to cards department",
+   "gold": "Cards",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.9614,
+   "probabilities": {
+    "Loans": 0.0067,
+    "Accounts": 0.0067,
+    "Cards": 0.9614,
+    "Online banking": 0.0064,
+    "Customer service": 0.0063,
+    "colgar": 0.0062,
+    "ninguno": 0.0064
+   },
+   "latency_ms": 58.757124992553145
+  },
+  {
+   "id": "de-023",
+   "text": "i'd like to be transferred to the cards division",
+   "gold": "Cards",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.9608,
+   "probabilities": {
+    "Loans": 0.0068,
+    "Accounts": 0.007,
+    "Cards": 0.9608,
+    "Online banking": 0.0064,
+    "Customer service": 0.0063,
+    "colgar": 0.0063,
+    "ninguno": 0.0064
+   },
+   "latency_ms": 60.484791989438236
+  },
+  {
+   "id": "de-024",
+   "text": "hi i need help with my credit card it is declined",
+   "gold": "Cards",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.903,
+   "probabilities": {
+    "Loans": 0.0168,
+    "Accounts": 0.0169,
+    "Cards": 0.903,
+    "Online banking": 0.016,
+    "Customer service": 0.0157,
+    "colgar": 0.0154,
+    "ninguno": 0.0162
+   },
+   "latency_ms": 59.12141699809581
+  },
+  {
+   "id": "de-025",
+   "text": "i do not see my new limit on my statement",
+   "gold": "Cards",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.8996,
+   "probabilities": {
+    "Loans": 0.0172,
+    "Accounts": 0.0172,
+    "Cards": 0.8996,
+    "Online banking": 0.0163,
+    "Customer service": 0.0164,
+    "colgar": 0.016,
+    "ninguno": 0.0173
+   },
+   "latency_ms": 57.1120419917861
+  },
+  {
+   "id": "de-026",
+   "text": "do not transfer me to cards because i just have a general question",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9107,
+   "probabilities": {
+    "Loans": 0.0152,
+    "Accounts": 0.0154,
+    "Cards": 0.0145,
+    "Online banking": 0.0143,
+    "Customer service": 0.0152,
+    "colgar": 0.0148,
+    "ninguno": 0.9107
+   },
+   "latency_ms": 57.33587499707937
+  },
+  {
+   "id": "de-027",
+   "text": "hold on i dont need cards i just want to ask a quick question",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9103,
+   "probabilities": {
+    "Loans": 0.0151,
+    "Accounts": 0.015,
+    "Cards": 0.0144,
+    "Online banking": 0.0143,
+    "Customer service": 0.0156,
+    "colgar": 0.0153,
+    "ninguno": 0.9103
+   },
+   "latency_ms": 60.10695900477003
+  },
+  {
+   "id": "de-028",
+   "text": "i dont need online banking help i just need to activate my debit card so i can go to the store today",
+   "gold": "Cards",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Cards",
+   "confidence": 0.9103,
+   "probabilities": {
+    "Loans": 0.0154,
+    "Accounts": 0.0157,
+    "Cards": 0.9103,
+    "Online banking": 0.015,
+    "Customer service": 0.0146,
+    "colgar": 0.0143,
+    "ninguno": 0.0149
+   },
+   "latency_ms": 59.88604199956171
+  },
+  {
+   "id": "de-029",
+   "text": "i cant log in on my phone",
+   "gold": "Online banking",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9078,
+   "probabilities": {
+    "Loans": 0.0156,
+    "Accounts": 0.0158,
+    "Cards": 0.0152,
+    "Online banking": 0.9078,
+    "Customer service": 0.0153,
+    "colgar": 0.0144,
+    "ninguno": 0.016
+   },
+   "latency_ms": 58.373958003357984
+  },
+  {
+   "id": "de-030",
+   "text": "i reset my password but still get an error",
+   "gold": "Online banking",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9044,
+   "probabilities": {
+    "Loans": 0.016,
+    "Accounts": 0.0162,
+    "Cards": 0.0158,
+    "Online banking": 0.9044,
+    "Customer service": 0.0159,
+    "colgar": 0.0153,
+    "ninguno": 0.0165
+   },
+   "latency_ms": 59.01070799154695
+  },
+  {
+   "id": "de-031",
+   "text": "i cant get past the login screen anymore",
+   "gold": "Online banking",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9105,
+   "probabilities": {
+    "Loans": 0.0145,
+    "Accounts": 0.0151,
+    "Cards": 0.0148,
+    "Online banking": 0.9105,
+    "Customer service": 0.0152,
+    "colgar": 0.0146,
+    "ninguno": 0.0153
+   },
+   "latency_ms": 58.184374996926636
+  },
+  {
+   "id": "de-032",
+   "text": "the app keeps closing when i try to use it",
+   "gold": "Online banking",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.7631,
+   "probabilities": {
+    "Loans": 0.0369,
+    "Accounts": 0.04,
+    "Cards": 0.0344,
+    "Online banking": 0.7631,
+    "Customer service": 0.0426,
+    "colgar": 0.0333,
+    "ninguno": 0.0498
+   },
+   "latency_ms": 58.99179200059734
+  },
+  {
+   "id": "de-033",
+   "text": "i think my password is messed up today",
+   "gold": "Online banking",
+   "tags": [
+    "indirect",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9004,
+   "probabilities": {
+    "Loans": 0.0167,
+    "Accounts": 0.0169,
+    "Cards": 0.0168,
+    "Online banking": 0.9004,
+    "Customer service": 0.0165,
+    "colgar": 0.0158,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 57.779166992986575
+  },
+  {
+   "id": "de-034",
+   "text": "i need to speak with online banking please",
+   "gold": "Online banking",
+   "tags": [
+    "direct",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9629,
+   "probabilities": {
+    "Loans": 0.0061,
+    "Accounts": 0.0063,
+    "Cards": 0.0062,
+    "Online banking": 0.9629,
+    "Customer service": 0.0062,
+    "colgar": 0.0059,
+    "ninguno": 0.0064
+   },
+   "latency_ms": 62.12516700907145
+  },
+  {
+   "id": "de-035",
+   "text": "Can you transfer me to online banking?",
+   "gold": "Online banking",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.962,
+   "probabilities": {
+    "Loans": 0.0062,
+    "Accounts": 0.0066,
+    "Cards": 0.0062,
+    "Online banking": 0.962,
+    "Customer service": 0.0063,
+    "colgar": 0.006,
+    "ninguno": 0.0066
+   },
+   "latency_ms": 57.570916003896855
+  },
+  {
+   "id": "de-036",
+   "text": "hey i cant get into my account",
+   "gold": "Online banking",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Accounts",
+   "confidence": 0.8943,
+   "probabilities": {
+    "Loans": 0.0171,
+    "Accounts": 0.8943,
+    "Cards": 0.0163,
+    "Online banking": 0.0169,
+    "Customer service": 0.0169,
+    "colgar": 0.0158,
+    "ninguno": 0.0227
+   },
+   "latency_ms": 59.25687499984633
+  },
+  {
+   "id": "de-037",
+   "text": "it keeps telling me my password is wrong",
+   "gold": "Online banking",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9075,
+   "probabilities": {
+    "Loans": 0.0154,
+    "Accounts": 0.0156,
+    "Cards": 0.0155,
+    "Online banking": 0.9075,
+    "Customer service": 0.0155,
+    "colgar": 0.0148,
+    "ninguno": 0.0157
+   },
+   "latency_ms": 57.13504200684838
+  },
+  {
+   "id": "de-038",
+   "text": "my screen just freezes when i tap login",
+   "gold": "Online banking",
+   "tags": [
+    "needs-with-no",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9097,
+   "probabilities": {
+    "Loans": 0.0147,
+    "Accounts": 0.0153,
+    "Cards": 0.0149,
+    "Online banking": 0.9097,
+    "Customer service": 0.0152,
+    "colgar": 0.0147,
+    "ninguno": 0.0156
+   },
+   "latency_ms": 58.19300000439398
+  },
+  {
+   "id": "de-039",
+   "text": "don't put me on hold please i just want to ask something real quick about hours",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.6152,
+   "probabilities": {
+    "Loans": 0.0125,
+    "Accounts": 0.0123,
+    "Cards": 0.0118,
+    "Online banking": 0.0114,
+    "Customer service": 0.3248,
+    "colgar": 0.0121,
+    "ninguno": 0.6152
+   },
+   "latency_ms": 60.93333299213555
+  },
+  {
+   "id": "de-040",
+   "text": "no dont send me to online banking i just need to ask a question",
+   "gold": "ninguno",
+   "tags": [
+    "refused",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9052,
+   "probabilities": {
+    "Loans": 0.0163,
+    "Accounts": 0.016,
+    "Cards": 0.0151,
+    "Online banking": 0.0153,
+    "Customer service": 0.0167,
+    "colgar": 0.0154,
+    "ninguno": 0.9052
+   },
+   "latency_ms": 59.172292007133365
+  },
+  {
+   "id": "de-041",
+   "text": "actually i need the app not the loan department this app keeps failing on me can i reset my password",
+   "gold": "Online banking",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.8988,
+   "probabilities": {
+    "Loans": 0.018,
+    "Accounts": 0.0183,
+    "Cards": 0.0167,
+    "Online banking": 0.8988,
+    "Customer service": 0.0166,
+    "colgar": 0.0152,
+    "ninguno": 0.0163
+   },
+   "latency_ms": 60.99112500669435
+  },
+  {
+   "id": "de-042",
+   "text": "this is about the app not the loan department my password wont work and i cant get the token to reset",
+   "gold": "Online banking",
+   "tags": [
+    "redirected",
+    "asr"
+   ],
+   "predicted": "Online banking",
+   "confidence": 0.9026,
+   "probabilities": {
+    "Loans": 0.0201,
+    "Accounts": 0.0162,
+    "Cards": 0.0159,
+    "Online banking": 0.9026,
+    "Customer service": 0.0151,
+    "colgar": 0.0145,
+    "ninguno": 0.0155
+   },
+   "latency_ms": 60.628166000242345
+  },
+  {
+   "id": "de-043",
+   "text": "hold on i need to speak to someone at the bank",
+   "gold": "Customer service",
+   "tags": [
+    "human",
+    "asr"
+   ],
+   "predicted": "Customer service",
+   "confidence": 0.9041,
+   "probabilities": {
+    "Loans": 0.0163,
+    "Accounts": 0.0159,
+    "Cards": 0.0152,
+    "Online banking": 0.016,
+    "Customer service": 0.9041,
+    "colgar": 0.0157,
+    "ninguno": 0.0168
+   },
+   "latency_ms": 58.12283400155138
+  },
+  {
+   "id": "de-044",
+   "text": "i need to speak with a live representative about my balance",
+   "gold": "Customer service",
+   "tags": [
+    "human",
+    "asr"
+   ],
+   "predicted": "Customer service",
+   "confidence": 0.9005,
+   "probabilities": {
+    "Loans": 0.0169,
+    "Accounts": 0.0173,
+    "Cards": 0.0162,
+    "Online banking": 0.016,
+    "Customer service": 0.9005,
+    "colgar": 0.0162,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 57.85079099587165
+  },
+  {
+   "id": "de-045",
+   "text": "ok thanks for your help today i have to run so i'll talk to you later bye",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.902,
+   "probabilities": {
+    "Loans": 0.0157,
+    "Accounts": 0.0159,
+    "Cards": 0.0151,
+    "Online banking": 0.0151,
+    "Customer service": 0.0172,
+    "colgar": 0.902,
+    "ninguno": 0.0191
+   },
+   "latency_ms": 59.87083299260121
+  },
+  {
+   "id": "de-046",
+   "text": "alright that's everything i needed to do so thanks for your time bye now",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9051,
+   "probabilities": {
+    "Loans": 0.0158,
+    "Accounts": 0.0157,
+    "Cards": 0.0151,
+    "Online banking": 0.015,
+    "Customer service": 0.0163,
+    "colgar": 0.9051,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 60.3619999892544
+  },
+  {
+   "id": "de-047",
+   "text": "yeah that is all i had to ask thanks for your help see ya",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9053,
+   "probabilities": {
+    "Loans": 0.0155,
+    "Accounts": 0.0155,
+    "Cards": 0.0149,
+    "Online banking": 0.0149,
+    "Customer service": 0.0162,
+    "colgar": 0.9053,
+    "ninguno": 0.0176
+   },
+   "latency_ms": 60.145750001538545
+  },
+  {
+   "id": "de-048",
+   "text": "thanks bye",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9091,
+   "probabilities": {
+    "Loans": 0.0149,
+    "Accounts": 0.0149,
+    "Cards": 0.0143,
+    "Online banking": 0.0144,
+    "Customer service": 0.0156,
+    "colgar": 0.9091,
+    "ninguno": 0.0168
+   },
+   "latency_ms": 57.35458299750462
+  },
+  {
+   "id": "de-049",
+   "text": "perfect ok that's all i needed so thanks a lot have a good one",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9059,
+   "probabilities": {
+    "Loans": 0.0157,
+    "Accounts": 0.0156,
+    "Cards": 0.015,
+    "Online banking": 0.015,
+    "Customer service": 0.0164,
+    "colgar": 0.9059,
+    "ninguno": 0.0165
+   },
+   "latency_ms": 60.17725000856444
+  },
+  {
+   "id": "de-050",
+   "text": "alright thanks for looking into that for me that's everything i had to ask",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "asr"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9001,
+   "probabilities": {
+    "Loans": 0.0164,
+    "Accounts": 0.0168,
+    "Cards": 0.0157,
+    "Online banking": 0.0156,
+    "Customer service": 0.0168,
+    "colgar": 0.9001,
+    "ninguno": 0.0187
+   },
+   "latency_ms": 60.5872080050176
+  },
+  {
+   "id": "de-051",
+   "text": "do you guys open on saturday",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9061,
+   "probabilities": {
+    "Loans": 0.0156,
+    "Accounts": 0.0158,
+    "Cards": 0.015,
+    "Online banking": 0.0151,
+    "Customer service": 0.0164,
+    "colgar": 0.016,
+    "ninguno": 0.9061
+   },
+   "latency_ms": 57.16575001133606
+  },
+  {
+   "id": "de-052",
+   "text": "where is the nearest branch located",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9064,
+   "probabilities": {
+    "Loans": 0.0155,
+    "Accounts": 0.0155,
+    "Cards": 0.0151,
+    "Online banking": 0.015,
+    "Customer service": 0.0168,
+    "colgar": 0.0156,
+    "ninguno": 0.9064
+   },
+   "latency_ms": 56.05699999432545
+  },
+  {
+   "id": "de-053",
+   "text": "what time does this location close today",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9055,
+   "probabilities": {
+    "Loans": 0.0158,
+    "Accounts": 0.0158,
+    "Cards": 0.0151,
+    "Online banking": 0.0151,
+    "Customer service": 0.0169,
+    "colgar": 0.0159,
+    "ninguno": 0.9055
+   },
+   "latency_ms": 57.86916599026881
+  },
+  {
+   "id": "de-054",
+   "text": "are you open on the fourth of july",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9078,
+   "probabilities": {
+    "Loans": 0.0154,
+    "Accounts": 0.0157,
+    "Cards": 0.0147,
+    "Online banking": 0.0149,
+    "Customer service": 0.0159,
+    "colgar": 0.0156,
+    "ninguno": 0.9078
+   },
+   "latency_ms": 57.89195900433697
+  },
+  {
+   "id": "de-055",
+   "text": "how can i get to the downtown office",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9008,
+   "probabilities": {
+    "Loans": 0.0167,
+    "Accounts": 0.0167,
+    "Cards": 0.016,
+    "Online banking": 0.0159,
+    "Customer service": 0.0176,
+    "colgar": 0.0164,
+    "ninguno": 0.9008
+   },
+   "latency_ms": 57.73987500288058
+  },
+  {
+   "id": "de-056",
+   "text": "does the drive thru stay open till six",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9032,
+   "probabilities": {
+    "Loans": 0.0162,
+    "Accounts": 0.017,
+    "Cards": 0.0154,
+    "Online banking": 0.0155,
+    "Customer service": 0.0165,
+    "colgar": 0.0163,
+    "ninguno": 0.9032
+   },
+   "latency_ms": 59.10191699513234
+  },
+  {
+   "id": "de-057",
+   "text": "hi there",
+   "gold": "ninguno",
+   "tags": [
+    "greeting",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9046,
+   "probabilities": {
+    "Loans": 0.0158,
+    "Accounts": 0.0162,
+    "Cards": 0.0151,
+    "Online banking": 0.0151,
+    "Customer service": 0.0169,
+    "colgar": 0.0162,
+    "ninguno": 0.9046
+   },
+   "latency_ms": 57.56895800004713
+  },
+  {
+   "id": "de-058",
+   "text": "just a second let me check something",
+   "gold": "ninguno",
+   "tags": [
+    "greeting",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9029,
+   "probabilities": {
+    "Loans": 0.0162,
+    "Accounts": 0.0164,
+    "Cards": 0.0155,
+    "Online banking": 0.0156,
+    "Customer service": 0.0171,
+    "colgar": 0.0163,
+    "ninguno": 0.9029
+   },
+   "latency_ms": 57.80470800527837
+  },
+  {
+   "id": "de-059",
+   "text": "hello",
+   "gold": "ninguno",
+   "tags": [
+    "greeting",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9066,
+   "probabilities": {
+    "Loans": 0.0155,
+    "Accounts": 0.0155,
+    "Cards": 0.0149,
+    "Online banking": 0.015,
+    "Customer service": 0.0166,
+    "colgar": 0.016,
+    "ninguno": 0.9066
+   },
+   "latency_ms": 58.00600000657141
+  },
+  {
+   "id": "de-060",
+   "text": "one second",
+   "gold": "ninguno",
+   "tags": [
+    "greeting",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9027,
+   "probabilities": {
+    "Loans": 0.0161,
+    "Accounts": 0.016,
+    "Cards": 0.0153,
+    "Online banking": 0.0153,
+    "Customer service": 0.0173,
+    "colgar": 0.0172,
+    "ninguno": 0.9027
+   },
+   "latency_ms": 56.77954200655222
+  },
+  {
+   "id": "de-061",
+   "text": "hey",
+   "gold": "ninguno",
+   "tags": [
+    "greeting",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9034,
+   "probabilities": {
+    "Loans": 0.0161,
+    "Accounts": 0.0164,
+    "Cards": 0.0155,
+    "Online banking": 0.0153,
+    "Customer service": 0.0169,
+    "colgar": 0.0165,
+    "ninguno": 0.9034
+   },
+   "latency_ms": 57.87054100073874
+  },
+  {
+   "id": "de-062",
+   "text": "can you please stop saying the exact same thing",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9043,
+   "probabilities": {
+    "Loans": 0.0158,
+    "Accounts": 0.0158,
+    "Cards": 0.0151,
+    "Online banking": 0.0153,
+    "Customer service": 0.0172,
+    "colgar": 0.0165,
+    "ninguno": 0.9043
+   },
+   "latency_ms": 56.60012499720324
+  },
+  {
+   "id": "de-063",
+   "text": "why wont you listen to me",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "asr"
+   ],
+   "predicted": "Customer service",
+   "confidence": 0.9022,
+   "probabilities": {
+    "Loans": 0.0155,
+    "Accounts": 0.0157,
+    "Cards": 0.0149,
+    "Online banking": 0.0151,
+    "Customer service": 0.9022,
+    "colgar": 0.0157,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 56.65583300287835
+  },
+  {
+   "id": "de-064",
+   "text": "it keeps telling me the same thing",
+   "gold": "ninguno",
+   "tags": [
+    "frustration",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9077,
+   "probabilities": {
+    "Loans": 0.0155,
+    "Accounts": 0.0156,
+    "Cards": 0.0147,
+    "Online banking": 0.0148,
+    "Customer service": 0.0165,
+    "colgar": 0.0152,
+    "ninguno": 0.9077
+   },
+   "latency_ms": 57.636124998680316
+  },
+  {
+   "id": "de-065",
+   "text": "do not hang up on me now i am still trying to explain this",
+   "gold": "ninguno",
+   "tags": [
+    "negated-hangup",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9045,
+   "probabilities": {
+    "Loans": 0.0159,
+    "Accounts": 0.016,
+    "Cards": 0.0151,
+    "Online banking": 0.0153,
+    "Customer service": 0.0169,
+    "colgar": 0.0163,
+    "ninguno": 0.9045
+   },
+   "latency_ms": 59.966458997223526
+  },
+  {
+   "id": "de-066",
+   "text": "hold on i am not finished talking to you yet",
+   "gold": "ninguno",
+   "tags": [
+    "negated-hangup",
+    "asr"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9005,
+   "probabilities": {
+    "Loans": 0.0162,
+    "Accounts": 0.0164,
+    "Cards": 0.0156,
+    "Online banking": 0.0158,
+    "Customer service": 0.0184,
+    "colgar": 0.0171,
+    "ninguno": 0.9005
+   },
+   "latency_ms": 57.58016699110158
+  }
+ ]
+}

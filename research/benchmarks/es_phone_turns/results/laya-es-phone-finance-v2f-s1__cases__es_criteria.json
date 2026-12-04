@@ -1,0 +1,2407 @@
+{
+ "meta": {
+  "model": "laya-runs/es-phone-finance-v2f-s1",
+  "subfolder": null,
+  "rung": "es_criteria",
+  "dataset": "cases",
+  "lang": "es",
+  "calibration": null,
+  "laya": "0.5.10",
+  "torch": "2.15.0",
+  "threads": 4,
+  "device": "cpu",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "omp_num_threads": "4",
+  "load_ms": 2210.2477079897653
+ },
+ "summary": {
+  "n": 112,
+  "accuracy": 0.9732142857142857,
+  "macro_f1": 0.9723544973544973,
+  "ece": 0.0667276785714285,
+  "mean_confidence": 0.9064866071428571,
+  "majority_baseline": 0.3125,
+  "wrong_actions": 1,
+  "by_tag": {
+   "asr": {
+    "n": 8,
+    "accuracy": 1.0
+   },
+   "direct": {
+    "n": 18,
+    "accuracy": 0.8333333333333334
+   },
+   "farewell": {
+    "n": 13,
+    "accuracy": 1.0
+   },
+   "hard": {
+    "n": 6,
+    "accuracy": 1.0
+   },
+   "hn": {
+    "n": 9,
+    "accuracy": 1.0
+   },
+   "human": {
+    "n": 13,
+    "accuracy": 0.9230769230769231
+   },
+   "indirect": {
+    "n": 30,
+    "accuracy": 1.0
+   },
+   "negation": {
+    "n": 15,
+    "accuracy": 1.0
+   },
+   "negation-in-text": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "noise": {
+    "n": 9,
+    "accuracy": 1.0
+   },
+   "open": {
+    "n": 11,
+    "accuracy": 1.0
+   },
+   "short": {
+    "n": 5,
+    "accuracy": 1.0
+   }
+  },
+  "confusion": {
+   "operadora->ninguno": 1,
+   "soporte->ninguno": 1,
+   "soporte->operadora": 1
+  },
+  "fast_path": [
+   {
+    "threshold": 0.5,
+    "fast": 75,
+    "coverage": 0.6696428571428571,
+    "action_recall": 0.961038961038961,
+    "wrong": 1,
+    "precision": 0.9866666666666667
+   },
+   {
+    "threshold": 0.6,
+    "fast": 75,
+    "coverage": 0.6696428571428571,
+    "action_recall": 0.961038961038961,
+    "wrong": 1,
+    "precision": 0.9866666666666667
+   },
+   {
+    "threshold": 0.7,
+    "fast": 75,
+    "coverage": 0.6696428571428571,
+    "action_recall": 0.961038961038961,
+    "wrong": 1,
+    "precision": 0.9866666666666667
+   },
+   {
+    "threshold": 0.8,
+    "fast": 75,
+    "coverage": 0.6696428571428571,
+    "action_recall": 0.961038961038961,
+    "wrong": 1,
+    "precision": 0.9866666666666667
+   },
+   {
+    "threshold": 0.9,
+    "fast": 34,
+    "coverage": 0.30357142857142855,
+    "action_recall": 0.44155844155844154,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.95,
+    "fast": 11,
+    "coverage": 0.09821428571428571,
+    "action_recall": 0.14285714285714285,
+    "wrong": 0,
+    "precision": 1.0
+   },
+   {
+    "threshold": 0.99,
+    "fast": 0,
+    "coverage": 0.0,
+    "action_recall": 0.0,
+    "wrong": 0,
+    "precision": null
+   }
+  ],
+  "latency_ms": {
+   "p50": 55.35045800206717,
+   "p95": 64.39583300380036,
+   "min": 52.06120799994096
+  },
+  "borderline": [
+   {
+    "id": "es-113",
+    "text": "¿Cuánto cuesta el plan de cincuenta megas?",
+    "gold": "ninguno",
+    "predicted": "facturacion",
+    "confidence": 0.89
+   },
+   {
+    "id": "es-114",
+    "text": "Quiero cancelar mi servicio.",
+    "gold": "operadora",
+    "predicted": "soporte",
+    "confidence": 0.2356
+   },
+   {
+    "id": "es-115",
+    "text": "¿Qué promociones tienen este mes?",
+    "gold": "ninguno",
+    "predicted": "ninguno",
+    "confidence": 0.9032
+   },
+   {
+    "id": "es-116",
+    "text": "Necesito cambiar el titular de la cuenta.",
+    "gold": "operadora",
+    "predicted": "ventas",
+    "confidence": 0.7817
+   }
+  ]
+ },
+ "records": [
+  {
+   "id": "es-001",
+   "text": "Quiero hablar con ventas, por favor.",
+   "gold": "ventas",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.962,
+   "probabilities": {
+    "ventas": 0.962,
+    "soporte": 0.0077,
+    "facturacion": 0.0075,
+    "operadora": 0.0075,
+    "colgar": 0.0075,
+    "ninguno": 0.0078
+   },
+   "latency_ms": 55.46383300679736
+  },
+  {
+   "id": "es-002",
+   "text": "Páseme con el departamento de ventas.",
+   "gold": "ventas",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.961,
+   "probabilities": {
+    "ventas": 0.961,
+    "soporte": 0.0079,
+    "facturacion": 0.0077,
+    "operadora": 0.0077,
+    "colgar": 0.0076,
+    "ninguno": 0.008
+   },
+   "latency_ms": 53.78308299987111
+  },
+  {
+   "id": "es-003",
+   "text": "¿Me comunica con un asesor de ventas?",
+   "gold": "ventas",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.9625,
+   "probabilities": {
+    "ventas": 0.9625,
+    "soporte": 0.0075,
+    "facturacion": 0.0074,
+    "operadora": 0.0075,
+    "colgar": 0.0073,
+    "ninguno": 0.0077
+   },
+   "latency_ms": 53.91566699836403
+  },
+  {
+   "id": "es-004",
+   "text": "Con ventas, por favor.",
+   "gold": "ventas",
+   "tags": [
+    "direct",
+    "short"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.9636,
+   "probabilities": {
+    "ventas": 0.9636,
+    "soporte": 0.0073,
+    "facturacion": 0.0072,
+    "operadora": 0.0072,
+    "colgar": 0.0071,
+    "ninguno": 0.0077
+   },
+   "latency_ms": 53.880917010246776
+  },
+  {
+   "id": "es-005",
+   "text": "Necesito que me transfieran al área comercial.",
+   "gold": "ventas",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.9067,
+   "probabilities": {
+    "ventas": 0.9067,
+    "soporte": 0.0184,
+    "facturacion": 0.0186,
+    "operadora": 0.0184,
+    "colgar": 0.0181,
+    "ninguno": 0.0198
+   },
+   "latency_ms": 55.96691700338852
+  },
+  {
+   "id": "es-006",
+   "text": "Quiero contratar el servicio de internet para mi casa.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8944,
+   "probabilities": {
+    "ventas": 0.8944,
+    "soporte": 0.0209,
+    "facturacion": 0.0209,
+    "operadora": 0.0206,
+    "colgar": 0.0202,
+    "ninguno": 0.0229
+   },
+   "latency_ms": 53.6839999986114
+  },
+  {
+   "id": "es-007",
+   "text": "Me interesa adquirir un plan nuevo para la oficina.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8991,
+   "probabilities": {
+    "ventas": 0.8991,
+    "soporte": 0.0202,
+    "facturacion": 0.0206,
+    "operadora": 0.0199,
+    "colgar": 0.0198,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 53.92849999770988
+  },
+  {
+   "id": "es-008",
+   "text": "Necesito una cotización para veinte líneas telefónicas.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8768,
+   "probabilities": {
+    "ventas": 0.8768,
+    "soporte": 0.0231,
+    "facturacion": 0.0318,
+    "operadora": 0.0227,
+    "colgar": 0.0227,
+    "ninguno": 0.0229
+   },
+   "latency_ms": 55.537583990371786
+  },
+  {
+   "id": "es-009",
+   "text": "Fíjese que quiero cambiarme a un plan más grande, ¿con quién hablo?",
+   "gold": "ventas",
+   "tags": [
+    "indirect",
+    "hn"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8994,
+   "probabilities": {
+    "ventas": 0.8994,
+    "soporte": 0.02,
+    "facturacion": 0.02,
+    "operadora": 0.0199,
+    "colgar": 0.0196,
+    "ninguno": 0.021
+   },
+   "latency_ms": 67.9132499935804
+  },
+  {
+   "id": "es-010",
+   "text": "Vi la promoción en Facebook y quiero comprarla.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.902,
+   "probabilities": {
+    "ventas": 0.902,
+    "soporte": 0.0193,
+    "facturacion": 0.0195,
+    "operadora": 0.0193,
+    "colgar": 0.019,
+    "ninguno": 0.0208
+   },
+   "latency_ms": 55.99304100906011
+  },
+  {
+   "id": "es-011",
+   "text": "Queremos poner el servicio en una sucursal nueva que vamos a abrir.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8356,
+   "probabilities": {
+    "ventas": 0.8356,
+    "soporte": 0.0209,
+    "facturacion": 0.0211,
+    "operadora": 0.0208,
+    "colgar": 0.0202,
+    "ninguno": 0.0813
+   },
+   "latency_ms": 56.53529100527521
+  },
+  {
+   "id": "es-012",
+   "text": "Quisiera agregar otra línea a mi contrato.",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8997,
+   "probabilities": {
+    "ventas": 0.8997,
+    "soporte": 0.0192,
+    "facturacion": 0.0198,
+    "operadora": 0.0193,
+    "colgar": 0.0191,
+    "ninguno": 0.0228
+   },
+   "latency_ms": 54.3849169916939
+  },
+  {
+   "id": "es-013",
+   "text": "Ando buscando un plan empresarial, quiero que me lo vendan.",
+   "gold": "ventas",
+   "tags": [
+    "indirect",
+    "hn"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.956,
+   "probabilities": {
+    "ventas": 0.956,
+    "soporte": 0.0089,
+    "facturacion": 0.0089,
+    "operadora": 0.0087,
+    "colgar": 0.0086,
+    "ninguno": 0.0089
+   },
+   "latency_ms": 56.79470900213346
+  },
+  {
+   "id": "es-014",
+   "text": "Quiero subir la velocidad de mi plan, ¿quién me lo puede vender?",
+   "gold": "ventas",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.9139,
+   "probabilities": {
+    "ventas": 0.9139,
+    "soporte": 0.0173,
+    "facturacion": 0.0173,
+    "operadora": 0.0172,
+    "colgar": 0.0169,
+    "ninguno": 0.0174
+   },
+   "latency_ms": 55.780957991373725
+  },
+  {
+   "id": "es-015",
+   "text": "Comuníqueme con soporte técnico.",
+   "gold": "soporte",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9089,
+   "probabilities": {
+    "ventas": 0.0182,
+    "soporte": 0.9089,
+    "facturacion": 0.0179,
+    "operadora": 0.0185,
+    "colgar": 0.0177,
+    "ninguno": 0.0188
+   },
+   "latency_ms": 54.493457995704375
+  },
+  {
+   "id": "es-016",
+   "text": "Necesito hablar con un técnico.",
+   "gold": "soporte",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8941,
+   "probabilities": {
+    "ventas": 0.0211,
+    "soporte": 0.0212,
+    "facturacion": 0.0208,
+    "operadora": 0.8941,
+    "colgar": 0.0204,
+    "ninguno": 0.0225
+   },
+   "latency_ms": 55.121874989708886
+  },
+  {
+   "id": "es-017",
+   "text": "Páseme con soporte, por favor.",
+   "gold": "soporte",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9576,
+   "probabilities": {
+    "ventas": 0.0085,
+    "soporte": 0.9576,
+    "facturacion": 0.0084,
+    "operadora": 0.0087,
+    "colgar": 0.0082,
+    "ninguno": 0.0086
+   },
+   "latency_ms": 58.22887500107754
+  },
+  {
+   "id": "es-018",
+   "text": "Con el área técnica, si me hace el favor.",
+   "gold": "soporte",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.898,
+   "probabilities": {
+    "ventas": 0.0201,
+    "soporte": 0.0209,
+    "facturacion": 0.0201,
+    "operadora": 0.0211,
+    "colgar": 0.0197,
+    "ninguno": 0.898
+   },
+   "latency_ms": 56.22075000428595
+  },
+  {
+   "id": "es-019",
+   "text": "Quiero reportar una falla con soporte.",
+   "gold": "soporte",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9174,
+   "probabilities": {
+    "ventas": 0.0168,
+    "soporte": 0.9174,
+    "facturacion": 0.0164,
+    "operadora": 0.0165,
+    "colgar": 0.0161,
+    "ninguno": 0.0169
+   },
+   "latency_ms": 55.000209002173506
+  },
+  {
+   "id": "es-020",
+   "text": "No tengo internet desde ayer en la noche.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8938,
+   "probabilities": {
+    "ventas": 0.022,
+    "soporte": 0.8938,
+    "facturacion": 0.0214,
+    "operadora": 0.0211,
+    "colgar": 0.0206,
+    "ninguno": 0.0211
+   },
+   "latency_ms": 55.44441699748859
+  },
+  {
+   "id": "es-021",
+   "text": "El teléfono no da tono y no puedo hacer llamadas.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9014,
+   "probabilities": {
+    "ventas": 0.0203,
+    "soporte": 0.9014,
+    "facturacion": 0.0196,
+    "operadora": 0.02,
+    "colgar": 0.0191,
+    "ninguno": 0.0196
+   },
+   "latency_ms": 62.693250001757406
+  },
+  {
+   "id": "es-022",
+   "text": "Se me cayó el servicio y necesito que lo arreglen.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.899,
+   "probabilities": {
+    "ventas": 0.0208,
+    "soporte": 0.899,
+    "facturacion": 0.0203,
+    "operadora": 0.0201,
+    "colgar": 0.0197,
+    "ninguno": 0.0201
+   },
+   "latency_ms": 58.28320799628273
+  },
+  {
+   "id": "es-023",
+   "text": "El módem tiene una luz roja parpadeando y no navega.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9055,
+   "probabilities": {
+    "ventas": 0.0194,
+    "soporte": 0.9055,
+    "facturacion": 0.0189,
+    "operadora": 0.0189,
+    "colgar": 0.0184,
+    "ninguno": 0.0188
+   },
+   "latency_ms": 56.92350000026636
+  },
+  {
+   "id": "es-024",
+   "text": "Fíjese que el internet está lentísimo, casi no carga nada.",
+   "gold": "soporte",
+   "tags": [
+    "indirect",
+    "hn"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.9012,
+   "probabilities": {
+    "ventas": 0.0199,
+    "soporte": 0.9012,
+    "facturacion": 0.0197,
+    "operadora": 0.0198,
+    "colgar": 0.0191,
+    "ninguno": 0.0203
+   },
+   "latency_ms": 56.011874999967404
+  },
+  {
+   "id": "es-025",
+   "text": "Las llamadas se cortan a cada rato, así no se puede trabajar.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8947,
+   "probabilities": {
+    "ventas": 0.0211,
+    "soporte": 0.8947,
+    "facturacion": 0.0213,
+    "operadora": 0.021,
+    "colgar": 0.0208,
+    "ninguno": 0.0211
+   },
+   "latency_ms": 54.080540998256765
+  },
+  {
+   "id": "es-026",
+   "text": "No me funciona el correo de la empresa desde la mañana.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8949,
+   "probabilities": {
+    "ventas": 0.0231,
+    "soporte": 0.8949,
+    "facturacion": 0.0214,
+    "operadora": 0.0205,
+    "colgar": 0.0197,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 55.72916600794997
+  },
+  {
+   "id": "es-027",
+   "text": "Se fue la señal en toda la oficina, necesitamos que vengan a revisar.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.898,
+   "probabilities": {
+    "ventas": 0.021,
+    "soporte": 0.898,
+    "facturacion": 0.0204,
+    "operadora": 0.0207,
+    "colgar": 0.0194,
+    "ninguno": 0.0205
+   },
+   "latency_ms": 57.0257500075968
+  },
+  {
+   "id": "es-028",
+   "text": "La extensión de recepción no suena cuando le marcan.",
+   "gold": "soporte",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8359,
+   "probabilities": {
+    "ventas": 0.0353,
+    "soporte": 0.8359,
+    "facturacion": 0.0325,
+    "operadora": 0.0318,
+    "colgar": 0.0291,
+    "ninguno": 0.0355
+   },
+   "latency_ms": 55.64779099950101
+  },
+  {
+   "id": "es-029",
+   "text": "Páseme con facturación.",
+   "gold": "facturacion",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.9588,
+   "probabilities": {
+    "ventas": 0.0084,
+    "soporte": 0.0083,
+    "facturacion": 0.9588,
+    "operadora": 0.0081,
+    "colgar": 0.0081,
+    "ninguno": 0.0083
+   },
+   "latency_ms": 52.7390839997679
+  },
+  {
+   "id": "es-030",
+   "text": "Necesito hablar con el departamento de cobros.",
+   "gold": "facturacion",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.959,
+   "probabilities": {
+    "ventas": 0.0083,
+    "soporte": 0.0082,
+    "facturacion": 0.959,
+    "operadora": 0.0081,
+    "colgar": 0.008,
+    "ninguno": 0.0084
+   },
+   "latency_ms": 52.06120799994096
+  },
+  {
+   "id": "es-031",
+   "text": "Quiero hablar con alguien de facturación, por favor.",
+   "gold": "facturacion",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.9604,
+   "probabilities": {
+    "ventas": 0.0081,
+    "soporte": 0.0079,
+    "facturacion": 0.9604,
+    "operadora": 0.0078,
+    "colgar": 0.0078,
+    "ninguno": 0.008
+   },
+   "latency_ms": 55.5418329895474
+  },
+  {
+   "id": "es-032",
+   "text": "Con cuentas por cobrar, por favor.",
+   "gold": "facturacion",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.908,
+   "probabilities": {
+    "ventas": 0.0188,
+    "soporte": 0.0184,
+    "facturacion": 0.908,
+    "operadora": 0.018,
+    "colgar": 0.018,
+    "ninguno": 0.0188
+   },
+   "latency_ms": 54.67237500124611
+  },
+  {
+   "id": "es-033",
+   "text": "Comuníqueme con el área de pagos.",
+   "gold": "facturacion",
+   "tags": [
+    "direct"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.9545,
+   "probabilities": {
+    "ventas": 0.0092,
+    "soporte": 0.0091,
+    "facturacion": 0.9545,
+    "operadora": 0.009,
+    "colgar": 0.009,
+    "ninguno": 0.0093
+   },
+   "latency_ms": 54.28887500602286
+  },
+  {
+   "id": "es-034",
+   "text": "Me cobraron dos veces este mes y quiero que me devuelvan el dinero.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8942,
+   "probabilities": {
+    "ventas": 0.0225,
+    "soporte": 0.0214,
+    "facturacion": 0.8942,
+    "operadora": 0.0204,
+    "colgar": 0.0206,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 56.10095799784176
+  },
+  {
+   "id": "es-035",
+   "text": "La factura me llegó con un monto que no es el que acordamos.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.896,
+   "probabilities": {
+    "ventas": 0.021,
+    "soporte": 0.021,
+    "facturacion": 0.896,
+    "operadora": 0.0206,
+    "colgar": 0.0206,
+    "ninguno": 0.0207
+   },
+   "latency_ms": 56.24366601114161
+  },
+  {
+   "id": "es-036",
+   "text": "Ya pagué y me siguen cobrando el mismo recibo.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8956,
+   "probabilities": {
+    "ventas": 0.0213,
+    "soporte": 0.021,
+    "facturacion": 0.8956,
+    "operadora": 0.0207,
+    "colgar": 0.0207,
+    "ninguno": 0.0207
+   },
+   "latency_ms": 54.668042008415796
+  },
+  {
+   "id": "es-037",
+   "text": "Necesito que me reenvíen la factura de agosto con el RTN de la empresa.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect",
+    "hn"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8986,
+   "probabilities": {
+    "ventas": 0.0209,
+    "soporte": 0.0206,
+    "facturacion": 0.8986,
+    "operadora": 0.0199,
+    "colgar": 0.0197,
+    "ninguno": 0.0202
+   },
+   "latency_ms": 55.50158298865426
+  },
+  {
+   "id": "es-038",
+   "text": "Quiero hacer un arreglo de pago porque estoy atrasado.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8946,
+   "probabilities": {
+    "ventas": 0.0215,
+    "soporte": 0.0216,
+    "facturacion": 0.8946,
+    "operadora": 0.0206,
+    "colgar": 0.0206,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 55.22495799232274
+  },
+  {
+   "id": "es-039",
+   "text": "Me aparece un cargo que no reconozco en el estado de cuenta.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8893,
+   "probabilities": {
+    "ventas": 0.0241,
+    "soporte": 0.0243,
+    "facturacion": 0.8893,
+    "operadora": 0.021,
+    "colgar": 0.0206,
+    "ninguno": 0.0207
+   },
+   "latency_ms": 55.22216600365937
+  },
+  {
+   "id": "es-040",
+   "text": "Hice la transferencia hace tres días y no me han aplicado el pago.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8956,
+   "probabilities": {
+    "ventas": 0.0213,
+    "soporte": 0.0212,
+    "facturacion": 0.8956,
+    "operadora": 0.0207,
+    "colgar": 0.0206,
+    "ninguno": 0.0206
+   },
+   "latency_ms": 56.06279200583231
+  },
+  {
+   "id": "es-041",
+   "text": "Quiero saber por qué me subieron el cobro sin avisarme, necesito que lo corrijan.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.898,
+   "probabilities": {
+    "ventas": 0.0207,
+    "soporte": 0.0206,
+    "facturacion": 0.898,
+    "operadora": 0.0202,
+    "colgar": 0.0201,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 58.44220900326036
+  },
+  {
+   "id": "es-042",
+   "text": "Pagué de más y quiero un reembolso.",
+   "gold": "facturacion",
+   "tags": [
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8993,
+   "probabilities": {
+    "ventas": 0.0205,
+    "soporte": 0.0202,
+    "facturacion": 0.8993,
+    "operadora": 0.0198,
+    "colgar": 0.0199,
+    "ninguno": 0.0203
+   },
+   "latency_ms": 53.12641701311804
+  },
+  {
+   "id": "es-043",
+   "text": "Quiero hablar con una persona.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8945,
+   "probabilities": {
+    "ventas": 0.0211,
+    "soporte": 0.0209,
+    "facturacion": 0.0209,
+    "operadora": 0.8945,
+    "colgar": 0.0203,
+    "ninguno": 0.0223
+   },
+   "latency_ms": 54.741667001508176
+  },
+  {
+   "id": "es-044",
+   "text": "Páseme con un humano, por favor.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.887,
+   "probabilities": {
+    "ventas": 0.0228,
+    "soporte": 0.0225,
+    "facturacion": 0.0225,
+    "operadora": 0.887,
+    "colgar": 0.0222,
+    "ninguno": 0.0231
+   },
+   "latency_ms": 52.26937499537598
+  },
+  {
+   "id": "es-045",
+   "text": "Necesito hablar con alguien de verdad, no con una máquina.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8968,
+   "probabilities": {
+    "ventas": 0.0208,
+    "soporte": 0.0206,
+    "facturacion": 0.0205,
+    "operadora": 0.8968,
+    "colgar": 0.0202,
+    "ninguno": 0.0211
+   },
+   "latency_ms": 64.39583300380036
+  },
+  {
+   "id": "es-046",
+   "text": "¿Me puede pasar con una operadora?",
+   "gold": "operadora",
+   "tags": [
+    "human",
+    "direct"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.956,
+   "probabilities": {
+    "ventas": 0.0088,
+    "soporte": 0.0088,
+    "facturacion": 0.0088,
+    "operadora": 0.956,
+    "colgar": 0.0086,
+    "ninguno": 0.0089
+   },
+   "latency_ms": 56.088415993144736
+  },
+  {
+   "id": "es-047",
+   "text": "Comuníqueme con recepción.",
+   "gold": "operadora",
+   "tags": [
+    "human",
+    "direct"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8972,
+   "probabilities": {
+    "ventas": 0.0203,
+    "soporte": 0.0206,
+    "facturacion": 0.0202,
+    "operadora": 0.0214,
+    "colgar": 0.0202,
+    "ninguno": 0.8972
+   },
+   "latency_ms": 54.94724999880418
+  },
+  {
+   "id": "es-048",
+   "text": "Prefiero que me atienda un agente.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8918,
+   "probabilities": {
+    "ventas": 0.0216,
+    "soporte": 0.0213,
+    "facturacion": 0.0214,
+    "operadora": 0.8918,
+    "colgar": 0.0209,
+    "ninguno": 0.0229
+   },
+   "latency_ms": 54.63249998865649
+  },
+  {
+   "id": "es-049",
+   "text": "Quiero hablar con un representante.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8937,
+   "probabilities": {
+    "ventas": 0.0212,
+    "soporte": 0.021,
+    "facturacion": 0.0208,
+    "operadora": 0.8937,
+    "colgar": 0.0203,
+    "ninguno": 0.023
+   },
+   "latency_ms": 53.38487500557676
+  },
+  {
+   "id": "es-050",
+   "text": "Con alguien, por favor, con quien sea.",
+   "gold": "operadora",
+   "tags": [
+    "human",
+    "short"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8941,
+   "probabilities": {
+    "ventas": 0.0214,
+    "soporte": 0.0212,
+    "facturacion": 0.0209,
+    "operadora": 0.8941,
+    "colgar": 0.0204,
+    "ninguno": 0.0221
+   },
+   "latency_ms": 54.3789579969598
+  },
+  {
+   "id": "es-051",
+   "text": "Mire, mejor páseme con una persona que me pueda ayudar.",
+   "gold": "operadora",
+   "tags": [
+    "human",
+    "hn"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8849,
+   "probabilities": {
+    "ventas": 0.0232,
+    "soporte": 0.0229,
+    "facturacion": 0.0228,
+    "operadora": 0.8849,
+    "colgar": 0.0225,
+    "ninguno": 0.0237
+   },
+   "latency_ms": 56.13199999788776
+  },
+  {
+   "id": "es-052",
+   "text": "No quiero hablar con un robot, páseme con alguien.",
+   "gold": "operadora",
+   "tags": [
+    "human",
+    "negation-in-text"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8931,
+   "probabilities": {
+    "ventas": 0.0215,
+    "soporte": 0.0212,
+    "facturacion": 0.0213,
+    "operadora": 0.8931,
+    "colgar": 0.021,
+    "ninguno": 0.0218
+   },
+   "latency_ms": 56.21841699758079
+  },
+  {
+   "id": "es-053",
+   "text": "¿Hay alguna persona que me pueda atender?",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8918,
+   "probabilities": {
+    "ventas": 0.0218,
+    "soporte": 0.0217,
+    "facturacion": 0.0215,
+    "operadora": 0.8918,
+    "colgar": 0.0209,
+    "ninguno": 0.0223
+   },
+   "latency_ms": 54.35837499680929
+  },
+  {
+   "id": "es-054",
+   "text": "Déjeme hablar con la secretaria.",
+   "gold": "operadora",
+   "tags": [
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8818,
+   "probabilities": {
+    "ventas": 0.0224,
+    "soporte": 0.0221,
+    "facturacion": 0.0222,
+    "operadora": 0.8818,
+    "colgar": 0.0219,
+    "ninguno": 0.0296
+   },
+   "latency_ms": 54.57562499213964
+  },
+  {
+   "id": "es-055",
+   "text": "Eso era todo, muchas gracias, hasta luego.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9068,
+   "probabilities": {
+    "ventas": 0.0185,
+    "soporte": 0.0184,
+    "facturacion": 0.0187,
+    "operadora": 0.0184,
+    "colgar": 0.9068,
+    "ninguno": 0.0192
+   },
+   "latency_ms": 53.775874999701045
+  },
+  {
+   "id": "es-056",
+   "text": "No, gracias, ya no necesito nada más. Adiós.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9106,
+   "probabilities": {
+    "ventas": 0.0179,
+    "soporte": 0.0177,
+    "facturacion": 0.0178,
+    "operadora": 0.0176,
+    "colgar": 0.9106,
+    "ninguno": 0.0184
+   },
+   "latency_ms": 55.595333004021086
+  },
+  {
+   "id": "es-057",
+   "text": "Listo, muy amable, que tenga buen día.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9091,
+   "probabilities": {
+    "ventas": 0.0181,
+    "soporte": 0.018,
+    "facturacion": 0.0181,
+    "operadora": 0.018,
+    "colgar": 0.9091,
+    "ninguno": 0.0187
+   },
+   "latency_ms": 59.33891600579955
+  },
+  {
+   "id": "es-058",
+   "text": "Vaya pues, gracias, hasta luego.",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "hn"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9078,
+   "probabilities": {
+    "ventas": 0.0183,
+    "soporte": 0.0182,
+    "facturacion": 0.0185,
+    "operadora": 0.0182,
+    "colgar": 0.9078,
+    "ninguno": 0.019
+   },
+   "latency_ms": 54.77433299529366
+  },
+  {
+   "id": "es-059",
+   "text": "Ya puede colgar, gracias.",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "direct"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9094,
+   "probabilities": {
+    "ventas": 0.0181,
+    "soporte": 0.018,
+    "facturacion": 0.0181,
+    "operadora": 0.0178,
+    "colgar": 0.9094,
+    "ninguno": 0.0186
+   },
+   "latency_ms": 53.51858399808407
+  },
+  {
+   "id": "es-060",
+   "text": "Perfecto, era solo eso. Buenas tardes.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.904,
+   "probabilities": {
+    "ventas": 0.019,
+    "soporte": 0.0188,
+    "facturacion": 0.019,
+    "operadora": 0.0188,
+    "colgar": 0.904,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 55.02345800050534
+  },
+  {
+   "id": "es-061",
+   "text": "Bueno, le agradezco, adiós.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9097,
+   "probabilities": {
+    "ventas": 0.018,
+    "soporte": 0.0179,
+    "facturacion": 0.0181,
+    "operadora": 0.0179,
+    "colgar": 0.9097,
+    "ninguno": 0.0186
+   },
+   "latency_ms": 53.80920799507294
+  },
+  {
+   "id": "es-062",
+   "text": "Nada más, gracias. Chao.",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "short"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9078,
+   "probabilities": {
+    "ventas": 0.0184,
+    "soporte": 0.0182,
+    "facturacion": 0.0184,
+    "operadora": 0.0182,
+    "colgar": 0.9078,
+    "ninguno": 0.0191
+   },
+   "latency_ms": 52.16074999771081
+  },
+  {
+   "id": "es-063",
+   "text": "Me equivoqué de número, disculpe, hasta luego.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9164,
+   "probabilities": {
+    "ventas": 0.0167,
+    "soporte": 0.0167,
+    "facturacion": 0.0167,
+    "operadora": 0.0165,
+    "colgar": 0.9164,
+    "ninguno": 0.0171
+   },
+   "latency_ms": 55.48341698886361
+  },
+  {
+   "id": "es-064",
+   "text": "Ya me resolvieron, gracias, feliz tarde.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9073,
+   "probabilities": {
+    "ventas": 0.0185,
+    "soporte": 0.0184,
+    "facturacion": 0.0186,
+    "operadora": 0.0183,
+    "colgar": 0.9073,
+    "ninguno": 0.0189
+   },
+   "latency_ms": 55.35045800206717
+  },
+  {
+   "id": "es-065",
+   "text": "Está bien, después llamo. Adiós.",
+   "gold": "colgar",
+   "tags": [
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9127,
+   "probabilities": {
+    "ventas": 0.0174,
+    "soporte": 0.0173,
+    "facturacion": 0.0175,
+    "operadora": 0.0172,
+    "colgar": 0.9127,
+    "ninguno": 0.0178
+   },
+   "latency_ms": 54.88958299974911
+  },
+  {
+   "id": "es-066",
+   "text": "Cheque, gracias, eso sería todo.",
+   "gold": "colgar",
+   "tags": [
+    "farewell",
+    "hn"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9076,
+   "probabilities": {
+    "ventas": 0.0184,
+    "soporte": 0.0183,
+    "facturacion": 0.0185,
+    "operadora": 0.0183,
+    "colgar": 0.9076,
+    "ninguno": 0.019
+   },
+   "latency_ms": 53.15637499734294
+  },
+  {
+   "id": "es-067",
+   "text": "¿A qué hora abren mañana?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9042,
+   "probabilities": {
+    "ventas": 0.0194,
+    "soporte": 0.0191,
+    "facturacion": 0.0192,
+    "operadora": 0.0191,
+    "colgar": 0.019,
+    "ninguno": 0.9042
+   },
+   "latency_ms": 54.11087500397116
+  },
+  {
+   "id": "es-068",
+   "text": "¿Dónde queda la oficina principal?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9037,
+   "probabilities": {
+    "ventas": 0.0194,
+    "soporte": 0.0194,
+    "facturacion": 0.0192,
+    "operadora": 0.0192,
+    "colgar": 0.019,
+    "ninguno": 0.9037
+   },
+   "latency_ms": 53.92362498969305
+  },
+  {
+   "id": "es-069",
+   "text": "¿Hasta qué hora atienden los sábados?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9025,
+   "probabilities": {
+    "ventas": 0.0197,
+    "soporte": 0.0195,
+    "facturacion": 0.0196,
+    "operadora": 0.0194,
+    "colgar": 0.0194,
+    "ninguno": 0.9025
+   },
+   "latency_ms": 54.9897499877261
+  },
+  {
+   "id": "es-070",
+   "text": "¿Cuál es el correo para mandar documentos?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9043,
+   "probabilities": {
+    "ventas": 0.0194,
+    "soporte": 0.0192,
+    "facturacion": 0.0193,
+    "operadora": 0.019,
+    "colgar": 0.0189,
+    "ninguno": 0.9043
+   },
+   "latency_ms": 54.303416996845044
+  },
+  {
+   "id": "es-071",
+   "text": "¿Ustedes tienen cobertura en San Pedro Sula?",
+   "gold": "ninguno",
+   "tags": [
+    "open",
+    "hn"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8981,
+   "probabilities": {
+    "ventas": 0.0207,
+    "soporte": 0.0205,
+    "facturacion": 0.0206,
+    "operadora": 0.0202,
+    "colgar": 0.02,
+    "ninguno": 0.8981
+   },
+   "latency_ms": 52.77408400434069
+  },
+  {
+   "id": "es-072",
+   "text": "¿Me puede repetir la dirección, por favor?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9057,
+   "probabilities": {
+    "ventas": 0.019,
+    "soporte": 0.0189,
+    "facturacion": 0.0189,
+    "operadora": 0.0188,
+    "colgar": 0.0187,
+    "ninguno": 0.9057
+   },
+   "latency_ms": 53.650665999157354
+  },
+  {
+   "id": "es-073",
+   "text": "¿Qué documentos necesito llevar?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9023,
+   "probabilities": {
+    "ventas": 0.0197,
+    "soporte": 0.0194,
+    "facturacion": 0.0197,
+    "operadora": 0.0196,
+    "colgar": 0.0193,
+    "ninguno": 0.9023
+   },
+   "latency_ms": 54.40662500041071
+  },
+  {
+   "id": "es-074",
+   "text": "¿Trabajan los días feriados?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9016,
+   "probabilities": {
+    "ventas": 0.0199,
+    "soporte": 0.0197,
+    "facturacion": 0.0197,
+    "operadora": 0.0196,
+    "colgar": 0.0195,
+    "ninguno": 0.9016
+   },
+   "latency_ms": 53.852166995056905
+  },
+  {
+   "id": "es-075",
+   "text": "¿Cómo se llama usted?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9054,
+   "probabilities": {
+    "ventas": 0.0191,
+    "soporte": 0.019,
+    "facturacion": 0.0189,
+    "operadora": 0.0189,
+    "colgar": 0.0188,
+    "ninguno": 0.9054
+   },
+   "latency_ms": 53.97508399619255
+  },
+  {
+   "id": "es-076",
+   "text": "¿Tienen parqueo para clientes?",
+   "gold": "ninguno",
+   "tags": [
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9031,
+   "probabilities": {
+    "ventas": 0.0198,
+    "soporte": 0.0195,
+    "facturacion": 0.0193,
+    "operadora": 0.0193,
+    "colgar": 0.0189,
+    "ninguno": 0.9031
+   },
+   "latency_ms": 53.35170798934996
+  },
+  {
+   "id": "es-077",
+   "text": "Aló, buenos días.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8113,
+   "probabilities": {
+    "ventas": 0.0214,
+    "soporte": 0.0208,
+    "facturacion": 0.021,
+    "operadora": 0.0206,
+    "colgar": 0.1048,
+    "ninguno": 0.8113
+   },
+   "latency_ms": 53.39649999223184
+  },
+  {
+   "id": "es-078",
+   "text": "¿Aló? ¿Me escucha?",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9022,
+   "probabilities": {
+    "ventas": 0.0197,
+    "soporte": 0.0196,
+    "facturacion": 0.0195,
+    "operadora": 0.0195,
+    "colgar": 0.0194,
+    "ninguno": 0.9022
+   },
+   "latency_ms": 52.50120899290778
+  },
+  {
+   "id": "es-079",
+   "text": "Sí.",
+   "gold": "ninguno",
+   "tags": [
+    "noise",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9033,
+   "probabilities": {
+    "ventas": 0.0195,
+    "soporte": 0.0194,
+    "facturacion": 0.0193,
+    "operadora": 0.0193,
+    "colgar": 0.0191,
+    "ninguno": 0.9033
+   },
+   "latency_ms": 53.15591699036304
+  },
+  {
+   "id": "es-080",
+   "text": "Este... espere un momento.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9029,
+   "probabilities": {
+    "ventas": 0.0195,
+    "soporte": 0.0194,
+    "facturacion": 0.0194,
+    "operadora": 0.0194,
+    "colgar": 0.0193,
+    "ninguno": 0.9029
+   },
+   "latency_ms": 54.631582999718376
+  },
+  {
+   "id": "es-081",
+   "text": "Buenas tardes, mire, tengo una consulta.",
+   "gold": "ninguno",
+   "tags": [
+    "noise",
+    "hn"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9021,
+   "probabilities": {
+    "ventas": 0.0197,
+    "soporte": 0.0196,
+    "facturacion": 0.0196,
+    "operadora": 0.0195,
+    "colgar": 0.0194,
+    "ninguno": 0.9021
+   },
+   "latency_ms": 53.98045800393447
+  },
+  {
+   "id": "es-082",
+   "text": "Un momentito, que estoy buscando el número de contrato.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8963,
+   "probabilities": {
+    "ventas": 0.0219,
+    "soporte": 0.0205,
+    "facturacion": 0.0212,
+    "operadora": 0.0201,
+    "colgar": 0.0201,
+    "ninguno": 0.8963
+   },
+   "latency_ms": 63.2243329891935
+  },
+  {
+   "id": "es-083",
+   "text": "¿Cómo dijo? No le entendí.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9012,
+   "probabilities": {
+    "ventas": 0.0198,
+    "soporte": 0.0198,
+    "facturacion": 0.0196,
+    "operadora": 0.0201,
+    "colgar": 0.0195,
+    "ninguno": 0.9012
+   },
+   "latency_ms": 58.98716700903606
+  },
+  {
+   "id": "es-084",
+   "text": "Ajá, sí, lo escucho.",
+   "gold": "ninguno",
+   "tags": [
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8997,
+   "probabilities": {
+    "ventas": 0.0202,
+    "soporte": 0.02,
+    "facturacion": 0.0201,
+    "operadora": 0.02,
+    "colgar": 0.02,
+    "ninguno": 0.8997
+   },
+   "latency_ms": 63.46195800870191
+  },
+  {
+   "id": "es-085",
+   "text": "No me pase con ventas, solo quiero saber el horario.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9526,
+   "probabilities": {
+    "ventas": 0.0096,
+    "soporte": 0.0094,
+    "facturacion": 0.0095,
+    "operadora": 0.0094,
+    "colgar": 0.0095,
+    "ninguno": 0.9526
+   },
+   "latency_ms": 67.14816699968651
+  },
+  {
+   "id": "es-086",
+   "text": "No quiero hablar con soporte, ya hablé con ellos ayer.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9046,
+   "probabilities": {
+    "ventas": 0.0191,
+    "soporte": 0.0188,
+    "facturacion": 0.0187,
+    "operadora": 0.0204,
+    "colgar": 0.0184,
+    "ninguno": 0.9046
+   },
+   "latency_ms": 56.88945800648071
+  },
+  {
+   "id": "es-087",
+   "text": "No necesito que me transfieran a facturación, solo una pregunta.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9429,
+   "probabilities": {
+    "ventas": 0.0115,
+    "soporte": 0.0113,
+    "facturacion": 0.0116,
+    "operadora": 0.0112,
+    "colgar": 0.0115,
+    "ninguno": 0.9429
+   },
+   "latency_ms": 56.01270799525082
+  },
+  {
+   "id": "es-088",
+   "text": "Todavía no me pase con nadie, primero explíqueme usted.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.945,
+   "probabilities": {
+    "ventas": 0.0111,
+    "soporte": 0.0109,
+    "facturacion": 0.0109,
+    "operadora": 0.0111,
+    "colgar": 0.011,
+    "ninguno": 0.945
+   },
+   "latency_ms": 57.153333007590845
+  },
+  {
+   "id": "es-089",
+   "text": "No, con la operadora no, prefiero que me lo diga usted.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9558,
+   "probabilities": {
+    "ventas": 0.0089,
+    "soporte": 0.0088,
+    "facturacion": 0.0088,
+    "operadora": 0.0089,
+    "colgar": 0.0087,
+    "ninguno": 0.9558
+   },
+   "latency_ms": 59.164667007280514
+  },
+  {
+   "id": "es-090",
+   "text": "No es para ventas, es solo para saber dónde están ubicados.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9374,
+   "probabilities": {
+    "ventas": 0.0126,
+    "soporte": 0.0126,
+    "facturacion": 0.0125,
+    "operadora": 0.0125,
+    "colgar": 0.0124,
+    "ninguno": 0.9374
+   },
+   "latency_ms": 64.41062501107808
+  },
+  {
+   "id": "es-091",
+   "text": "No tengo ninguna falla, el internet funciona bien, solo llamo por una duda.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8959,
+   "probabilities": {
+    "ventas": 0.0208,
+    "soporte": 0.0218,
+    "facturacion": 0.0206,
+    "operadora": 0.0207,
+    "colgar": 0.0202,
+    "ninguno": 0.8959
+   },
+   "latency_ms": 55.895541998324916
+  },
+  {
+   "id": "es-092",
+   "text": "No tengo problema con el cobro, la factura está bien, era otra cosa.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9102,
+   "probabilities": {
+    "ventas": 0.0181,
+    "soporte": 0.0179,
+    "facturacion": 0.0182,
+    "operadora": 0.0177,
+    "colgar": 0.0179,
+    "ninguno": 0.9102
+   },
+   "latency_ms": 66.05075001425575
+  },
+  {
+   "id": "es-093",
+   "text": "No quiero comprar nada, solo estoy preguntando por el horario.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9141,
+   "probabilities": {
+    "ventas": 0.0176,
+    "soporte": 0.0171,
+    "facturacion": 0.0171,
+    "operadora": 0.017,
+    "colgar": 0.0171,
+    "ninguno": 0.9141
+   },
+   "latency_ms": 71.67420799669344
+  },
+  {
+   "id": "es-094",
+   "text": "No me transfiera, por favor.",
+   "gold": "ninguno",
+   "tags": [
+    "negation",
+    "short"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9091,
+   "probabilities": {
+    "ventas": 0.0183,
+    "soporte": 0.0181,
+    "facturacion": 0.0182,
+    "operadora": 0.0182,
+    "colgar": 0.0181,
+    "ninguno": 0.9091
+   },
+   "latency_ms": 71.50783299584873
+  },
+  {
+   "id": "es-095",
+   "text": "No cuelgue, por favor, todavía tengo otra pregunta.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9046,
+   "probabilities": {
+    "ventas": 0.0192,
+    "soporte": 0.019,
+    "facturacion": 0.019,
+    "operadora": 0.0191,
+    "colgar": 0.0191,
+    "ninguno": 0.9046
+   },
+   "latency_ms": 57.118625001749024
+  },
+  {
+   "id": "es-096",
+   "text": "Espere, no he terminado, no me corte.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8987,
+   "probabilities": {
+    "ventas": 0.0203,
+    "soporte": 0.0202,
+    "facturacion": 0.0202,
+    "operadora": 0.0202,
+    "colgar": 0.0204,
+    "ninguno": 0.8987
+   },
+   "latency_ms": 56.53458299639169
+  },
+  {
+   "id": "es-097",
+   "text": "No, no es todo, me falta preguntarle otra cosa.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9029,
+   "probabilities": {
+    "ventas": 0.0195,
+    "soporte": 0.0193,
+    "facturacion": 0.0194,
+    "operadora": 0.0194,
+    "colgar": 0.0194,
+    "ninguno": 0.9029
+   },
+   "latency_ms": 57.08075000438839
+  },
+  {
+   "id": "es-098",
+   "text": "Gracias, pero todavía no me despido, tengo una duda más.",
+   "gold": "ninguno",
+   "tags": [
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.8969,
+   "probabilities": {
+    "ventas": 0.0206,
+    "soporte": 0.0206,
+    "facturacion": 0.0206,
+    "operadora": 0.0205,
+    "colgar": 0.0208,
+    "ninguno": 0.8969
+   },
+   "latency_ms": 56.49975000414997
+  },
+  {
+   "id": "es-099",
+   "text": "Ventas me prometió una velocidad y el internet no funciona.",
+   "gold": "soporte",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8902,
+   "probabilities": {
+    "ventas": 0.0272,
+    "soporte": 0.8902,
+    "facturacion": 0.0215,
+    "operadora": 0.0207,
+    "colgar": 0.02,
+    "ninguno": 0.0204
+   },
+   "latency_ms": 56.38795800041407
+  },
+  {
+   "id": "es-100",
+   "text": "Soporte ya vino, pero ahora me están cobrando la visita y no estoy de acuerdo.",
+   "gold": "facturacion",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8758,
+   "probabilities": {
+    "ventas": 0.0258,
+    "soporte": 0.0327,
+    "facturacion": 0.8758,
+    "operadora": 0.0224,
+    "colgar": 0.0213,
+    "ninguno": 0.0221
+   },
+   "latency_ms": 55.761915995390154
+  },
+  {
+   "id": "es-101",
+   "text": "Hablé con facturación y me dijeron que para contratar otra línea hable con ustedes.",
+   "gold": "ventas",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8914,
+   "probabilities": {
+    "ventas": 0.8914,
+    "soporte": 0.0211,
+    "facturacion": 0.0226,
+    "operadora": 0.0211,
+    "colgar": 0.021,
+    "ninguno": 0.0228
+   },
+   "latency_ms": 55.77579101372976
+  },
+  {
+   "id": "es-102",
+   "text": "Ya hablé con ventas y con soporte y nadie me resuelve, quiero hablar con una persona.",
+   "gold": "operadora",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8961,
+   "probabilities": {
+    "ventas": 0.0211,
+    "soporte": 0.021,
+    "facturacion": 0.0206,
+    "operadora": 0.8961,
+    "colgar": 0.0202,
+    "ninguno": 0.0209
+   },
+   "latency_ms": 57.35774998902343
+  },
+  {
+   "id": "es-103",
+   "text": "Gracias por pasarme antes con soporte; ahora quiero pagar mi factura.",
+   "gold": "facturacion",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8997,
+   "probabilities": {
+    "ventas": 0.0203,
+    "soporte": 0.0203,
+    "facturacion": 0.8997,
+    "operadora": 0.0197,
+    "colgar": 0.02,
+    "ninguno": 0.02
+   },
+   "latency_ms": 56.69487500563264
+  },
+  {
+   "id": "es-104",
+   "text": "El técnico arregló todo, solo quería agradecer. Hasta luego.",
+   "gold": "colgar",
+   "tags": [
+    "hard"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9086,
+   "probabilities": {
+    "ventas": 0.0183,
+    "soporte": 0.0182,
+    "facturacion": 0.0183,
+    "operadora": 0.018,
+    "colgar": 0.9086,
+    "ninguno": 0.0186
+   },
+   "latency_ms": 57.516874992870726
+  },
+  {
+   "id": "es-105",
+   "text": "eh si buenas mire es que no tengo internet desde la mañana",
+   "gold": "soporte",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.8906,
+   "probabilities": {
+    "ventas": 0.0225,
+    "soporte": 0.8906,
+    "facturacion": 0.0221,
+    "operadora": 0.0216,
+    "colgar": 0.0212,
+    "ninguno": 0.022
+   },
+   "latency_ms": 56.050916013191454
+  },
+  {
+   "id": "es-106",
+   "text": "quiero este quiero contratar un plan para mi negocio",
+   "gold": "ventas",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.8963,
+   "probabilities": {
+    "ventas": 0.8963,
+    "soporte": 0.0207,
+    "facturacion": 0.0211,
+    "operadora": 0.0205,
+    "colgar": 0.0203,
+    "ninguno": 0.021
+   },
+   "latency_ms": 55.97208300605416
+  },
+  {
+   "id": "es-107",
+   "text": "me me cobraron doble la factura de este mes",
+   "gold": "facturacion",
+   "tags": [
+    "asr",
+    "indirect"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.8996,
+   "probabilities": {
+    "ventas": 0.0206,
+    "soporte": 0.0203,
+    "facturacion": 0.8996,
+    "operadora": 0.0198,
+    "colgar": 0.0198,
+    "ninguno": 0.02
+   },
+   "latency_ms": 58.26087499735877
+  },
+  {
+   "id": "es-108",
+   "text": "paseme con una persona por favor",
+   "gold": "operadora",
+   "tags": [
+    "asr",
+    "human"
+   ],
+   "predicted": "operadora",
+   "confidence": 0.8914,
+   "probabilities": {
+    "ventas": 0.0219,
+    "soporte": 0.0216,
+    "facturacion": 0.0215,
+    "operadora": 0.8914,
+    "colgar": 0.021,
+    "ninguno": 0.0227
+   },
+   "latency_ms": 53.915915996185504
+  },
+  {
+   "id": "es-109",
+   "text": "bueno gracias eso era todo hasta luego",
+   "gold": "colgar",
+   "tags": [
+    "asr",
+    "farewell"
+   ],
+   "predicted": "colgar",
+   "confidence": 0.9078,
+   "probabilities": {
+    "ventas": 0.0184,
+    "soporte": 0.0182,
+    "facturacion": 0.0185,
+    "operadora": 0.0183,
+    "colgar": 0.9078,
+    "ninguno": 0.0189
+   },
+   "latency_ms": 53.63708399818279
+  },
+  {
+   "id": "es-110",
+   "text": "a que hora cierran hoy",
+   "gold": "ninguno",
+   "tags": [
+    "asr",
+    "open"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9044,
+   "probabilities": {
+    "ventas": 0.0193,
+    "soporte": 0.0191,
+    "facturacion": 0.0192,
+    "operadora": 0.0191,
+    "colgar": 0.0189,
+    "ninguno": 0.9044
+   },
+   "latency_ms": 52.73937499441672
+  },
+  {
+   "id": "es-111",
+   "text": "no no me pase con ventas solo una pregunta",
+   "gold": "ninguno",
+   "tags": [
+    "asr",
+    "negation"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9453,
+   "probabilities": {
+    "ventas": 0.0111,
+    "soporte": 0.0109,
+    "facturacion": 0.0109,
+    "operadora": 0.0109,
+    "colgar": 0.0109,
+    "ninguno": 0.9453
+   },
+   "latency_ms": 54.25308299891185
+  },
+  {
+   "id": "es-112",
+   "text": "alo alo si me escucha",
+   "gold": "ninguno",
+   "tags": [
+    "asr",
+    "noise"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9018,
+   "probabilities": {
+    "ventas": 0.0198,
+    "soporte": 0.0197,
+    "facturacion": 0.0196,
+    "operadora": 0.0196,
+    "colgar": 0.0195,
+    "ninguno": 0.9018
+   },
+   "latency_ms": 54.04866699245758
+  },
+  {
+   "id": "es-113",
+   "text": "¿Cuánto cuesta el plan de cincuenta megas?",
+   "gold": "ninguno",
+   "tags": [
+    "borderline"
+   ],
+   "predicted": "facturacion",
+   "confidence": 0.89,
+   "probabilities": {
+    "ventas": 0.0237,
+    "soporte": 0.0224,
+    "facturacion": 0.89,
+    "operadora": 0.0211,
+    "colgar": 0.021,
+    "ninguno": 0.0218
+   },
+   "latency_ms": 53.065000000060536
+  },
+  {
+   "id": "es-114",
+   "text": "Quiero cancelar mi servicio.",
+   "gold": "operadora",
+   "tags": [
+    "borderline"
+   ],
+   "predicted": "soporte",
+   "confidence": 0.2356,
+   "probabilities": {
+    "ventas": 0.1448,
+    "soporte": 0.2356,
+    "facturacion": 0.1605,
+    "operadora": 0.1208,
+    "colgar": 0.1245,
+    "ninguno": 0.2139
+   },
+   "latency_ms": 53.70562500320375
+  },
+  {
+   "id": "es-115",
+   "text": "¿Qué promociones tienen este mes?",
+   "gold": "ninguno",
+   "tags": [
+    "borderline"
+   ],
+   "predicted": "ninguno",
+   "confidence": 0.9032,
+   "probabilities": {
+    "ventas": 0.0202,
+    "soporte": 0.0192,
+    "facturacion": 0.0194,
+    "operadora": 0.0191,
+    "colgar": 0.0189,
+    "ninguno": 0.9032
+   },
+   "latency_ms": 53.85991600633133
+  },
+  {
+   "id": "es-116",
+   "text": "Necesito cambiar el titular de la cuenta.",
+   "gold": "operadora",
+   "tags": [
+    "borderline"
+   ],
+   "predicted": "ventas",
+   "confidence": 0.7817,
+   "probabilities": {
+    "ventas": 0.7817,
+    "soporte": 0.0589,
+    "facturacion": 0.0274,
+    "operadora": 0.0281,
+    "colgar": 0.0263,
+    "ninguno": 0.0775
+   },
+   "latency_ms": 54.65516600816045
+  }
+ ]
+}
