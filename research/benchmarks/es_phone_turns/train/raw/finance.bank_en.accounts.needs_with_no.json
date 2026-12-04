@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.accounts.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who needs the area that handles this: «savings and checking accounts: opening one, the balance, a statement, a deposit or a transfer that does not show up, even if sent from the app». In ALL of them the person describes the problem with a negation: \"it doesn't work\", \"I never got\", \"I can't\", \"they haven't\", \"I don't have\". The person DOES need help with it. They do not name the department.",
+ "phrases": [
+  "Look, I’m trying to check my balance on my savings account but the app just says it’s unavailable so I’m stuck.",
+  "I never got the statement for my checking account even though I requested it online last week.",
+  "Can someone help me? I can't see a transfer I sent from the app yesterday and the money is gone.",
+  "Honestly, I don't have access to open a new savings account because the website keeps crashing on me.",
+  "They haven't updated my balance correctly since I made that deposit this morning.",
+  "My checking account statement is missing entirely and I need it for my records right now.",
+  "I tried to process a transfer but it doesn't show up in either account after an hour.",
+  "I can't seem to open the savings account feature because it keeps erroring out on every attempt."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank_en.online_banking.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 12 different questions from a person calling a bank who wants a FIGURE about this: «the app or online banking: user name, password, token, cannot log in or the app fails; NOT money that did not arrive»: the interest rate, a fee, the minimum amount, how much they pay or charge, the installment or the term. They ask for the figure and do not name any department.",
+ "phrases": [
+  "What's the exact login issue code showing on your screen right now?",
+  "Can you tell me if this is a password reset problem or a token sync error?",
+  "Is the app failing because of an expired username verification step?",
+  "Do I need to generate a new token, or is my current one just stuck?",
+  "How many times have you tried resetting your online banking credentials today?",
+  "Are you seeing a specific error message when you attempt to log in via the mobile app?",
+  "What does the system say when it rejects your password combination?",
+  "Is there a known outage affecting user authentication for your region right now?",
+  "Have you cleared your browser cache and cookies before trying to access online banking again?",
+  "Does the two-factor authentication code stop arriving on your phone, or do you not receive it at all?",
+  "What time did you last successfully log in before this failure started?",
+  "Can you confirm if your account is locked due to too many failed login attempts?"
+ ]
+}

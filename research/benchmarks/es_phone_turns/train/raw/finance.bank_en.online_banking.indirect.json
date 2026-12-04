@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank_en.online_banking.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 20 different sentences a person would say when calling a bank and needing the area that handles this: «the app or online banking: user name, password, token, cannot log in or the app fails; NOT money that did not arrive». The person WANTS TO DO something or HAS a specific problem and says so. These are not general-information questions like hours, prices or address. They do not name the department or ask to be transferred.",
+ "phrases": [
+  "I can't remember my username.",
+  "The app keeps crashing when I try to open it.",
+  "My password isn't working even though I reset it.",
+  "Umm, the mobile banking site won't load for me.",
+  "I'm locked out of my online account.",
+  "Can you help me reset my security token?",
+  "The two-factor authentication code never shows up on my phone.",
+  "Hi, I'm having trouble logging into the app.",
+  "I don't know what my login ID is anymore.",
+  "Every time I enter my password it says incorrect.",
+  "Is there a way to change my username?",
+  "The website says my session expired too fast.",
+  "I forgot my password and the reset link isn't coming through.",
+  "Ugh, the app just freezes on the login screen.",
+  "How do I set up the new token device?",
+  "I need to update my security question for online access.",
+  "My account is showing as locked due to too many attempts.",
+  "The mobile app won't accept my old password after the update.",
+  "Can you tell me where I can find my user ID?",
+  "I keep getting an error message when I try to sign in."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank.creditos.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a un banco y quiere saber una CIFRA de esto: «préstamos personales, de vivienda o de vehículo: pedir uno, los requisitos para su caso, el desembolso, el saldo o la cuota del préstamo; NO pagos atrasados»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "¿Me puede confirmar cuál es la tasa de interés vigente para un préstamo personal?",
+  "Hola, disculpe, ¿cuál sería el monto mínimo que me pueden financiar en una vivienda?",
+  "Buen día, por favor indíqueme cuánto asciende la comisión por apertura.",
+  "A ver, ¿de qué tamaño es la cuota mensual si solicito el crédito vehicular?",
+  "¿Me podría decir cuántos meses de plazo máximo me ofrecen para este tipo de préstamo?",
+  "Pues sí, oiga, ¿cuánto le pagan exactamente al desembolsar el dinero?",
+  "Disculpe la molestia, pero ¿qué comisión se cobra por la liquidación anticipada?",
+  "Buenas tardes, necesito saber la tasa efectiva anual para compararla.",
+  "A ver si me explica, ¿de cuánto es el mínimo que piden como ingreso?",
+  "Hola, buenos días, ¿cuánto le cobran de seguro obligatorio por cada cuota?",
+  "Pues sí, oiga, ¿me dice cuál es el interés fijo que manejan ahora?",
+  "Disculpe, ¿usted sabe si hay alguna comisión extra por la gestión del trámite?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "finance.coop.creditos.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «préstamos para socios: pedir uno, los requisitos para su caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Buen día, quisiera solicitar el préstamo personal para la obra de mi casa.",
+  "¿Me pueden confirmar si ya salió el dinero a mi cuenta?",
+  "Tengo una duda sobre cuánto es la cuota mensual del nuevo crédito.",
+  "Acudo porque necesito los requisitos para entrar en el programa de vivienda.",
+  "Quiero saber cuándo llega el desembolso que me prometieron la semana pasada.",
+  "Hola, ¿me pueden explicar qué documentos hacen falta para mi situación?",
+  "Estoy aquí para formalizar la solicitud del préstamo de capital de trabajo.",
+  "¿Ya quedó aprobada mi solicitud o falta algo más por enviar?",
+  "Necesito que me indiquen el monto exacto de la primera cuota.",
+  "Quisiera activar el crédito que ya tenía aprobado hace unos días.",
+  "Me dijeron que hoy era el día del desembolso, ¿verdad?",
+  "¿Puedo saber qué pasa con mi solicitud que está pendiente?",
+  "Vengo a preguntar por los papeles que me faltan para el préstamo.",
+  "Ojalá puedan agilizar el tema del desembolso que tengo apurado.",
+  "¿El monto del préstamo quedó en la cantidad que habíamos hablado?",
+  "Quisiera saber si aceptan mi caso para el crédito agrícola este mes.",
+  "Me urge saber cuándo cae la cuota del primer pago.",
+  "¿Pueden decirme si ya está listo el contrato para firmar?",
+  "Vengo a ver cómo procedo con la entrega de mis cheques.",
+  "Gracias, solo quería confirmar que ya tienen mi solicitud en trámite."
+ ]
+}

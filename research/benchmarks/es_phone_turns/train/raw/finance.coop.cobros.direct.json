@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.cobros.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la comuniquen con el área de «Cobros» (pagos atrasados, mora, un arreglo de pago de un préstamo, una llamada de cobro). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Buenos días, por favor pase con Cobros.",
+  "Oiga, necesito hablar urgente con el departamento de cobranzas.",
+  "¿Me atiende alguien de cobros?",
+  "Por acá, conectenme al área de mora por favor.",
+  "Necesito arreglar mi préstamo, háganme pasar a Cobros.",
+  "Buen día, necesito transferirme con el equipo de recuperación de cartera.",
+  "Póngame con cobros que es urgente.",
+  "Le consulto algo sobre mis pagos atrasados, ¿me comunica a Cobros?"
+ ]
+}

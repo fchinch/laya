@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.creditos.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «préstamos para socios: pedir uno, los requisitos para su caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Oiga, buenas tardes, necesito un préstamo pero no me autorizan la solicitud todavía.",
+  "Bueno, disculpe la molestia, ¿me podría indicar qué papelería falta porque no tengo claros los requisitos?",
+  "Le llamo porque el dinero de mi crédito no se ha acreditado en mi cuenta hasta hoy.",
+  "Hola, que tal, me urge arreglar esto porque no puedo hacer la cuota de este mes por un problema personal.",
+  "Mire, amigo, necesito hablar con alguien de créditos ya que nunca me han explicado bien las condiciones del desembolso.",
+  "¿Me pueden ayudar? Porque no me aparece el estado de mi cuenta en la app y no sé si debo pagar.",
+  "Buenas, a ver, solicité el préstamo hace semanas pero no me dan respuesta concreta de cuánto sería la cuota fija.",
+  "Oiga, le comento que no he recibido el comprobante de mi desembolso y necesito ese papel para mis registros."
+ ]
+}

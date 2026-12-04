@@ -1,0 +1,27 @@
+{
+ "name": "finance.coop.cobros.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «pagos atrasados, mora, un arreglo de pago de un préstamo, una llamada de cobro». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Buenas tardes, vengo a arreglar mi mora.",
+  "Llevo dos meses sin pagar y quiero un plan.",
+  "Me urge regularizar mi cuenta, tengo dinero pero no sé cómo.",
+  "La llamada de cobro me tiene estresado y necesito hablar.",
+  "Quisiera saber si puedo hacer una reestructura por ahora.",
+  "Tengo trabajo estable y puedo cubrir los pagos atrasados.",
+  "Por favor, alguien que pueda revisar mi caso urgente.",
+  "Necesito cancelar la deuda vieja antes que siga creciendo.",
+  "No es que no quiera pagar, es que me faltó tiempo.",
+  "Vengo a ponerme al día con lo adeudado.",
+  "Me pueden pasar un formato para el arreglo de pago.",
+  "Tengo miedo de que me bloqueen la cuenta.",
+  "Quiero negociar las cuotas restantes de mi préstamo.",
+  "Llevo semanas recibiendo llamadas y necesito cerrar este tema.",
+  "Mi situación económica mejoró y ya puedo afrontar lo pendiente.",
+  "Busco una solución para los intereses moratorios acumulados.",
+  "No quiero más estrés, vengo a poner orden en mis pagos.",
+  "Tengo la liquidez pero necesito autorización para proceder.",
+  "Me interesa liquidar mi crédito con descuento por pronto pago.",
+  "Estoy dispuesto a cumplir mi compromiso, solo necesito ayuda."
+ ]
+}

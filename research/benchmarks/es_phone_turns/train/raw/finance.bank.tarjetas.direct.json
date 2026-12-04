@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.tarjetas.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y pide que la comuniquen con el área de «Tarjetas» (tarjetas de crédito y débito: activarla, el límite, pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Buenos días, por favor pasarme con Tarjetas, necesito activar mi nueva tarjeta de crédito.",
+  "¿Se puede? Pasenme a Tarjetas urgentemente.",
+  "Oiga, le consulto sobre un cobro que no reconozco en la tarjeta y me dice que lo atienda el área de Tarjetas por favor.",
+  "Transferirme con el departamento de Tarandas para preguntar por mi límite.",
+  "Le llamo porque me robaron la tarjeta y necesito hablar con Tarjetas ya mismo, es una emergencia.",
+  "Hola, buenos días. Quisiera que lo pongan al teléfono con el área de Tarjetas, tengo una duda sobre el pago.",
+  "Porfa comuníquenme con Tarjetas para bloquearla porque se me perdió el plástico.",
+  "Buenos días, buen día, le solicito amablemente la conexión con el sector de Tarjetas para poder hacer una ampliación de cupo y así poder seguir usando mi tarjeta para mis compras."
+ ]
+}

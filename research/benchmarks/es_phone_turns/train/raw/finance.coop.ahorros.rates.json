@@ -1,0 +1,19 @@
+{
+ "name": "finance.coop.ahorros.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a una cooperativa de ahorro y crédito y quiere saber una CIFRA de esto: «ahorros, depósitos a plazo y aportaciones: depositar, saber el saldo o retirar»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Buenas tardes, quisiera saber cuál es la tasa de interés actual para los depósitos a plazo fijo.",
+  "Disculpe, ¿me podrían indicar cuál es el monto mínimo que se requiere para abrir una cuenta de ahorros?",
+  "Hola, buenas noches, pregunto porque necesito el dato exacto de la comisión por retiro anticipado en mis aportaciones.",
+  "¿Me podría decir cuánto es la cuota mensual fija que debo depositar en la cuenta de ahorro programado?",
+  "Buen día, quería consultarle cuál es el plazo mínimo obligatorio para los depósitos a corto plazo.",
+  "Perdone la molestia, me gustaría saber con exactitud cuánto le pagan anualmente por cada mil lempiras en ahorros.",
+  "¿Sabe usted cuál es la tasa nominal que manejan ahora mismo para las cuentas de ahorro individual?",
+  "Oiga, una consulta rápida: ¿cuánto cobran exactamente por concepto de administración mensual en los depósitos a plazo?",
+  "Buenas, me interesa saber cuál es el saldo mínimo que se debe mantener para no tener penalizaciones en la cuenta.",
+  "¿Me podrían confirmar el porcentaje de interés que aplican sobre los saldos promedio de las aportaciones voluntarias?",
+  "Disculpe, ¿qué monto máximo permite retirar sin previo aviso en la cuenta de ahorro corriente?",
+  "Hola, le escribo para saber cuál es el valor mínimo de la primera cuota para inscribirse en el plan."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank.creditos.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «préstamos personales, de vivienda o de vehículo: pedir uno, los requisitos para su caso, el desembolso, el saldo o la cuota del préstamo; NO pagos atrasados». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Tengo una duda con mi préstamo vehicular porque me han descontado más de lo acordado.",
+  "Ya firmé la documentación para el préstamo de vivienda y necesito saber cuándo liberan el saldo.",
+  "A mí me aprobaron el crédito personal pero no veo el dinero en mi cuenta todavía.",
+  "Quisiera consultar qué documentos faltantes tengo pendientes para concretar mi solicitud del préstamo hipotecario.",
+  "Pueden verificar si ya se acreditó la cuota mensual de mi tarjeta de crédito relacionada con un préstamo?",
+  "Mi caso de préstamo personal tiene una restricción que impide el desembolso completo.",
+  "Necesito ajustar la fecha de cobro de mi cuota de vivienda porque cambia mi día de pago.",
+  "Han duplicado un cargo en mi estado de cuenta por el préstamo automotriz y necesito regularizarlo.",
+  "Estoy esperando la aprobación final para el desembolso de mi crédito educativo personal.",
+  "Tengo un inconveniente con el cálculo de intereses moratorios en mi préstamo vehicular vigente.",
+  "Quisiera ampliar el plazo de mi préstamo hipotecario para reducir la cuota mensual.",
+  "El sistema marcó error al intentar validar mis ingresos para el préstamo personal que solicité ayer.",
+  "No puedo acceder al saldo pendiente de mi préstamo de vivienda a través de la app.",
+  "Me gustaría solicitar una constancia de buen pago para mi trámite de crédito vehicular.",
+  "Tienen un problema con la firma digital en el contrato del préstamo personal y retrasan el desembolso.",
+  "Necesito confirmar si mi primer abono al préstamo hipotecario ya se reflejó correctamente en el saldo.",
+  "Pueden revisar por qué siguen cobrando una cuota extra en mi crédito automotriz después de pagar?",
+  "Tengo prisa con la liberación de documentos para el préstamo de vivienda que estaba pendiente de firma.",
+  "Mi solicitud de crédito personal fue aprobada pero me piden aclarar un dato del historial crediticio.",
+  "El monto desembolsado de mi préstamo vehicular no coincide con lo que dice la boleta."
+ ]
+}

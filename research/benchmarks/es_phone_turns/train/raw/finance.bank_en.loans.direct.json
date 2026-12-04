@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.loans.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who asks to be put through to «Loans» (personal, home or car loans: applying, the requirements for their case, disbursement, the loan balance or installment; NOT late payments). ALL of them must ask to be transferred, connected or put through, and name the department. Half are very short.",
+ "phrases": [
+  "Can I speak to Loans?",
+  "I need to talk to someone in the personal loans department.",
+  "Could you connect me to the car loan specialists, please?",
+  "Hi, um, is there a number for home loans?",
+  "Transfer me to the mortgage team.",
+  "I'd like to be put through to the loans division to check my balance.",
+  "Please route this call to personal lending.",
+  "Yeah, just get me to Loans."
+ ]
+}

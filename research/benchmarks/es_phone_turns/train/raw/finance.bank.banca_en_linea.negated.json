@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.banca_en_linea.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y aclara que NO necesita el área de «Banca en línea» (la app o la banca en línea: el usuario, la contraseña, el token, no puede entrar o la app falla; NO dinero que no llegó): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No me conecto a la app, pero nada que ver con el banco en línea.",
+  "Que no me pasen a sistemas porque no es problema de acceso.",
+  "Disculpe, pero no necesito soporte técnico de banca digital.",
+  "Oiga, yo tengo otra duda, así que no me lleve al área de internet.",
+  "No es que olvide mi clave, solo quiero consultar una comisión, porfa.",
+  "Que no me derivan, porque el problema no es la aplicación.",
+  "Buenas tardes, pero le repito: nada que ver con el login ni el token.",
+  "Ojalá me atienda usted mismo, pues no busco ayuda para entrar al sistema."
+ ]
+}

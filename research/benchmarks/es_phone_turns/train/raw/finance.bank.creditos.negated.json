@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.creditos.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y aclara que NO necesita el área de «Créditos» (préstamos personales, de vivienda o de vehículo: pedir uno, los requisitos para su caso, el desembolso, el saldo o la cuota del préstamo; NO pagos atrasados): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No, gracias, con esa área no me relaciono.",
+  "Por favor, no me transfiera a Crédito.",
+  "Oiga, yo no necesito préstamos de ningún tipo.",
+  "Nada que ver con créditos personales o hipotecarios.",
+  "Gracias por la atención, pero no busco financiamiento.",
+  "Ni se le ocurra mandarme al departamento de Créditos.",
+  "Solo quiero una consulta general, sin trámites nuevos.",
+  "No estoy interesado en abrir ninguna cuenta de crédito."
+ ]
+}

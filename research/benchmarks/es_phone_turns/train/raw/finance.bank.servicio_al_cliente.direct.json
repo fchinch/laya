@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.servicio_al_cliente.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y pide que la comuniquen con «Servicio al cliente». TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar «Servicio al cliente». La mitad son muy cortas.",
+ "phrases": [
+  "Por favor, pásame con Servicio al cliente.",
+  "Buenos días, necesito hablar urgentemente con el área de Servicio al cliente.",
+  "Servicio al cliente, por favor.",
+  "Hola, ¿me podrían conectar directamente con quien atiende a Servicio al cliente?",
+  "Quiero pasar con alguien de Servicio al cliente.",
+  "Oiga, requiero atención inmediata de Servicio al cliente.",
+  "Conviértanme, por favor, hacia el departamento de Servicio al cliente.",
+  "Sírvame con la gente de Servicio al cliente."
+ ]
+}

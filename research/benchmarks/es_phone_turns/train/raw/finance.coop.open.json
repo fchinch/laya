@@ -1,0 +1,22 @@
+{
+ "name": "finance.coop.open",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 15 preguntas distintas de información general que haría una persona que llama a una cooperativa de ahorro y crédito: horarios, dirección, si abren feriados, formas de pago, parqueo, sucursales, requisitos. Son preguntas que contesta cualquiera en el mostrador; no piden que las pasen con nadie.",
+ "phrases": [
+  "Buenos días, buenos días, ¿a qué hora abre la puerta aquí?",
+  "Disculpe, a ver si me aclara eso del estacionamiento, ¿caben motos o solo carros?",
+  "Mire, estoy en el centro y necesito saber dónde está la sucursal más cercana, porfa.",
+  "¿Ustedes están abiertos mañana que es feriado nacional o cerramos todos?",
+  "Hola buenas tardes, quería preguntarles qué papales hacen falta para abrir una cuenta nueva.",
+  "Oiga, disculpen la molestia, pero ¿aceptan pago por transferencia de otro banco hoy en día?",
+  "Perdone, solo para confirmar: ¿el horario cambia los sábados o es lo mismo que lunes a viernes?",
+  "¿Me puede decir cuál es la dirección exacta del local, please, que me perdí un poco.",
+  "Buenas, buenas, necesito saber si hay caja automática dentro del edificio o queda afuera.",
+  "Oye amigo, ¿puedo pagar mis cuotas en cualquier otra cooperativa o tengo que ser aquí?",
+  "¿Abren los domingos por la tarde o solo el sábado a mediodía?",
+  "Disculpe, para abrir la cuenta necesito cédula y comprobante de sueldo, ¿es eso todo?",
+  "Hola, buenas tardes, ¿saben si hay espacio para estacionar frente a la ventana del mostrador?",
+  "¿Me pueden decir cuál es el número de teléfono fijo de la sucursal principal, por favor.",
+  "Oiga, una pregunta rápida: ¿aceptan pagos en efectivo sin comisiones altas, o qué tal es eso?"
+ ]
+}

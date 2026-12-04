@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.afiliacion.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «hacerse socio de la cooperativa, los requisitos para afiliarse, actualizar los datos de socio». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Buenas tardes, no he podido completar mi registro en línea.",
+  "Oiga, disculpe la molestia pero no me están aceptando la cédula.",
+  "Vea, el sistema de afiliados no me deja avanzar con los datos.",
+  "Hola, necesito ayuda porque no me ha llegado el código de verificación.",
+  "Mira, no he podido actualizar mi información personal en la plataforma.",
+  "Perdone, no me han procesado la solicitud que hice ayer por la tarde.",
+  "Ayúdeme por favor que no me aparece la opción para hacerme socio.",
+  "Le comento que no me están funcionando las credenciales para ingresar."
+ ]
+}

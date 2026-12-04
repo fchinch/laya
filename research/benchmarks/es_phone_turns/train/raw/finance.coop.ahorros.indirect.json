@@ -1,0 +1,27 @@
+{
+ "name": "finance.coop.ahorros.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «ahorros, depósitos a plazo y aportaciones: depositar, saber el saldo o retirar». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Dame con quien pueda hacer mi depósito semanal porque hoy me toca",
+  "Oiga, ¿por qué aparece un monto menor en mi libro de ahorros?",
+  "Quiero retirar los aportes especiales que hice hace tres meses",
+  "Buen día, necesito saber el saldo exacto de mi cuenta corrientista",
+  "Se me olvidó la clave para ingresar al sistema y ya venció",
+  "¿Me puede activar el servicio de avisos por SMS?",
+  "Hicimos una transferencia equivocada a otra cooperativa ayer",
+  "Quiero abrir un depósito a plazo fijo con mis ahorros acumulados",
+  "No he recibido la constancia de mi último depósito en efectivo",
+  "¿Cuál es el interés que me generó este periodo trimestral?",
+  "Tengo una retención indebida y necesito que la revisen",
+  "Quiero cancelar mi cuenta de ahorros porque me mudo al extranjero",
+  "El cajero automático no devolvió mi tarjeta después de depositar",
+  "Necesito extender el plazo de mi depósito sin sacar el dinero",
+  "¿Puedo hacer un depósito por internet pero tengo problema con la app?",
+  "Me aparece un cargo misterioso que no reconozco en el estado",
+  "Quiero retirar solo una parte del depósito a plazo antes de fecha",
+  "Oiga, ¿me pueden enviar el extracto de los últimos seis meses?",
+  "La cooperativa me debe unos intereses calculados mal el año pasado",
+  "Quiero hacer un aporte voluntario adicional para mejorar mi puntaje crediticio"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.loans.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who needs the area that handles this: «personal, home or car loans: applying, the requirements for their case, disbursement, the loan balance or installment; NOT late payments». In ALL of them the person describes the problem with a negation: \"it doesn't work\", \"I never got\", \"I can't\", \"they haven't\", \"I don't have\". The person DOES need help with it. They do not name the department.",
+ "phrases": [
+  "I don't have any idea how to check my current car loan balance online.",
+  "It doesn't work when I try to submit the income documents for my home loan application.",
+  "I can't seem to find the specific disbursement timeline for the personal loan I just approved.",
+  "They haven't sent over the checklist of requirements for my new mortgage yet.",
+  "I never got the confirmation email about my loan installment amounts.",
+  "It doesn't matter that I called before, I still can't see my payoff quote on the app.",
+  "I don't have access to the section where I view my monthly payment schedule.",
+  "They haven't clarified the credit score requirements for refinancing my auto loan."
+ ]
+}

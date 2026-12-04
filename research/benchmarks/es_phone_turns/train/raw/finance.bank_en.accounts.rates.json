@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank_en.accounts.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 12 different questions from a person calling a bank who wants a FIGURE about this: «savings and checking accounts: opening one, the balance, a statement, a deposit or a transfer that does not show up, even if sent from the app»: the interest rate, a fee, the minimum amount, how much they pay or charge, the installment or the term. They ask for the figure and do not name any department.",
+ "phrases": [
+  "What's the exact interest rate on your standard savings account?",
+  "Can you tell me what the monthly maintenance fee is for a checking account?",
+  "I need to know the minimum opening deposit required for a new savings account.",
+  "How much does it cost to transfer money from my app if I send it overnight?",
+  "What is the current interest rate for a high-yield savings account?",
+  "Do you charge a fee for closing an account that's less than six months old?",
+  "I need the specific minimum balance required to avoid monthly fees on checking.",
+  "What are the terms and interest rate for a personal loan installment plan?",
+  "Can you give me the exact fee for an international wire transfer?",
+  "What is the annual percentage yield on your basic savings account right now?",
+  "How much do you charge per month if I go below the minimum balance?",
+  "I need to know the initial deposit amount needed to open a new checking account."
+ ]
+}

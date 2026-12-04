@@ -1,0 +1,27 @@
+{
+ "name": "finance.coop.afiliacion.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «hacerse socio de la cooperativa, los requisitos para afiliarse, actualizar los datos de socio». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Buenas tardes, estoy llamando para regularizar mi situación porque ya tengo mis documentos listos pero no me han dado de alta todavía.",
+  "Oiga, necesito saber qué papeles faltan para que yo pueda ser socio, porque aquí en la oficina solo me dijeron que volviera mañana.",
+  "Mire, hace un mes que presenté la solicitud y hasta el día de hoy no recibo ninguna novedad, ¿podrían revisar mi expediente?",
+  "Es que quiero inscribirme pero tengo una duda con el monto de la cuota inicial, ¿se puede pagar en dos partes o es todo junto?",
+  "Oiga pues, necesito actualizar mis datos porque me casé y cambie de apellido, ¿qué documentos debo presentar para eso?",
+  "Buenas, vengo a ver si ya está listo mi folio de socio porque me urge abrir la cuenta de ahorros.",
+  "A ver si me pueden indicar dónde estoy parado con la afiliación, hace tiempo mandé todo por correo y no sé si lo recibieron bien.",
+  "Hola, quería consultar si es necesario venir personalmente para firmar el acta constitutiva o se puede hacer todo digitalmente.",
+  "Oiga, tengo un problema porque mi cédula está vencida pero no me dejan actualizar la ficha, ¿qué hago en este caso?",
+  "Necesito inscribir a mi esposa como socia también, ¿ella tiene que venir con documentos aparte o puedo gestionar el proceso desde aquí?",
+  "Le comento que me retracté de la solicitud anterior por un error en el DNI y necesito iniciar todo de nuevo desde cero.",
+  "Buenas tardes, estoy aquí porque me solicitaron actualizar mi domicilio fiscal y no sé si debo llevar constancia del servicio o solo el contrato.",
+  "Oiga pues, ¿cuánto tiempo tarda el proceso de aprobación para que ya pueda empezar a depositar mi aporte semanal?",
+  "Mire, tengo una inquietud con respecto a los requisitos porque soy extranjero, ¿necesito un documento especial de migración además del pasaporte vigente?",
+  "Estoy llamando porque en mi ficha aparece como inactivo y no sé qué trámite debo hacer para reactivarlo sin pagar multas.",
+  "A ver, necesito saber si me pueden enviar el formato de la solicitud por correo para llenarlo antes de venir a firmar.",
+  "Oiga, ya realicé el primer depósito pero aún no figuro en el sistema como socio activo, ¿podrían verificar eso por favor?",
+  "Buenas, vengo a completar mi expediente porque me faltan dos firmas del aval y quiero asegurarme de que todo esté correcto antes de cerrar.",
+  "Es que tengo una duda si los ingresos mínimos para afiliarse son netos o brutos, porque aquí en la nómina no está muy claro.",
+  "Oiga pues, necesito agendar una cita para venir a formalizar mi ingreso, ¿a qué hora hay menos gente para que sea rápido?"
+ ]
+}

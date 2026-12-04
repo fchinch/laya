@@ -1,0 +1,33 @@
+{
+ "name": "finance.coop.ahorros.boundary",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 15 frases distintas que diría una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «sus ahorros o aportaciones: depositar, retirar, saber el saldo de lo ahorrado». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Buenas tardes, quisiera retirar una parte de mi ahorro para pagarle la pensión a mi mamá en el pueblo.",
+  "A ver si me puede ayudar con esto, ayer deposité cinco mil lempiras y hasta hoy no aparece en mi cuenta.",
+  "Oiga, por favor necesito saber cuánto tengo ahorrado ahora mismo que no puedo entrar al aplicativo desde mi celular.",
+  "Le llamo porque quiero cerrar mi cuenta de ahorro y retirar todo el dinero que llevo acumulado.",
+  "Mira, dejé un cheque para depositar hace tres días y todavía no me han avisado si ya está acreditado.",
+  "Necesito hacer una transferencia interna pero el sistema me da error cuando intento sacar fondos de mi fondo de vivienda.",
+  "¿Me podría decir exactamente cuándo se acredita el interés mensual, porque yo calculo mal siempre?",
+  "Pues mira, quiero aumentar mis aportaciones mensuales pero no sé si ya puedo modificar el monto en la próxima cuota.",
+  "O sea, que si yo retiro mi dinero antes del año, me cobran penalización o qué pasa con eso.",
+  "Tengo una duda grave porque alguien más accedió a mi clave y quiero saber si puedo recuperar lo que ya había depositado.",
+  "Quisiera saber si puedo usar parte de mis ahorros como garantía para pedir el crédito que tengo pendiente.",
+  "Me apareció un cobro duplico en mi extracto del mes pasado y necesito que lo revisen cuanto antes.",
+  "Hola, bueno, quería dejar constancia de que deposité efectivo pero no me dieron el recibo correcto ayer por la tarde.",
+  "¿Es posible que me envíen mi estado de cuenta por correo electrónico porque perdí mis papeles viejos?",
+  "Oiga vecino, necesito retirar dos mil quinientos para una urgencia médica y quiero saber si está disponible inmediatamente.",
+  "Buenas tardes, yo tengo una inquietud con mi fondo de ahorro porque hace tres meses no aparece ningún depósito en mi estado de cuenta.",
+  "¡Che pata! Necesito urgente retirar cinco mil lempiras de mi cuenta corriente pero la máquina expulsa el dinero y no me genera comprobante, ¿qué hago?",
+  "Por favor, ayúdeme a verificar si mi aporte mensual del mes pasado ya fue aplicado, porque en la app sigue saliendo pendiente y quiero saber si está bien.",
+  "Oiga, yo quería hacer un retiro parcial para pagar una deuda pero el sistema me bloquea diciendo que tengo fondos insuficientes cuando sé que sí tengo dinero ahorrado.",
+  "Buen día, necesito saber cuál es el saldo real de mi fondo personal porque quiero sacar ese dinero para la educación de mis hijos y no confío en lo que dice la ventanilla.",
+  "Disculpe, ¿me podrían revisar un depósito que hice ayer en otra sucursal? Llevo dos días sin verlo reflejado aquí y tengo miedo de que se haya perdido el dinero.",
+  "Hola, buenas, verán que estoy tratando de retirar mis ahorros para irme a España pero me piden un documento que ya entregué hace semanas y no sé dónde quedó.",
+  "¡Ay Dios mío! Hace una hora deposité un cheque en efectivo y ahora la app dice error, necesito saber si el dinero está seguro o se volvió atrás.",
+  "Buenas tardes, quisiera reportar que no me han llegado los intereses correspondientes a mi plazo fijo del año pasado, creo que hay una errata en mi historial de aportaciones.",
+  "Oiga compa, yo quiero cerrar mi cuenta de ahorros y retirar todo el dinero hoy mismo, pero la cajera me dice que necesito cita previa y no tengo tiempo para esperar.",
+  "Saludos, tengo un problema con mi tarjeta de débito asociada al fondo de crédito porque intenté cobrar una compra en línea y me dijo que excedí el límite de ahorro."
+ ]
+}

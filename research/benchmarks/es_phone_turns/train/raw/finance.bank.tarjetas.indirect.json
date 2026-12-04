@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank.tarjetas.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «tarjetas de crédito y débito: activarla, el límite, pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Sí buen día, necesito que activen mi nueva tarjeta débito ya que llegué ayer al país.",
+  "Mira, me cobraron dos veces una compra en el supermercado y eso no puede ser.",
+  "Pues mire, se me cayó la billetera y tengo miedo de que me roben la tarjeta de crédito.",
+  "Buenas tardes, necesito subir el límite de mi tarjeta porque estoy pagando unas reparaciones de urgencia.",
+  "A ver, le explico, me llegó un cargo misterioso en mi cuenta de $50 dólares y no reconozco la transacción.",
+  "Oiga, ya pagué mi factura completa pero sigue saliendo que tengo deuda pendiente, necesito que lo aclaren ya.",
+  "Pues sí, me perdí la tarjeta nueva que me enviaron por correo y necesito que me bloqueen para evitar problemas.",
+  "Mira hermano, intento pagar mi nómina mensual en línea pero la app me da error constantemente con mi tarjeta.",
+  "Buenos días señora, tengo una compra internacional pendiente que se cayó y el comercio me pide que confirme si está activa.",
+  "Oiga, le comento que alguien hizo compras en mi nombre en una tienda de electrónica ayer mismo.",
+  "Pues mire, necesito cambiar la fecha de corte de mi tarjeta porque ya no me alcanza el mes.",
+  "Buen día, tengo un bloqueo en mi tarjeta por intentos falloros y no sé cómo desbloquearla sin ir a la sucursal.",
+  "Mira, estoy viajando y no puedo usar mi tarjeta en el extranjero, necesito habilitar ese servicio urgente.",
+  "Pues sí, me llegué a casa y vi que me cobraron intereses moratorios aunque pagué antes de la fecha.",
+  "Oiga, necesito reportar mi tarjeta como robada inmediatamente porque la dejé en un taxi hace una hora.",
+  "Buenas tardes, tengo problemas para registrar mi nueva tarjeta en Apple Pay, ¿qué puedo hacer?",
+  "Mira, me cambiaron el número de tarjeta pero los pagos automáticos siguen intentándose con el viejo y genera cargos extraños.",
+  "Pues sí, necesito que me expliquen por qué me cobraron una anualidad si nunca usé la tarjeta este año.",
+  "Buen día, tengo pendiente un reembolso de una compra devuelta que lleva más de tres semanas sin llegar.",
+  "Oiga, por favor bloqueen mi tarjeta débito porque la perdí mientras subía a la bus."
+ ]
+}

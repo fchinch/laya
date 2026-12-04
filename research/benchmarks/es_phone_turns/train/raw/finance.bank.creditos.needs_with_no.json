@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.creditos.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «préstamos personales, de vivienda o de vehículo: pedir uno, los requisitos para su caso, el desembolso, el saldo o la cuota del préstamo; NO pagos atrasados». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Oiga, disculpe la molestia, pero no me ha llegado el desembolso del préstamo de vivienda que aprobaron hace una semana y necesito saber dónde está.",
+  "Buenas tardes, le llamo porque no puedo acceder al enlace para descargar los requisitos del préstamo personal y ya pasé por la sucursal sin éxito.",
+  "A ver si me pueden orientar, nunca me han explicado cuál es el saldo exacto que me falta cancelar para liberar la garantía del vehículo.",
+  "Mira, che, no me funciona la aplicación móvil para ver mi cuota mensual y ando bastante preocupado con la próxima fecha de pago.",
+  "Disculpe, ¿me pueden ayudar? No tengo a mano los estados de cuenta de mis últimos tres meses que piden para el trámite del préstamo.",
+  "Le comento rápido porque no me contestan en la ventanilla: quiero saber si ya procesaron mi solicitud para el crédito de vivienda o todavía está pendiente.",
+  "Oiga, le pregunto porque nunca me dieron una respuesta clara sobre los requisitos específicos para mi perfil en el préstamo personal que solicité por internet.",
+  "Perdón que lo moleste otra vez, pero no he recibido el correo con la confirmación del desembolso y necesito asegurar que llegue a tiempo."
+ ]
+}

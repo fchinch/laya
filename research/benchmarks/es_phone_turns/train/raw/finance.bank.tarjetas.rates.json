@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank.tarjetas.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a un banco y quiere saber una CIFRA de esto: «tarjetas de crédito y débito: activarla, el límite, pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Disculpe, ¿me puede confirmar cuál es la tasa de interés vigente?",
+  "Buen día, necesito saber el monto mínimo que debo pagar este mes.",
+  "Oiga, buenas tardes, ¿cuánto me cobran exactamente por comisión anual?",
+  "Hola, quería preguntar cuánto me pagan si pago todo antes del corte.",
+  "Perdone, ¿de cuánto es la cuota fija para mi tarjeta nueva?",
+  "¿Me indica el límite de crédito que tengo disponible ahora mismo?",
+  "Buenas, o sea, ¿cuánto me cobran por hacer un retiro en efectivo?",
+  "Disculpe la molestia, ¿cuál es la fecha exacta para el pago mínimo?",
+  "Oiga, ¿me pueden decir de cuánto es el plazo para pagar sin intereses?",
+  "Hola, necesito saber cuánto me descuentan por mantenimiento mensual.",
+  "Buenas tardes, ¿qué porcentaje me aplican por pago tardío?",
+  "Perdone, ¿cuál es el monto exacto que debo transferir para cubrir la deuda?"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.afiliacion.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y aclara que NO necesita el área de «Afiliación» (hacerse socio de la cooperativa, los requisitos para afiliarse, actualizar los datos de socio): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No, gracias, por favor no me transfiera a afiliación, solo necesito aclarar un detalle de mi cuenta.",
+  "Oiga, yo no estoy interesado en hacerme socio ni actualizar datos, así que por favor déjeme hablar con usted.",
+  "Necesito hablar con la persona que contestó porque no tengo ningún trámite de afiliación pendiente.",
+  "Por fa, no me pase al área de socios, esa no es mi duda y quiero resolverla rápido con alguien más.",
+  "Escúcheme bien, yo ya soy miembro así que no necesito información sobre cómo afiliarse, solo una consulta simple.",
+  "No, no es para afiliación ni para cambiar datos personales, por favor atiéndame usted mismo/a si puede.",
+  "Disculpe pero no requiero servicios de incorporación a la cooperativa, solo quería preguntar una cosa con quien me atendió.",
+  "Quedo tranquilo porque sé que no debo ser derivado a afiliación cuando solo busco orientación general en mi operación."
+ ]
+}

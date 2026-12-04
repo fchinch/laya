@@ -166,3 +166,79 @@ TEST_LABELS = {
 for _domain in DOMAINS.values():
     assert not TEST_LABELS & set(_domain["departments"]), _domain
 assert not TEST_LABELS & {label for label, _ in HUMAN + HANG_UP + KEEP_TALKING}
+
+
+# --- Finance menus ----------------------------------------------------------------------------
+# Unlike DOMAINS, these ARE the menus of the finance test sets (finance.py): a bank or a credit
+# union configures the same handful of areas once, and every call is read against them, so
+# training on the menu is the point. Training on the test SENTENCES is not: build_train.py
+# drops anything with token-set Jaccard >= 0.7 to any of them. They live apart from DOMAINS so
+# the guard above, and the test that every DOMAINS label is unseen, keep meaning what they say.
+#
+# `areas` maps a file-name slug to (the label exactly as finance.py spells it, the brief the
+# teacher writes from). The brief restates the boundaries the label policy draws, so the teacher
+# is not asked for a sentence the policy sends somewhere else. The human area is not in `areas`:
+# its sentences come from the pools, plus a `direct` request that names it.
+import sys as _sys
+from pathlib import Path as _Path
+
+_sys.path.insert(0, str(_Path(__file__).resolve().parent.parent))
+import finance  # noqa: E402
+
+FINANCE = {
+    "bank": {
+        "business": "un banco",
+        "lang": "es",
+        "human": ("servicio_al_cliente", "Servicio al cliente"),
+        "areas": {
+            "creditos": ("Créditos", "préstamos personales, de vivienda o de vehículo: pedir uno, "
+                         "los requisitos para su caso, el desembolso, el saldo o la cuota del "
+                         "préstamo; NO pagos atrasados"),
+            "cuentas": ("Cuentas", "cuentas de ahorro y de cheques: abrir una, el saldo, el "
+                        "estado de cuenta, un depósito o una transferencia que no aparece, "
+                        "aunque la haya mandado por la app"),
+            "tarjetas": ("Tarjetas", "tarjetas de crédito y débito: activarla, el límite, "
+                         "pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla"),
+            "banca_en_linea": ("Banca en línea", "la app o la banca en línea: el usuario, la "
+                               "contraseña, el token, no puede entrar o la app falla; NO dinero "
+                               "que no llegó"),
+        },
+    },
+    "coop": {
+        "business": "una cooperativa de ahorro y crédito",
+        "lang": "es",
+        "human": ("atencion_al_socio", "Atención al socio"),
+        "areas": {
+            "creditos": ("Créditos", "préstamos para socios: pedir uno, los requisitos para su "
+                         "caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora"),
+            "ahorros": ("Ahorros", "ahorros, depósitos a plazo y aportaciones: depositar, saber "
+                        "el saldo o retirar"),
+            "afiliacion": ("Afiliación", "hacerse socio de la cooperativa, los requisitos para "
+                           "afiliarse, actualizar los datos de socio"),
+            "cobros": ("Cobros", "pagos atrasados, mora, un arreglo de pago de un préstamo, una "
+                       "llamada de cobro"),
+        },
+    },
+    "bank_en": {
+        "business": "a bank",
+        "lang": "en",
+        "human": ("customer_service", "Customer service"),
+        "areas": {
+            "loans": ("Loans", "personal, home or car loans: applying, the requirements for "
+                      "their case, disbursement, the loan balance or installment; NOT late "
+                      "payments"),
+            "accounts": ("Accounts", "savings and checking accounts: opening one, the balance, "
+                         "a statement, a deposit or a transfer that does not show up, even if "
+                         "sent from the app"),
+            "cards": ("Cards", "credit and debit cards: activating, the limit, paying it, a "
+                      "charge on the card, lost or stolen, blocking it"),
+            "online_banking": ("Online banking", "the app or online banking: user name, "
+                               "password, token, cannot log in or the app fails; NOT money that "
+                               "did not arrive"),
+        },
+    },
+}
+
+for _menu, _spec in FINANCE.items():
+    _labels = [label for label, _ in _spec["areas"].values()] + [_spec["human"][1]]
+    assert sorted(_labels + ["colgar", "ninguno"]) == sorted(finance.MENUS[_menu]), _menu

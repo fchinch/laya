@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.atencion_al_socio.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la comuniquen con «Atención al socio». TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar «Atención al socio». La mitad son muy cortas.",
+ "phrases": [
+  "Buenos días, ¿podría conectar con Atención al Socio?",
+  "Pase con Atención al Socio por favor",
+  "Oiga, hable con Atención al socio",
+  "Atención al socio si me atienden",
+  "Sígame la conversación con Atención al socio",
+  "Llévenme con el de Atención al socio",
+  "Con atención al socio por fa",
+  "Por favor transfiera a Atención al socio"
+ ]
+}

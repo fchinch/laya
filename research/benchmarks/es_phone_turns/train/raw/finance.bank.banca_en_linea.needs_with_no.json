@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.banca_en_linea.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «la app o la banca en línea: el usuario, la contraseña, el token, no puede entrar o la app falla; NO dinero que no llegó». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Oiga, buenas tardes, por favor necesito que solucionen esto porque no me deja entrar a la app con mi usuario y contraseña.",
+  "Disculpe la molestia, pero nunca me llega el código del token al celular así que no puedo autorizar nada en línea.",
+  "Mire, ya intenté de todo pero no me funciona la banca móvil y necesito recuperar el acceso urgente.",
+  "Bueno, hola, el asunto es que no tengo forma de entrar a mi cuenta porque la app se queda congelada.",
+  "Oiga, oiga, disculpen, no me han enviado el nuevo token de seguridad y sin eso no puedo hacer nada.",
+  "A ver si me ayudan porque nunca me funciona la contraseña cuando intento ingresar desde el celular.",
+  "Mira, el problema es simple, no puedo entrar a la plataforma digital por un error de autenticación constante.",
+  "Oiga amigo, ya llame antes pero aún no me han solucionado que no me deja entrar con mi clave."
+ ]
+}

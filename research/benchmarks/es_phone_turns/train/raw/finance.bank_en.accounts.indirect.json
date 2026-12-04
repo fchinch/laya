@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank_en.accounts.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 20 different sentences a person would say when calling a bank and needing the area that handles this: «savings and checking accounts: opening one, the balance, a statement, a deposit or a transfer that does not show up, even if sent from the app». The person WANTS TO DO something or HAS a specific problem and says so. These are not general-information questions like hours, prices or address. They do not name the department or ask to be transferred.",
+ "phrases": [
+  "Hi, I just opened a new checking account but my balance isn't showing up yet.",
+  "I tried to transfer money from my app to savings, but it’s still pending from yesterday.",
+  "Can you tell me why my last statement doesn't include that deposit I made this morning?",
+  "I need to open a high-yield savings account, can we do that right now?",
+  "There's a transaction in my checking that I definitely didn't make, so I need it reversed.",
+  "I sent funds to my savings account an hour ago and nothing happened.",
+  "Could you send me an updated statement for my checking account please?",
+  "I'm trying to close my old savings account but the app won't let me finish.",
+  "My balance looks wrong because a small deposit seems to have vanished.",
+  "I want to set up an automatic transfer from checking to savings every month.",
+  "Hey, I made a deposit via mobile check and it hasn't cleared yet.",
+  "Is there a way to open a joint checking account with my spouse over the phone?",
+  "I need to see the history of transfers for my savings account last quarter.",
+  "That wire transfer I initiated from the app never showed up in my balance.",
+  "I'd like to update my address on my existing checking account, is that possible?",
+  "My statement is missing a few days of transactions, can you fix that?",
+  "I want to move all the money out of this savings account and into checking.",
+  "There's an extra charge on my checking bill that I think is a mistake.",
+  "Can you help me figure out why my deposit from work isn't available yet?",
+  "I need to open a new account because my current one has too many fees."
+ ]
+}

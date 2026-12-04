@@ -1,0 +1,19 @@
+{
+ "name": "finance.coop.creditos.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a una cooperativa de ahorro y crédito y quiere saber una CIFRA de esto: «préstamos para socios: pedir uno, los requisitos para su caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Disculpe, ¿me podrían decir cuál es la tasa de interés vigente para un préstamo nuevo?",
+  "Buen día, ¿cuál es el monto mínimo que pueden prestarle a alguien en su caso?",
+  "Oiga, por favor, ¿de cuánto es la cuota mensual si pido el préstamo estándar?",
+  "Perdone la molestia, ¿qué comisión le cobran por apertura del crédito?",
+  "Hola, buenas tardes, ¿cuánto tiempo máximo me dan para pagar? Es decir, el plazo.",
+  "A ver, oiga, ¿me dice cuánto es la cuota fija que me tocaría pagar cada mes?",
+  "Disculpe, ¿cuál es la tasa efectiva anual que manejan ahora mismo?",
+  "Buenas, ¿qué comisión por administración le sacan al desembolso?",
+  "Hola, ¿me podrían confirmar cuál es el monto mínimo requerido para solicitarlo?",
+  "A ver, amigo, ¿cuánto me cobrarían de interés en total por un plazo corto?",
+  "Pero oiga, ¿de cuánto es la cuota si pido el máximo que puedo obtener?",
+  "Buen día, ¿qué tanto es la comisión inicial que le cobran al sociito nuevo?"
+ ]
+}

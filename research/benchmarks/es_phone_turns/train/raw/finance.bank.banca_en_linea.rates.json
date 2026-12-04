@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank.banca_en_linea.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a un banco y quiere saber una CIFRA de esto: «la app o la banca en línea: el usuario, la contraseña, el token, no puede entrar o la app falla; NO dinero que no llegó»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Buenas tardes, por favor necesito saber cuál es la tasa de interés actual para un crédito personal.",
+  "¿Me podría indicar cuánto es la comisión que me cobran por cada transferencia internacional?",
+  "Disculpe, ¿cuál es el monto mínimo que se requiere para abrir una cuenta de ahorros hoy?",
+  "Quisiera confirmar, ¿de cuánto exactamente es la cuota mensual fija del préstamo que contraté?",
+  "¿Me puede decir cuál es la tasa anual que me están aplicando a mi tarjeta de crédito?",
+  "Por favor, necesito saber el plazo máximo en meses para liquidar esta deuda pendiente.",
+  "Oiga, ¿cuánto me pagan anualmente por mantener un depósito a plazo fijo con vencimiento a un año?",
+  "¿Qué cantidad exacta me cobran por concepto de mantenimiento mensual de la cuenta corriente?",
+  "Ayuda, necesito saber cuál es el monto mínimo de retiro que puedo hacer sin penalización.",
+  "Disculpe la molestia, ¿cuál es la tasa de interés moratoria que aplica si se pasa de fecha?",
+  "Por favor, dígame cuánto es la comisión única por apertura de cuenta nueva este mes.",
+  "¿Me puede confirmar cuál es el monto mínimo disponible para solicitar un crédito exprés en la app?"
+ ]
+}

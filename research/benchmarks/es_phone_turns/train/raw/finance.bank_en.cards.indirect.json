@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank_en.cards.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 20 different sentences a person would say when calling a bank and needing the area that handles this: «credit and debit cards: activating, the limit, paying it, a charge on the card, lost or stolen, blocking it». The person WANTS TO DO something or HAS a specific problem and says so. These are not general-information questions like hours, prices or address. They do not name the department or ask to be transferred.",
+ "phrases": [
+  "I just got my new card in the mail and I need to activate it right now.",
+  "There's a fifty-dollar charge on my statement that definitely didn't come from me.",
+  "Hey, could you help me raise my credit limit? I'm planning a big trip next month.",
+  "I think I left my wallet at the grocery store and I'm pretty sure it had my cards in it.",
+  "Please block my debit card immediately because I lost it this morning.",
+  "I’m trying to make a payment but the online system keeps giving me an error message.",
+  "So I noticed a duplicate transaction on last week's bill and I need that reversed.",
+  "Can you tell me what my current credit limit is set at?",
+  "Wait, I just remembered I lost my card while I was at the gym yesterday.",
+  "I need to update my billing address so my next payment goes through correctly.",
+  "This charge for twenty dollars looks super suspicious and I want it disputed right away.",
+  "Is there a way to temporarily freeze my account while I look for my phone?",
+  "My card was declined at the store even though I know I have enough money in the bank.",
+  "I finally found my wallet but I’m worried someone might have tried using the lost card.",
+  "Could you please increase my daily spending limit? I need to buy some electronics today.",
+  "Hi, I’m calling because I see a pending charge that I didn't authorize at all.",
+  "I’m in a bit of a rush so can we just get this card deactivated as fast as possible?",
+  "What’s the process for paying off my balance by the due date without getting hit with a fee?",
+  "Oh no, I think my info was skimmed at an ATM and I need to change my PIN.",
+  "I’d like to set up autopay for my minimum payment so I don’t miss any dates."
+ ]
+}

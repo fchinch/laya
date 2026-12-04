@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.online_banking.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who needs the area that handles this: «the app or online banking: user name, password, token, cannot log in or the app fails; NOT money that did not arrive». In ALL of them the person describes the problem with a negation: \"it doesn't work\", \"I never got\", \"I can't\", \"they haven't\", \"I don't have\". The person DOES need help with it. They do not name the department.",
+ "phrases": [
+  "Hi, I can't seem to log into the app and my password isn't working.",
+  "I never got a token from you guys so I can't access my account.",
+  "The online banking site doesn't work for me at all right now.",
+  "They haven't sent me the code I need to sign in.",
+  "I don't have access because the app keeps crashing when I try to log in.",
+  "Wait, I can't remember my username and it won't let me reset it.",
+  "My token isn't arriving so I never get past the login screen.",
+  "It doesn't matter that money is fine; I just can't get into the system."
+ ]
+}

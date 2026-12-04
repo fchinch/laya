@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.ahorros.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «ahorros, depósitos a plazo y aportaciones: depositar, saber el saldo o retirar». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Hola, le hablo porque no me ha llegado el comprobante de mi último depósito y necesito verificarlo.",
+  "¿Por favor? Es que no puedo entrar al sistema para ver cuánto tengo ahorrado en mi cuenta de ahorros.",
+  "Mira, no me han autorizado la retirada del plazo fijo ayer y estoy con prisa por pagar algo urgente.",
+  "Oiga, disculpe las molestias, pero mi aplicación móvil no funciona para hacer aportaciones diarias como suelo hacerlo.",
+  "No tengo acceso a mi estado de cuenta mensual desde hace semanas y necesito saber si hubo algún error.",
+  "¿Buenas tardes? Le llamo porque nunca me llegan los avisos de que el depósito a plazo venció.",
+  "No me aparece la opción para retirar fondos en la sucursal virtual y ya pasaron dos horas esperando.",
+  "Verá, no me han acreditado el interés del mes pasado en mis ahorros y quiero que revisen eso por favor."
+ ]
+}

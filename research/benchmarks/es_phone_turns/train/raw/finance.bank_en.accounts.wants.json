@@ -1,0 +1,24 @@
+{
+ "name": "finance.bank_en.accounts.wants",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 15 different sentences from a person calling a bank who WANTS this: «savings and checking accounts: opening one, the balance, a statement, a deposit or a transfer that does not show up, even if sent from the app», but says it as a question about whether it is possible or in everyday words («do you guys…», «is it possible to…», «I was wondering if…», «the plastic», «the app thing», «what I owe»), sometimes after some irrelevant context. They DO want it done. They do not name the department.",
+ "phrases": [
+  "Hey, is it possible to just open up a new checking account for me right now?",
+  "I’m looking at my app and this transfer from yesterday still isn’t showing up, can you help?",
+  "Hey, is it possible to check my balance without logging into the app?",
+  "I just transferred money from my savings but it hasn't shown up in checking yet.",
+  "Can you help me open a new savings account right over the phone?",
+  "Uh, I was wondering if there’s a way to get a paper statement sent out?",
+  "The transfer I made this morning seems to be missing even though the app says it's done.",
+  "Is there any way to see what I owe on my checking account balance?",
+  "I need to make a deposit but I'm not near an ATM, is that doable?",
+  "Wait, did my transfer actually go through? It doesn't show up anywhere.",
+  "Do you guys handle opening joint accounts for savings and checking together?",
+  "Can I get a recent statement emailed or mailed if it's not showing online?",
+  "I sent funds from the app but they haven't hit the account yet, can you check?",
+  "Is it possible to have both savings and checking opened with one initial deposit?",
+  "Hey, why isn't my deposit showing up? I did it through the mobile app.",
+  "Can you look up what the current balance is for my checking account?",
+  "I was hoping to transfer some cash into a new savings account, is that okay?"
+ ]
+}

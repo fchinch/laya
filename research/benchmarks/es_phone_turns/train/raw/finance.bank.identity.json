@@ -1,0 +1,24 @@
+{
+ "name": "finance.bank.identity",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 15 preguntas distintas de una persona que llama a un banco y pregunta si está hablando con una persona o con una máquina, con quién habla o si es una grabación. Solo PREGUNTA; no pide que la pasen con nadie.",
+ "phrases": [
+  "Hola, le preguntaba si me atiende un agente real.",
+  "Permiso, ¿me comunico con una máquina grabada o con una persona?.",
+  "Disculpe, ¿hablo con alguien o estoy en contestadora?",
+  "Buenas tardes, ¿me atiente una persona viva?",
+  "¿Quién me atiende, por favor? ¿Soy humano o máquina?",
+  "Oiga, hable conmigo un señor de verdad.",
+  "¿Estoy grabando o le escucha alguien?",
+  "A ver si me contesta un operador real.",
+  "Buenos días, ¿hay alguna persona al otro lado?",
+  "Disculpe la intromisión, ¿es usted una máquina?",
+  "Oiga, hable conmigo por favor, ¿me escucha?",
+  "¿Con quién estoy hablando, un robot o una persona?",
+  "Señorita, ¿está ahí alguien para atendeme?",
+  "A ver si me atiende una persona en vez de la grabación.",
+  "Disculpe, ¿es contestadora automática o hablo con alguien?",
+  "Buenas tardes, ¿me hace el favor de hablar conmigo un real?",
+  "Oiga, diga quién es, por favor, ¿soy máquina o persona?"
+ ]
+}

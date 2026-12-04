@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.online_banking.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who makes clear they do NOT need «Online banking» (the app or online banking: user name, password, token, cannot log in or the app fails; NOT money that did not arrive): they say not to transfer them there, or that they do not have that problem, and that they only want to ask a question or be helped by whoever answered. Each sentence must carry a clear negation.",
+ "phrases": [
+  "No, I don't need online banking help at all.",
+  "Please don't transfer me to the tech support line for passwords.",
+  "I'm not having any issues with the app or login.",
+  "There is no problem with my account access, just a question.",
+  "I didn't call about transferring funds to online services.",
+  "No token issues here, so please hold onto me.",
+  "I don't use the internet banking features, so skip that part.",
+  "Please keep me on this line, I don't need digital support."
+ ]
+}

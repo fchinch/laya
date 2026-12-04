@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank_en.loans.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 12 different questions from a person calling a bank who wants a FIGURE about this: «personal, home or car loans: applying, the requirements for their case, disbursement, the loan balance or installment; NOT late payments»: the interest rate, a fee, the minimum amount, how much they pay or charge, the installment or the term. They ask for the figure and do not name any department.",
+ "phrases": [
+  "Can you tell me what the current interest rate is for a personal loan?",
+  "I’m looking at buying a house and need to know the minimum down payment amount.",
+  "What’s the exact fee I’d have to pay for a car loan application?",
+  "How much are the monthly installments on a standard five-year car loan?",
+  "Could you give me the figure for the total disbursement amount on a home equity loan?",
+  "I want to know how much interest they charge per year for personal loans.",
+  "What is the maximum term I can choose for a new car loan?",
+  "Do you have the current minimum loan amount available for home purchases?",
+  "How much will my monthly payment be if I take out a twenty-year mortgage?",
+  "Can you quote me the origination fee for a personal line of credit?",
+  "What’s the lowest interest rate currently offered for qualified borrowers on car loans?",
+  "I need to know the exact balance of fees for a standard home loan package."
+ ]
+}

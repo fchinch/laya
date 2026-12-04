@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.cuentas.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «cuentas de ahorro y de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no aparece, aunque la haya mandado por la app». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Buenas tardes, necesito hablar con quien maneja las cuentas de ahorro y cheques porque no se ha acreditado la transferencia que envié por la app hace una hora.",
+  "¿Podrían ayudarme? No me aparece el saldo actual en mi cuenta de ahorros a pesar de haber hecho depósitos recientemente.",
+  "Oye, disculpa, no logro abrir una nueva cuenta de cheques porque el sistema me marca error constante y necesito esa ayuda urgente.",
+  "Vaya, qué mal, el estado de cuenta mensual nunca me llega al correo electrónico y requiero que se reenvíe lo antes posible.",
+  "Oiga, por favor, no puedo ver los detalles de mi última transacción en la aplicación móvil y me urge saber qué pasó con ese depósito.",
+  "Hola, buenas tardes, no me han acreditado el depósito en efectivo que realicé ayer en ventanilla y necesito verificar si está en proceso para mi cuenta de ahorros.",
+  "Ayúdeme por favor, no tengo acceso al estado de cuenta en línea porque se ha perdido la conexión con mis cuentas de cheques y ahorro.",
+  "¿Hay alguien que atienda esto? No funciona el botón para consultar saldos en la app y necesito saber cuánto dinero hay disponible hoy."
+ ]
+}

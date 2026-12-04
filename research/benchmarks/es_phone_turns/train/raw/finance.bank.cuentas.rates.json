@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank.cuentas.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a un banco y quiere saber una CIFRA de esto: «cuentas de ahorro y de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no aparece, aunque la haya mandado por la app»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Buenas tardes, a ver si me pueden dar un dato rápido: ¿cuál es el monto mínimo para abrir una cuenta de ahorro?",
+  "Hola, le consulto sobre mi chequera electrónica: ¿qué comisión me cobran por cada transferencia que hago desde la app?",
+  "Muy buenos días, estoy revisando mis movimientos y no veo este depósito. ¿Ustedes saben cuál es la tasa de interés actual de las cuentas de ahorros a plazo fijo?",
+  "Disculpe, le escribo porque mi transferida no aparece todavía. ¿Me pueden confirmar cuánto tiempo tiene el plazo de compensación para cheques locales?",
+  "Buen día, solo una pregunta concreta: ¿de cuánto es la cuota mensual si abro una cuenta de ahorros sin saldo mínimo?",
+  "Hola, disculpen las molestias. A ver si me aclaran esta duda: ¿cuánto le pagan exactamente por interés en las cuentas de cheques que tienen activas hoy?",
+  "Perdone, le pregunto porque me salía raro el cobro. ¿Cuál es la comisión fija que aplican por sacar dinero en otro banco los fines de semana?",
+  "Buenas, quería saber si hay un límite bajo para esto. ¿Me dice cuál es el saldo mínimo que debe mantenerse en una cuenta de ahorros clásica?",
+  "Hola, le consulto algo rápido que me tiene confundido. ¿Ustedes saben a cuánto asciende la tasa de interés anual para nuevos clientes en cuentas de cheques?",
+  "Muy buenas tardes, a ver si me resuelve un detalle: ¿qué monto mínimo se requiere para evitar cargos por mantenimiento en la cuenta de ahorros digital?",
+  "Disculpe, le molesto con una consulta sobre comisiones. ¿Cuánto me cobran exactamente si hago una transferencia internacional desde mi cuenta de ahorros?",
+  "Hola, solo quería confirmar un dato para unos cálculos míos. ¿De cuánto es el plazo mínimo obligatorio para que rinda intereses la cuenta de cheques?"
+ ]
+}

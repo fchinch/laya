@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank_en.loans.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 20 different sentences a person would say when calling a bank and needing the area that handles this: «personal, home or car loans: applying, the requirements for their case, disbursement, the loan balance or installment; NOT late payments». The person WANTS TO DO something or HAS a specific problem and says so. These are not general-information questions like hours, prices or address. They do not name the department or ask to be transferred.",
+ "phrases": [
+  "I need to know what documents I'm missing for my home loan application.",
+  "Can you tell me when the funds for my car loan will hit my account?",
+  "I'm trying to figure out if I qualify for a personal loan with my current income.",
+  "How much do I currently owe on my mortgage after today's payment cleared?",
+  "I'd like to see a breakdown of my remaining car loan balance and next due date.",
+  "Could you explain the specific credit score requirements for that home equity loan product?",
+  "I'm wondering if I can increase the disbursement amount on my personal loan before it closes.",
+  "What are the steps to get my mortgage funds released for closing tomorrow?",
+  "I need to verify the exact payoff amount for my auto loan as of this morning.",
+  "Are there any new income verification documents needed for my pending home purchase loan?",
+  "When exactly did the latest installment post against my personal loan balance?",
+  "I want to check if I'm eligible for refinancing my car loan at a lower rate.",
+  "Can you confirm that my mortgage disbursement has been successfully processed by the title company?",
+  "I need to understand the debt-to-income ratio requirement for the new home loan I'm applying for.",
+  "What is the current outstanding principal on my student-style personal loan?",
+  "Is there a specific checklist for the assets required to close on my house today?",
+  "I’d like to get an update on the status of my car loan approval.",
+  "How soon after signing will the funds for my home improvement loan be available in my account?",
+  "Can you tell me what percentage of my personal loan has been disbursed so far?",
+  "I need to know the minimum down payment requirement for the new condo loan I'm considering."
+ ]
+}

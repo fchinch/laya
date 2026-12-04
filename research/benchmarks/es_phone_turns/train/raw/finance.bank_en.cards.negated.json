@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.cards.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who makes clear they do NOT need «Cards» (credit and debit cards: activating, the limit, paying it, a charge on the card, lost or stolen, blocking it): they say not to transfer them there, or that they do not have that problem, and that they only want to ask a question or be helped by whoever answered. Each sentence must carry a clear negation.",
+ "phrases": [
+  "No, I don't need any card stuff, just help with my account.",
+  "Please don't transfer me for cards, I've got that covered already.",
+  "I'm not calling about a lost or stolen card, really.",
+  "Um, no card issues here, just wanted to ask something simple.",
+  "You don't need to send me over for activation or limits.",
+  "I don't have any problems with my credit or debit cards.",
+  "Not interested in card services, thanks, I just need a quick question answered.",
+  "There's no charge dispute or blocking needed, so skip that part."
+ ]
+}

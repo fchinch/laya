@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.cards.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who needs the area that handles this: «credit and debit cards: activating, the limit, paying it, a charge on the card, lost or stolen, blocking it». In ALL of them the person describes the problem with a negation: \"it doesn't work\", \"I never got\", \"I can't\", \"they haven't\", \"I don't have\". The person DOES need help with it. They do not name the department.",
+ "phrases": [
+  "Hey, I’ve been trying to activate my new card but it doesn’t seem to be working at all.",
+  "I never got the email with the temporary PIN so I can’t set up my limit yet.",
+  "Ugh, my app just won’t let me pay the bill on the debit card, it keeps saying error.",
+  "Look, I’m pretty sure there’s a charge on the credit card that I didn’t make and they haven’t refunded it.",
+  "Sorry to bother you, but I can’t find where to block my lost card in the settings menu.",
+  "My debit card is stuck at the ATM and it doesn’t accept my code anymore.",
+  "I don’t have access to call the fraud line right now so could you help me with a stolen card?",
+  "This payment feature isn’t letting me increase my limit even though I’ve paid everything off."
+ ]
+}

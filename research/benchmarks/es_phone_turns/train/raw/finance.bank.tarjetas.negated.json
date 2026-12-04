@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.tarjetas.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y aclara que NO necesita el área de «Tarjetas» (tarjetas de crédito y débito: activarla, el límite, pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No, por favor, no me transfiera a tarjetas.",
+  "Necesito hablar con usted, nada que ver con tarjetas.",
+  "No tengo problemas con mis tarjetas, gracias.",
+  "Oye, no me pase al área de tarjetas, por favor.",
+  "No requiero atención en tarjetas, solo una duda.",
+  "Le repito que no necesito ayuda con tarjetas.",
+  "No, no es sobre mi tarjeta, gracias.",
+  "Solo quiero consultarle algo, nada de tarjetas."
+ ]
+}

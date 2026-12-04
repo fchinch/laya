@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.cards.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who asks to be put through to «Cards» (credit and debit cards: activating, the limit, paying it, a charge on the card, lost or stolen, blocking it). ALL of them must ask to be transferred, connected or put through, and name the department. Half are very short.",
+ "phrases": [
+  "Hi, can I get Cards?",
+  "I need to speak to someone about my card, please.",
+  "Could you transfer me to the Cards department?",
+  "Uh, how do I reach the team for credit cards?",
+  "Put me through to Cards, please.",
+  "I'd like to talk to someone in Cards regarding a charge.",
+  "Can you connect me with the card services group?",
+  "Please route this call to the Cards section."
+ ]
+}

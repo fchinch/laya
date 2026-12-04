@@ -1,0 +1,12 @@
+{
+ "name": "finance.bank_en.online_banking.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who asks to be put through to «Online banking» (the app or online banking: user name, password, token, cannot log in or the app fails; NOT money that did not arrive). ALL of them must ask to be transferred, connected or put through, and name the department. Half are very short.",
+ "phrases": [
+  "Online banking.",
+  "Can you transfer me to Online banking?",
+  "I’m having trouble with my login, please put me through to the Online banking department.",
+  "Umm, I need help with the app, can you connect me to Online banking?",
+  "Please route this call to Online banking support."
+ ]
+}

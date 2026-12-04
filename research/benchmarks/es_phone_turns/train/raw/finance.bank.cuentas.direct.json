@@ -1,0 +1,13 @@
+{
+ "name": "finance.bank.cuentas.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y pide que la comuniquen con el área de «Cuentas» (cuentas de ahorro y de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no aparece, aunque la haya mandado por la app). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Por favor, pásame con Cuentas.",
+  "Buen día, me podrían comunicar con el área de Cuentas para preguntar por un depósito que no veo en la app, muchas gracias.",
+  "¿Me atienden Cuentas?",
+  "Ay, oiga, disculpen, necesito hablar urgentemente con alguien de Cuentas porque salió una transferencia doble y me urge saber qué pasa, ¿me pueden pasar?",
+  "Hola, quiero abrir cuenta, comuniquen con Cuentas.",
+  "Osea, porfa, mándenme al departamento de Cuentas a ver el estado de mi chequera."
+ ]
+}

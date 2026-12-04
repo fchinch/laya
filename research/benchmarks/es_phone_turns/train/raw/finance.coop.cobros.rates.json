@@ -1,0 +1,19 @@
+{
+ "name": "finance.coop.cobros.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 12 preguntas distintas de una persona que llama a una cooperativa de ahorro y crédito y quiere saber una CIFRA de esto: «pagos atrasados, mora, un arreglo de pago de un préstamo, una llamada de cobro»: la tasa de interés, una comisión, el monto mínimo, cuánto le pagan, cuánto le cobran, de cuánto es la cuota o el plazo. Pregunta la cifra; no nombra ningún departamento.",
+ "phrases": [
+  "Buenas tardes, ¿me podría decir exactamente cuál es la tasa de interés que me aplicaron al último desembolso?",
+  "Disculpe, necesito saber cuánto me van a cobrar por concepto de comisión por apertura en este caso.",
+  "¿Cuál es el monto mínimo que tengo que abonar esta semana para que no me bajen el cupo?",
+  "Oiga, le pregunto porque quiero saber cuánto recibo neto cuando sacan la cuota automáticamente de mi cuenta.",
+  "Me urgía averiguar cuánto me están cobrando hoy de mora porque vi un cargo raro en el extracto.",
+  "¿De cuánto es la cuota fija mensual si yo decido refinanciar esta deuda pendiente?",
+  "Quisiera confirmar, ¿cuántos días de plazo me conceden para liquidar este adeudo con descuento?",
+  "Disculpe la insistencia, pero necesito el dato exacto: ¿a qué porcentaje está la tasa moratoria actual?",
+  "¿Me podría indicar cuál es la comisión por mantenimiento de cuenta que me están descontando cada mes?",
+  "Oiga, le pregunto rápidamente: ¿cuánto mínimo debo pagar ya para congelar los intereses acumulados?",
+  "¿Sabe usted cuánto me pagan al finalizar el fondo de ahorro correspondiente a este año?",
+  "Necesito saber de una vez cuánto es la cuota completa con todos los cargos incluidos para poder hacer la transferencia."
+ ]
+}

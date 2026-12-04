@@ -1,0 +1,19 @@
+{
+ "name": "finance.bank_en.cards.rates",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 12 different questions from a person calling a bank who wants a FIGURE about this: «credit and debit cards: activating, the limit, paying it, a charge on the card, lost or stolen, blocking it»: the interest rate, a fee, the minimum amount, how much they pay or charge, the installment or the term. They ask for the figure and do not name any department.",
+ "phrases": [
+  "What's the current APR on my rewards card?",
+  "Can you tell me what the annual maintenance fee is?",
+  "How much did I get charged for that international transaction last week?",
+  "Is there a penalty if I pay less than the minimum balance due?",
+  "I think I lost my card, how do I block it right now?",
+  "Wait, how many months is this installment plan for?",
+  "What's my current credit limit looking like?",
+  "I need to activate my new debit card but I don't see the code.",
+  "Does your bank charge a fee for late payments?",
+  "Can you tell me exactly how much interest accrues daily on this balance?",
+  "My card was stolen so what do I do to freeze it?",
+  "What is the exact minimum amount I have to pay by the 15th?"
+ ]
+}

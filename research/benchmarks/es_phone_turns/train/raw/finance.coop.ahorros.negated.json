@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.ahorros.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y aclara que NO necesita el área de «Ahorros» (ahorros, depósitos a plazo y aportaciones: depositar, saber el saldo o retirar): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "Porfa, no me transfieran a ahorros, por aquí estoy bien.",
+  "No necesito pasar a la fila de depósitos, gracias.",
+  "Ni a ahorros ni a plazo fijo, solo tengo una duda rápida.",
+  "Mejor no me muevan del puesto, con usted hablo.",
+  "Oiga, que yo no busco sacar dinero ni guardar",
+  "No es para el área de depósitos, le digo clarito",
+  "Ahorros no por favor, aténdame quien agarró el micrófono",
+  "No me lleven a la ventanilla de ahorros, porfa"
+ ]
+}

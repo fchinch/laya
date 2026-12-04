@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.ahorros.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la comuniquen con el área de «Ahorros» (ahorros, depósitos a plazo y aportaciones: depositar, saber el saldo o retirar). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Buenas tardes, por favor pásenme con Ahorros.",
+  "Oiga, que necesito hablar urgente con el área de Ahorros.",
+  "¿Me atiende alguien del departamento de Ahorros?",
+  "Hola, buenos días. Le molesta pasarme a Depósitos y Aportaciones.",
+  "Porfa, conecte con ahorros, es pa' retirar.",
+  "Dígame, necesito comunicarme con el área de Ahorros, por favor.",
+  "Buen día, le comento: transfiérame a Ahorros.",
+  "Mande, ¿me hace el favor de ponerme con Ahorros?"
+ ]
+}

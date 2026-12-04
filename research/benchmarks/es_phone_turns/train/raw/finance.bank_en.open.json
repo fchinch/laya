@@ -1,0 +1,22 @@
+{
+ "name": "finance.bank_en.open",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 15 different general-information questions a person calling a bank would ask: hours, address, holidays, payment methods, parking, branches, general requirements. Anyone at the front desk answers them; they do not ask to be transferred.",
+ "phrases": [
+  "Do you guys close early on Fridays?",
+  "I was wondering if there's a ATM nearby that doesn't charge fees.",
+  "Hey, what are your hours for tomorrow?",
+  "Can I pay my bill using Apple Pay at the branch?",
+  "Is there free parking out back or is it street only?",
+  "Do you have any branches open on Sundays?",
+  "I just need to know what ID I should bring for a new account.",
+  "Are you closed for Labor Day?",
+  "Where exactly is the nearest downtown location?",
+  "Can I use my mobile app to make deposits instead of going in?",
+  "What's the earliest you open on a Monday?",
+  "Do you require an appointment for cashing a big check?",
+  "Is there a wheelchair ramp at the entrance?",
+  "You guys accept payments via Zelle right?",
+  "What documents do I need to show if I'm adding someone to my account?"
+ ]
+}

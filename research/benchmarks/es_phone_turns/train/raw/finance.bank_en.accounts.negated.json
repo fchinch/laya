@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.accounts.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who makes clear they do NOT need «Accounts» (savings and checking accounts: opening one, the balance, a statement, a deposit or a transfer that does not show up, even if sent from the app): they say not to transfer them there, or that they do not have that problem, and that they only want to ask a question or be helped by whoever answered. Each sentence must carry a clear negation.",
+ "phrases": [
+  "Hi, I'm just calling with a quick question, please don't try to open any accounts for me.",
+  "No worries about checking or savings balances, I literally do not need those services right now.",
+  "I’m not looking to transfer money there, so please ignore any options related to that.",
+  "Look, I don't have an issue with deposits or statements, just help me with this specific thing.",
+  "Please stop suggesting account opening; I really don't need a new checking or savings account today.",
+  "It’s not about missing transfers or low balances, I'm only calling to ask how this feature works.",
+  "I appreciate the offer for financial products, but I explicitly do not want any new accounts opened.",
+  "Nope, no need to check my deposit history or suggest transfers, just answer my question please."
+ ]
+}

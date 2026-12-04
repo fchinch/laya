@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.banca_en_linea.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y pide que la comuniquen con el área de «Banca en línea» (la app o la banca en línea: el usuario, la contraseña, el token, no puede entrar o la app falla; NO dinero que no llegó). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Por favor, ¿me podrían pasar con banca en línea?",
+  "Mire, tengo un problema con la app, necesito hablar con el área de banca online.",
+  "Paseme a Banca en Línea, porfa.",
+  "A ver si me conectan con el departamento de Banca en Línea, porque no me entra al sistema.",
+  "¿Con quién hablo para temas de la app bancaria?",
+  "Dígame, ¿me pueden transferir a la línea de Banca en Internet?",
+  "Pasame con banca online, es urgente.",
+  "A ver, necesito atención personalizada del servicio de banca en línea para recuperar mi acceso."
+ ]
+}

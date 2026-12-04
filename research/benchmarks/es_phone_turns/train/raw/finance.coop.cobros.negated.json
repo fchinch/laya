@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.cobros.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y aclara que NO necesita el área de «Cobros» (pagos atrasados, mora, un arreglo de pago de un préstamo, una llamada de cobro): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "Oiga, por favor, yo no tengo adeudo alguno.",
+  "Le confirmo que mi cuenta está al día.",
+  "No es necesario derivarme al departamento de cobros.",
+  "Le digo que no me están reclutando para nada.",
+  "Buenos días, le aclaro que no debo nada.",
+  "Por favor, no me transfiera si no hay mora.",
+  "Espera un momento, yo no tengo ningún pago atrasado.",
+  "Te lo repito, aquí no hay ninguna deuda."
+ ]
+}

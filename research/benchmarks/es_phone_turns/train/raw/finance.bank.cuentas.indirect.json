@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank.cuentas.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «cuentas de ahorro y de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no aparece, aunque la haya mandado por la app». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "Buenas tardes, necesito abrir una cuenta de ahorros pero tengo duda con los requisitos.",
+  "Oiga, le llamo porque hace tres días mandé una transferencia y aún no entra.",
+  "Hola, ¿me puede decir cuál es el saldo actual de mi chequera?",
+  "Mira, quiero saber por qué no me llega el estado de cuenta mensual.",
+  "Disculpe, necesito retirar dinero pero la máquina no me lo da.",
+  "Buen día, estoy intentando hacer un depósito y sale error en la app.",
+  "Oiga, quería preguntar si ya está disponible el dinero que yo transferí ayer.",
+  "Hola, necesito activar mi tarjeta de cheques porque no me funciona.",
+  "Mira amigo, le quiero pedir información sobre cómo abrir una cuenta para niño.",
+  "Buenas tardes, le llamo porque aparece un cargo que yo no hice en mi cuenta.",
+  "Oiga, ¿me pueden explicar por qué se descontó algo sin avisarme?",
+  "Hola, necesito saber cuánto tengo ahorrado en total con los intereses.",
+  "Disculpe, quiero cerrar una cuenta de cheques que ya no uso.",
+  "Mira, le llamo porque la transferencia que yo envié me salió duplicada.",
+  "Buen día, ¿me puede confirmar si llegó el depósito que hice por ventanilla?",
+  "Oiga, necesito saber cuál es el límite diario para mis transferencias en línea.",
+  "Hola, quiero abrir una cuenta de ahorros conjunta con mi esposa.",
+  "Mira, le llamo porque no me aparece el saldo correcto en la app.",
+  "Buenas tardes, ¿me pueden decir qué documentos necesito para cambiar de tipo de cuenta?",
+  "Oiga, necesito ayuda urgente porque bloquearon mi tarjeta y no sé por qué."
+ ]
+}

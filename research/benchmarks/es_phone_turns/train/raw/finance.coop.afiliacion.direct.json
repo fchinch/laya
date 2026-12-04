@@ -1,0 +1,13 @@
+{
+ "name": "finance.coop.afiliacion.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la comuniquen con el área de «Afiliación» (hacerse socio de la cooperativa, los requisitos para afiliarse, actualizar los datos de socio). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Por favor, ¿me podría pasar con Afiliación? Gracias.",
+  "Buen día, solicito la transferencia al área de Afiliación para gestionar mi ingreso.",
+  "Eh, oiga, ¿alguien me conecta con el departamento de Afiliación?",
+  "Necesito hablar urgentemente con personas de Afiliación respecto a mis documentos.",
+  "Le comento que deseo actualizar mi ficha socio, por favor comuníqueme con la oficina de Afiliación.",
+  "O sea, ¿me da el puesto de Afiliación? Sí, gracias."
+ ]
+}

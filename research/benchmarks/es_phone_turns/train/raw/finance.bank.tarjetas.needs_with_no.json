@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.tarjetas.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «tarjetas de crédito y débito: activarla, el límite, pagarla, un cargo en la tarjeta, se perdió o se la robaron, bloquearla». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Buenas tardes, ¿me atienden? El asunto es que mi tarjeta de débito no se puede utilizar en los cajeros automáticos y necesito urgente que verifiquen el estado.",
+  "Hola, oiga, yo vengo por lo de la cuenta corriente porque nunca me han activado la tarjeta de crédito que me prometieron hace una semana.",
+  "Disculpe, ¿hay alguien disponible? Es para consultar un cobro extraño que no corresponde a ninguna compra mía en mi tarjeta débito y requiero ayuda ya.",
+  "Buen día, le llamo porque perdí mi plástica de crédito hace dos días y no tengo manera de bloquearla desde la app por favor asúmelo usted.",
+  "Oiga pues, necesito cambiar el límite de mi tarjeta porque actualmente no me alcanza para las compras del mes y necesito elevarlo lo antes posible.",
+  "Hola, buenas tardes, es que estoy tratando de pagar la cuota mínima pero no me aparece la opción en línea y necesito otra forma de hacerlo hoy mismo.",
+  "Mire don, yo tengo una tarjeta que dice que está activa pero cuando intento hacer pagos online no funciona, por favor quédenme con el área técnica.",
+  "Pues oiga, mi señora extravió su billetera y entre las tarjetas estaba la débito principal, así que necesito que me bloqueen esa cuenta de inmediato sin demora."
+ ]
+}

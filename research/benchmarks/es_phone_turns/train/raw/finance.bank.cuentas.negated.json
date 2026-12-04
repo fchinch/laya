@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.cuentas.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y aclara que NO necesita el área de «Cuentas» (cuentas de ahorro y de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no aparece, aunque la haya mandado por la app): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No quiero pasar por Cuentas, gracias.",
+  "Ni hablar de cuentas de ahorro ni cheques.",
+  "No tengo problemas con saldos ni transacciones.",
+  "Quedo con usted, no necesito otro departamento.",
+  "No es para abrir cuenta ni transferencias.",
+  "No me interesan estados de cuenta ni depósitos.",
+  "Nada que ver con el área de cuentas.",
+  "Solo una pregunta rápida, nada de cuentas."
+ ]
+}

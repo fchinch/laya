@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.cobros.needs_with_no",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y necesita que se ocupe de su caso el área que atiende esto: «pagos atrasados, mora, un arreglo de pago de un préstamo, una llamada de cobro». En TODAS la persona cuenta su problema usando una negación: «no me funciona», «no me llegó», «no puedo», «no me han», «nunca me», «no tengo». La persona SÍ necesita ayuda con eso. No nombra el departamento.",
+ "phrases": [
+  "Buenas tardes, ojalá y puedan echarme una mano porque se me venció la cuota del préstamo y no he podido hacer el depósito todavía.",
+  "Le hablo porque me salió una llamada de cobro muy fuerte y ya no sé a quién acudir, pues mis finanzas están un poco ajustadas en este momento.",
+  "Hola, gracias por contestar, quería ver si hay posibilidad de reestructurar la deuda porque con la inflación se me hizo imposible mantener al día los pagos.",
+  "Por aquí sufriendo un poco con el saldo pendiente, o sea que no he logrado reunir la plata completa para liquidar la mora esta semana.",
+  "Buenos días, le escribo por qué mi cuenta no está entrando bien y tampoco me dejan acceder al servicio hasta que ponga algo en contra de la deuda.",
+  "Mire, el tema es que nunca me llega el comprobante del pago que acabo de hacer y tengo miedo de que me sigan llamando como si debiera.",
+  "Ayúdeme por favor, porque no encuentro cómo ingresar al sistema para saldar lo atrasado y ya me urge evitar más intereses moratorios en mi crédito.",
+  "Disculpe la molestia, pero no han podido aplicar el Abono parcial que yo les hice ayer y por eso sigue apareciendo la mora en mis cuentas."
+ ]
+}

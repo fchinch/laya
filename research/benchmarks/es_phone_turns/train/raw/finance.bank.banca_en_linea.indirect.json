@@ -1,0 +1,27 @@
+{
+ "name": "finance.bank.banca_en_linea.indirect",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 20 frases distintas que diría una persona que llama a un banco y necesita que se ocupe de su caso el área que atiende esto: «la app o la banca en línea: el usuario, la contraseña, el token, no puede entrar o la app falla; NO dinero que no llegó». La persona QUIERE HACER un trámite o TIENE un problema concreto y lo cuenta. No son preguntas de información general como horarios, precios o dirección. No nombra el departamento ni pide que la transfieran.",
+ "phrases": [
+  "La aplicación me cierra sesión sola cada vez que intento ver mi saldo.",
+  "El token electrónico ya no funciona y necesito uno nuevo para acceder.",
+  "No puedo cambiar mi contraseña porque el sistema dice que está bloqueada.",
+  "Me salta un error 404 al intentar ingresar a la banca en línea.",
+  "La app tarda más de cinco minutos en cargar y al final se congela.",
+  "Olvidé mi usuario y no me llega el correo para recuperarlo.",
+  "Necesito activar la biometría digital pero me da un fallo constante.",
+  "El login rechaza mis credenciales aunque sé que están bien escritas.",
+  "No puedo ver los movimientos de ayer porque la pantalla se pone blanca.",
+  "Tengo que desbloquear mi acceso desde cero porque cambié de teléfono.",
+  "La sesión expira en dos minutos y no logro hacer ninguna operación.",
+  "Necesito actualizar mis datos personales pero la opción está gris en la app.",
+  "El código de seguridad del token llega con retraso y ya expira.",
+  "No puedo acceder por que me bloquearon la cuenta por intentos fallidos.",
+  "La versión nueva de la aplicación es lenta y se cierra inesperadamente.",
+  "Necesito restablecer mi clave maestra porque no recuerdo la última que puse.",
+  "Al entrar al menú de pagos, la página dice que el servidor falla.",
+  "No me llega el SMS de confirmación para validar mi nuevo dispositivo.",
+  "Tengo problemas con el login desde la computadora, la app funciona bien.",
+  "Quiero reportar una intrusión sospechosa en mi cuenta y necesito asistencia inmediata."
+ ]
+}

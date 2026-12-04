@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank_en.loans.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Write 8 different sentences from a person calling a bank who makes clear they do NOT need «Loans» (personal, home or car loans: applying, the requirements for their case, disbursement, the loan balance or installment; NOT late payments): they say not to transfer them there, or that they do not have that problem, and that they only want to ask a question or be helped by whoever answered. Each sentence must carry a clear negation.",
+ "phrases": [
+  "No loans, please.",
+  "I'm not interested in borrowing money.",
+  "Don't put me on hold for credit offers.",
+  "We aren't looking for any new debt right now.",
+  "Please just help me with my question about the fee.",
+  "I definitely don't need a car loan or home equity line.",
+  "Skip the sales pitch; I'm only calling to check my balance.",
+  "No thanks, we are all caught up on our payments here."
+ ]
+}

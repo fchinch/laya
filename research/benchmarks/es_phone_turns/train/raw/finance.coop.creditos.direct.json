@@ -1,0 +1,12 @@
+{
+ "name": "finance.coop.creditos.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la comuniquen con el área de «Créditos» (préstamos para socios: pedir uno, los requisitos para su caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Buen día, por favor conectarme con Créditos.",
+  "Pura vida, ¿me pueden pasar al departamento de Créditos?",
+  "Estoy llamando para consultar los requisitos para un préstamo socio.",
+  "Hola, buenas tardes. Necesito hablar urgente con el área de Créditos sobre mi desembolso.",
+  "Por aquí el compañero que atiende créditos por favor."
+ ]
+}

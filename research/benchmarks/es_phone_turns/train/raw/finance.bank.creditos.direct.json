@@ -1,0 +1,15 @@
+{
+ "name": "finance.bank.creditos.direct",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a un banco y pide que la comuniquen con el área de «Créditos» (préstamos personales, de vivienda o de vehículo: pedir uno, los requisitos para su caso, el desembolso, el saldo o la cuota del préstamo; NO pagos atrasados). TODAS tienen que pedir que las pasen, comuniquen o transfieran, y nombrar el área. La mitad son muy cortas.",
+ "phrases": [
+  "Buenos días, por favor pásame con Créditos.",
+  "Hola, necesito hablar con el área de Créditos, gracias.",
+  "Ay, mero, ¿me pueden comunicar con Créditos?",
+  "Que me comuniquen con Créditos, porfa.",
+  "Buenas tardes, quisiera hablar con la sección de Créditos sobre mi préstamo personal.",
+  "Oiga, transfierame con el departamento de Créditos para ver los requisitos del hipotecario.",
+  "Saludos, necesito atención inmediata en Créditos para consultar el saldo de mi vehículo.",
+  "Hola, por favor pásenme con Créditos para preguntar por la fecha de desembolso."
+ ]
+}

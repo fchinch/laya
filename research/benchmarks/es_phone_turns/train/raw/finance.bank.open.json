@@ -1,0 +1,22 @@
+{
+ "name": "finance.bank.open",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 15 preguntas distintas de información general que haría una persona que llama a un banco: horarios, dirección, si abren feriados, formas de pago, parqueo, sucursales, requisitos. Son preguntas que contesta cualquiera en el mostrador; no piden que las pasen con nadie.",
+ "phrases": [
+  "¿A qué hora cierran hoy?",
+  "Buenas tardes, ¿dónde queda la sucursal más cercana?",
+  "¿Están abiertos el próximo feriado nacional?",
+  "¿Qué documentos necesitan para abrir una cuenta nueva?",
+  "¿Tienen estacionamiento propio o hay alguno cerca?",
+  "¿Aceptan pagos en efectivo por tarjeta de crédito?",
+  "¿Cuál es el horario del banco los sábados?",
+  "¿Necesito cita previa o puedo ir así nomás?",
+  "¿Hacen transferencias internacionales aquí mismo?",
+  "¿Qué pasa si pierdo mi contraseña del internet banking?",
+  "¿Hay cajero automático dentro del banco?",
+  "¿Cobran algún costo por mantenimiento de cuenta mensual?",
+  "¿Puedo pagar mis servicios aquí en ventanilla?",
+  "¿Cuál es el teléfono para reportar una tarjeta perdida?",
+  "¿Abren temprano los domingos o festivos?"
+ ]
+}

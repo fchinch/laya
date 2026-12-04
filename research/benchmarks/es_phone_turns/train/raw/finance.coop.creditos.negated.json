@@ -1,0 +1,15 @@
+{
+ "name": "finance.coop.creditos.negated",
+ "model": "qwen3.6:35b-a3b-q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y aclara que NO necesita el área de «Créditos» (préstamos para socios: pedir uno, los requisitos para su caso, el desembolso, la cuota del mes; NO pagos atrasados ni mora): dice que no la pasen ahí, o que no tiene ese problema, y que solo quiere hacer una pregunta o que la atienda quien contestó. Cada frase tiene que llevar una negación clara.",
+ "phrases": [
+  "No me pasen a créditos, por favor.",
+  "Oiga, ni hablen de préstamos acá.",
+  "No quiero el área de créditos, gracias.",
+  "No necesito pedir dinero prestado hoy.",
+  "Le repito, no me conecten con créditos.",
+  "Nada que ver con la sección de créditos.",
+  "Porfa, no la envíen al departamento de créditos.",
+  "No busco préstamos ni nada parecido ahí."
+ ]
+}
