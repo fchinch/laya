@@ -1,0 +1,66 @@
+{"id": "de-001", "text": "hello i need to speak with loans right away", "gold": "Loans", "tags": ["direct", "asr"], "source": "bank_en.loans.direct"}
+{"id": "de-002", "text": "i want to talk to loans please", "gold": "Loans", "tags": ["direct", "asr"], "source": "bank_en.loans.direct"}
+{"id": "de-003", "text": "i dont see where i can view the specific breakdown of charges or interest on my loan balance online", "gold": "Loans", "tags": ["needs-with-no", "asr"], "source": "bank_en.loans.needs-with-no"}
+{"id": "de-004", "text": "do not put me on hold to loans", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.loans.refused"}
+{"id": "de-005", "text": "please just answer my question dont connect me to loans", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.loans.refused"}
+{"id": "de-006", "text": "hi i need to talk to a loan officer", "gold": "Loans", "tags": ["redirected", "asr"], "source": "bank_en.loans.redirected"}
+{"id": "de-007", "text": "i need to see a statement from my checking account because i think i'm missing a deposit", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "de-008", "text": "can you tell me the balance in my savings account right now", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "de-009", "text": "i would like to open a new savings account please", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "de-010", "text": "i haven't received a statement for my checking account in a couple of months", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "de-011", "text": "i need to verify the balance in my checking account before i go to the store", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "de-012", "text": "hello i need to speak to the accounts department right away", "gold": "Accounts", "tags": ["direct", "asr"], "source": "bank_en.accounts.direct"}
+{"id": "de-013", "text": "can i be put through to accounts please", "gold": "Accounts", "tags": ["direct", "asr"], "source": "bank_en.accounts.direct"}
+{"id": "de-014", "text": "i never got the statement for june that i asked for a few weeks ago", "gold": "Accounts", "tags": ["needs-with-no", "asr"], "source": "bank_en.accounts.needs-with-no"}
+{"id": "de-015", "text": "no i do not want to speak to accounts at all i just need to ask something quick", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.accounts.refused"}
+{"id": "de-016", "text": "please dont send me to accounts i want to ask about their hours and thats it", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.accounts.refused"}
+{"id": "de-017", "text": "hold on this call is not for cards i actually need my savings account balance right now", "gold": "Accounts", "tags": ["redirected", "asr"], "source": "bank_en.accounts.redirected"}
+{"id": "de-018", "text": "listen this call is not about cards i need to know my checking account opening balance", "gold": "Accounts", "tags": ["redirected", "asr"], "source": "bank_en.accounts.redirected"}
+{"id": "de-019", "text": "i need to increase my credit limit by five hundred dollars", "gold": "Cards", "tags": ["indirect", "asr"], "source": "bank_en.cards.indirect"}
+{"id": "de-020", "text": "how much can i spend before i hit my limit today", "gold": "Cards", "tags": ["indirect", "asr"], "source": "bank_en.cards.indirect"}
+{"id": "de-021", "text": "i don't see my credit limit anywhere on the screen", "gold": "Cards", "tags": ["indirect", "asr"], "source": "bank_en.cards.indirect"}
+{"id": "de-022", "text": "hi i need to speak to cards department", "gold": "Cards", "tags": ["direct", "asr"], "source": "bank_en.cards.direct"}
+{"id": "de-023", "text": "i'd like to be transferred to the cards division", "gold": "Cards", "tags": ["direct", "asr"], "source": "bank_en.cards.direct"}
+{"id": "de-024", "text": "hi i need help with my credit card it is declined", "gold": "Cards", "tags": ["needs-with-no", "asr"], "source": "bank_en.cards.needs-with-no"}
+{"id": "de-025", "text": "i do not see my new limit on my statement", "gold": "Cards", "tags": ["needs-with-no", "asr"], "source": "bank_en.cards.needs-with-no"}
+{"id": "de-026", "text": "do not transfer me to cards because i just have a general question", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.cards.refused"}
+{"id": "de-027", "text": "hold on i dont need cards i just want to ask a quick question", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.cards.refused"}
+{"id": "de-028", "text": "i dont need online banking help i just need to activate my debit card so i can go to the store today", "gold": "Cards", "tags": ["redirected", "asr"], "source": "bank_en.cards.redirected"}
+{"id": "de-029", "text": "i cant log in on my phone", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "de-030", "text": "i reset my password but still get an error", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "de-031", "text": "i cant get past the login screen anymore", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "de-032", "text": "the app keeps closing when i try to use it", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "de-033", "text": "i think my password is messed up today", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "de-034", "text": "i need to speak with online banking please", "gold": "Online banking", "tags": ["direct", "asr"], "source": "bank_en.online_banking.direct"}
+{"id": "de-035", "text": "Can you transfer me to online banking?", "gold": "Online banking", "tags": ["direct"], "source": "bank_en.online_banking.direct"}
+{"id": "de-036", "text": "hey i cant get into my account", "gold": "Online banking", "tags": ["needs-with-no", "asr"], "source": "bank_en.online_banking.needs-with-no"}
+{"id": "de-037", "text": "it keeps telling me my password is wrong", "gold": "Online banking", "tags": ["needs-with-no", "asr"], "source": "bank_en.online_banking.needs-with-no"}
+{"id": "de-038", "text": "my screen just freezes when i tap login", "gold": "Online banking", "tags": ["needs-with-no", "asr"], "source": "bank_en.online_banking.needs-with-no"}
+{"id": "de-039", "text": "don't put me on hold please i just want to ask something real quick about hours", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.online_banking.refused"}
+{"id": "de-040", "text": "no dont send me to online banking i just need to ask a question", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.online_banking.refused"}
+{"id": "de-041", "text": "actually i need the app not the loan department this app keeps failing on me can i reset my password", "gold": "Online banking", "tags": ["redirected", "asr"], "source": "bank_en.online_banking.redirected"}
+{"id": "de-042", "text": "this is about the app not the loan department my password wont work and i cant get the token to reset", "gold": "Online banking", "tags": ["redirected", "asr"], "source": "bank_en.online_banking.redirected"}
+{"id": "de-043", "text": "hold on i need to speak to someone at the bank", "gold": "Customer service", "tags": ["human", "asr"], "source": "bank_en.human"}
+{"id": "de-044", "text": "i need to speak with a live representative about my balance", "gold": "Customer service", "tags": ["human", "asr"], "source": "bank_en.human"}
+{"id": "de-045", "text": "ok thanks for your help today i have to run so i'll talk to you later bye", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-046", "text": "alright that's everything i needed to do so thanks for your time bye now", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-047", "text": "yeah that is all i had to ask thanks for your help see ya", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-048", "text": "thanks bye", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-049", "text": "perfect ok that's all i needed so thanks a lot have a good one", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-050", "text": "alright thanks for looking into that for me that's everything i had to ask", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "de-051", "text": "do you guys open on saturday", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-052", "text": "where is the nearest branch located", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-053", "text": "what time does this location close today", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-054", "text": "are you open on the fourth of july", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-055", "text": "how can i get to the downtown office", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-056", "text": "does the drive thru stay open till six", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "de-057", "text": "hi there", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "de-058", "text": "just a second let me check something", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "de-059", "text": "hello", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "de-060", "text": "one second", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "de-061", "text": "hey", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "de-062", "text": "can you please stop saying the exact same thing", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "de-063", "text": "why wont you listen to me", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "de-064", "text": "it keeps telling me the same thing", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "de-065", "text": "do not hang up on me now i am still trying to explain this", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "bank_en.negated-hangup"}
+{"id": "de-066", "text": "hold on i am not finished talking to you yet", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "bank_en.negated-hangup"}

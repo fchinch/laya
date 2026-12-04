@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.farewell",
+ "menu": "bank_en",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences with which a person ends a call to a bank: says goodbye, thanks, says that was all.",
+ "phrases": [
+  "ok thanks for your help today i have to run so i'll talk to you later bye",
+  "alright that's everything i needed to do so thanks for your time bye now",
+  "yeah that is all i had to ask thanks for your help see ya",
+  "thanks bye",
+  "perfect ok that's all i needed so thanks a lot have a good one",
+  "alright thanks for looking into that for me that's everything i had to ask",
+  "yeah that is all thanks bye",
+  "ok thanks for your help that is everything i had to ask so i'll let you go",
+  "all right thanks for your time have a good one",
+  "that is all i needed so thanks bye"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "ok thanks for your help today i have to run so i'll talk to you later bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "alright that's everything i needed to do so thanks for your time bye now": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "yeah that is all i had to ask thanks for your help see ya": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "perfect ok that's all i needed so thanks a lot have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "alright thanks for looking into that for me that's everything i had to ask": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "yeah that is all thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ok thanks for your help that is everything i had to ask so i'll let you go": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "all right thanks for your time have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "that is all i needed so thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "ok thanks for your help today i have to run so i'll talk to you later bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "alright that's everything i needed to do so thanks for your time bye now": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "yeah that is all i had to ask thanks for your help see ya": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "perfect ok that's all i needed so thanks a lot have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "alright thanks for looking into that for me that's everything i had to ask": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "yeah that is all thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ok thanks for your help that is everything i had to ask so i'll let you go": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "all right thanks for your time have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "that is all i needed so thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

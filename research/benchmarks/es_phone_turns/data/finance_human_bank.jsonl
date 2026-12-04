@@ -1,0 +1,97 @@
+{"id": "hb-001", "text": "Bueno, era nada más, hasta luego.", "gold": "colgar", "tags": [], "source_row": 1}
+{"id": "hb-002", "text": "No quiero seguir hablando con la grabación.", "gold": "Servicio al cliente", "tags": [], "source_row": 2}
+{"id": "hb-003", "text": "Mire, esto prefiero explicárselo a una persona.", "gold": "Servicio al cliente", "tags": [], "source_row": 3}
+{"id": "hb-004", "text": "Necesito unos pesitos para arreglar el techo, cómo le hago?", "gold": "Créditos", "tags": [], "source_row": 4}
+{"id": "hb-005", "text": "Pagué la tarjeta el viernes y todavía me figura deuda.", "gold": "Tarjetas", "tags": [], "source_row": 5}
+{"id": "hb-006", "text": "Hice un depósito en ventanilla y el saldo no cambió.", "gold": "Cuentas", "tags": [], "source_row": 6}
+{"id": "hb-007", "text": "Oiga, si trabajo por mi cuenta igual me prestan plata?", "gold": "Créditos", "tags": [], "source_row": 7}
+{"id": "hb-008", "text": "Con quién puedo hablar directamente?", "gold": "Servicio al cliente", "tags": [], "source_row": 8}
+{"id": "hb-009", "text": "Qué necesito para abrir una cuenta para mi hijo?", "gold": "Cuentas", "tags": [], "source_row": 9}
+{"id": "hb-010", "text": "Necesito que alguien se haga cargo de mi caso.", "gold": "Servicio al cliente", "tags": [], "source_row": 10}
+{"id": "hb-011", "text": "Póngame con un ejecutivo, es urgente.", "gold": "Servicio al cliente", "tags": [], "source_row": 11}
+{"id": "hb-012", "text": "La mensualidad del préstamo me salió más alta este mes.", "gold": "Créditos", "tags": [], "source_row": 12}
+{"id": "hb-013", "text": "Oiga, el código de seguridad me llega a un número que ya no tengo.", "gold": "Banca en línea", "tags": [], "source_row": 13}
+{"id": "hb-014", "text": "Oiga, este número es del banco?", "gold": "ninguno", "tags": [], "source_row": 14}
+{"id": "hb-015", "text": "Me pide verificar la cara y nunca me reconoce.", "gold": "Banca en línea", "tags": [], "source_row": 15}
+{"id": "hb-016", "text": "Sale, ahí estamos, bye.", "gold": "colgar", "tags": [], "source_row": 16}
+{"id": "hb-017", "text": "Se me olvidó hasta el nombre de usuario de la banca virtual.", "gold": "Banca en línea", "tags": [], "source_row": 17}
+{"id": "hb-018", "text": "Me ofrecieron una tarjeta sin anualidad y ahora me están cobrando.", "gold": "Tarjetas", "tags": [], "source_row": 18}
+{"id": "hb-019", "text": "Quiero poner una queja con un supervisor.", "gold": "Servicio al cliente", "tags": [], "source_row": 19}
+{"id": "hb-020", "text": "La tarjeta nueva me llegó sin activar, qué hago?", "gold": "Tarjetas", "tags": [], "source_row": 20}
+{"id": "hb-021", "text": "Eh, banca en lina, no me deja poner la contraseña.", "gold": "Banca en línea", "tags": [], "source_row": 21}
+{"id": "hb-022", "text": "Dónde queda la sucursal del centro?", "gold": "ninguno", "tags": [], "source_row": 22}
+{"id": "hb-023", "text": "La app se queda dando vueltas y no abre nada.", "gold": "Banca en línea", "tags": [], "source_row": 23}
+{"id": "hb-024", "text": "Oiga, el cajero se tragó mi tarjeta.", "gold": "Tarjetas", "tags": [], "source_row": 24}
+{"id": "hb-025", "text": "Eso era todo lo que quería, feliz noche.", "gold": "colgar", "tags": [], "source_row": 25}
+{"id": "hb-026", "text": "Ya marqué todas las opciones, atiéndame alguien por favor.", "gold": "Servicio al cliente", "tags": [], "source_row": 26}
+{"id": "hb-027", "text": "Ya no hace falta, puede cortar.", "gold": "colgar", "tags": [], "source_row": 27}
+{"id": "hb-028", "text": "Me dijeron que ya salió aprobado, con quién veo lo del crédito?", "gold": "Créditos", "tags": [], "source_row": 28}
+{"id": "hb-029", "text": "Qué día corta mi tarjeta de crédito?", "gold": "Tarjetas", "tags": [], "source_row": 29}
+{"id": "hb-030", "text": "Un momentico, estoy buscando un papel, no cuelgue.", "gold": "ninguno", "tags": [], "source_row": 30}
+{"id": "hb-031", "text": "No quiero que me transfiera, solo dígame el horario.", "gold": "ninguno", "tags": [], "source_row": 31}
+{"id": "hb-032", "text": "Cómo activo ese token digital que me pide la página?", "gold": "Banca en línea", "tags": [], "source_row": 32}
+{"id": "hb-033", "text": "No me llega el numerito para confirmar el ingreso.", "gold": "Banca en línea", "tags": [], "source_row": 33}
+{"id": "hb-034", "text": "Cambié de celular y ya no puedo entrar a la aplicación.", "gold": "Banca en línea", "tags": [], "source_row": 34}
+{"id": "hb-035", "text": "Ya quedó claro todo, nos vemos.", "gold": "colgar", "tags": [], "source_row": 35}
+{"id": "hb-036", "text": "Desde la actualización me saca cada vez que inicio sesión.", "gold": "Banca en línea", "tags": [], "source_row": 36}
+{"id": "hb-037", "text": "Espéreme tantito, no corte por favor.", "gold": "ninguno", "tags": [], "source_row": 37}
+{"id": "hb-038", "text": "Eh, lo de la plata que me iban a prestar, no me han llamado.", "gold": "Créditos", "tags": [], "source_row": 38}
+{"id": "hb-039", "text": "No me pasa la tarjeta ni en la farmacia ni en ningún lado.", "gold": "Tarjetas", "tags": [], "source_row": 39}
+{"id": "hb-040", "text": "Buenas, tengo un cheque que todavía no se hace efectivo.", "gold": "Cuentas", "tags": [], "source_row": 40}
+{"id": "hb-041", "text": "Mire, no encuentro el plástico, capaz lo dejé en un taxi.", "gold": "Tarjetas", "tags": [], "source_row": 41}
+{"id": "hb-042", "text": "Necesito hablar con alguien por el PIN de mi tarjeta.", "gold": "Tarjetas", "tags": [], "source_row": 42}
+{"id": "hb-043", "text": "Necesito el extracto de los últimos tres meses para un trámite.", "gold": "Cuentas", "tags": [], "source_row": 43}
+{"id": "hb-044", "text": "Tienen estacionamiento en la agencia principal?", "gold": "ninguno", "tags": [], "source_row": 44}
+{"id": "hb-045", "text": "Buen día, me escucha bien?", "gold": "ninguno", "tags": [], "source_row": 45}
+{"id": "hb-046", "text": "Por favor, con una persona de carne y hueso.", "gold": "Servicio al cliente", "tags": [], "source_row": 46}
+{"id": "hb-047", "text": "Hola, ustedes financian autos usados o solo nuevos?", "gold": "Créditos", "tags": [], "source_row": 47}
+{"id": "hb-048", "text": "Me están cobrando dos veces una compra del supermercado.", "gold": "Tarjetas", "tags": [], "source_row": 48}
+{"id": "hb-049", "text": "Me puede repetir lo que dijo más despacio?", "gold": "ninguno", "tags": [], "source_row": 49}
+{"id": "hb-050", "text": "Me bloquearon el usuario por intentar varias veces.", "gold": "Banca en línea", "tags": [], "source_row": 50}
+{"id": "hb-051", "text": "Me aprobaron lo del carro pero todavía no veo el desembolso.", "gold": "Créditos", "tags": [], "source_row": 51}
+{"id": "hb-052", "text": "Oiga, mandé una transferencia a otra persona por equivocación.", "gold": "Cuentas", "tags": [], "source_row": 52}
+{"id": "hb-053", "text": "Quiero quitar un cobro recurrente que entra en la tarjeta.", "gold": "Tarjetas", "tags": [], "source_row": 53}
+{"id": "hb-054", "text": "No entiendo el menú, necesito asistencia humana.", "gold": "Servicio al cliente", "tags": [], "source_row": 54}
+{"id": "hb-055", "text": "Me pagan la nómina mañana, a qué hora suele caer el depósito?", "gold": "Cuentas", "tags": [], "source_row": 55}
+{"id": "hb-056", "text": "Me comunica con un asesor, porfa?", "gold": "Servicio al cliente", "tags": [], "source_row": 56}
+{"id": "hb-057", "text": "Me puede comunicar con alguien? Es por una transferencia retenida.", "gold": "Cuentas", "tags": [], "source_row": 57}
+{"id": "hb-058", "text": "Mire que necesito juntar todas mis deudas en una sola cuota.", "gold": "Créditos", "tags": [], "source_row": 58}
+{"id": "hb-059", "text": "Qué papeles piden para sacar un préstamo de libre inversión?", "gold": "Créditos", "tags": [], "source_row": 59}
+{"id": "hb-060", "text": "Mire, quiero cerrar una cuenta que abrí hace años.", "gold": "Cuentas", "tags": [], "source_row": 60}
+{"id": "hb-061", "text": "Buenas, quiero registrarme para manejar todo desde el teléfono.", "gold": "Banca en línea", "tags": [], "source_row": 61}
+{"id": "hb-062", "text": "Che, hay algún operador disponible?", "gold": "Servicio al cliente", "tags": [], "source_row": 62}
+{"id": "hb-063", "text": "Dejémoslo así por hoy, gracias.", "gold": "colgar", "tags": [], "source_row": 63}
+{"id": "hb-064", "text": "Me están cobrando mantenimiento de una cuenta que ni uso.", "gold": "Cuentas", "tags": [], "source_row": 64}
+{"id": "hb-065", "text": "No me pase a nadie todavía, déjeme terminar.", "gold": "ninguno", "tags": [], "source_row": 65}
+{"id": "hb-066", "text": "La clave me sale incorrecta aunque la acabo de cambiar.", "gold": "Banca en línea", "tags": [], "source_row": 66}
+{"id": "hb-067", "text": "Listo, con eso me basta, muchas gracias.", "gold": "colgar", "tags": [], "source_row": 67}
+{"id": "hb-068", "text": "Puedo recibir dólares en mi cuenta de ahorros?", "gold": "Cuentas", "tags": [], "source_row": 68}
+{"id": "hb-069", "text": "Buenas, ando buscando financiamiento para comprar un terrenito.", "gold": "Créditos", "tags": [], "source_row": 69}
+{"id": "hb-070", "text": "Gracias por su tiempo, hasta mañana.", "gold": "colgar", "tags": [], "source_row": 70}
+{"id": "hb-071", "text": "Ya llevo tres llamadas y nadie me atiende.", "gold": "Servicio al cliente", "tags": [], "source_row": 71}
+{"id": "hb-072", "text": "Bueno pues, me despido.", "gold": "colgar", "tags": [], "source_row": 72}
+{"id": "hb-073", "text": "Necesito que un técnico me ayude a entrar al portal.", "gold": "Banca en línea", "tags": [], "source_row": 73}
+{"id": "hb-074", "text": "Perfecto, que tenga bonita tarde.", "gold": "colgar", "tags": [], "source_row": 74}
+{"id": "hb-075", "text": "Quiero poner a mi mamá como titular también de la cuenta.", "gold": "Cuentas", "tags": [], "source_row": 75}
+{"id": "hb-076", "text": "Hola hola, ahí me oyen?", "gold": "ninguno", "tags": [], "source_row": 77}
+{"id": "hb-077", "text": "Buenas tardes, qué tal?", "gold": "ninguno", "tags": [], "source_row": 78}
+{"id": "hb-078", "text": "Aló, me puede pasar con un representante?", "gold": "Servicio al cliente", "tags": [], "source_row": 79}
+{"id": "hb-079", "text": "Bloquéenme el plástico por favor, me robaron la cartera.", "gold": "Tarjetas", "tags": [], "source_row": 80}
+{"id": "hb-080", "text": "Cómo hago para que me manden el estado de cuenta al correo?", "gold": "Cuentas", "tags": [], "source_row": 81}
+{"id": "hb-081", "text": "No, no necesito otra cosa, chao.", "gold": "colgar", "tags": [], "source_row": 82}
+{"id": "hb-082", "text": "Voy a dejarlo para después, adiós.", "gold": "colgar", "tags": [], "source_row": 83}
+{"id": "hb-083", "text": "Che, puedo adelantar cuotas del préstamo sin recargo?", "gold": "Créditos", "tags": [], "source_row": 84}
+{"id": "hb-084", "text": "La aplicación dice servicio no disponible desde ayer.", "gold": "Banca en línea", "tags": [], "source_row": 85}
+{"id": "hb-085", "text": "Hay atención en feriados?", "gold": "ninguno", "tags": [], "source_row": 86}
+{"id": "hb-086", "text": "Si mi señora y yo juntamos los sueldos nos alcanza para una hipoteca?", "gold": "Créditos", "tags": [], "source_row": 87}
+{"id": "hb-087", "text": "Señorita, transfiérame a atención por favor.", "gold": "Servicio al cliente", "tags": [], "source_row": 88}
+{"id": "hb-088", "text": "Ya lo resolví por otro lado, gracias igual.", "gold": "colgar", "tags": [], "source_row": 89}
+{"id": "hb-089", "text": "Páseme con alguien que me explique cómo refinanciar mi préstamo.", "gold": "Créditos", "tags": [], "source_row": 90}
+{"id": "hb-090", "text": "Quisiera saber cuánto tengo disponible en mi cuenta corriente.", "gold": "Cuentas", "tags": [], "source_row": 91}
+{"id": "hb-091", "text": "Me acaban de llegar avisos de compras que yo no hice.", "gold": "Tarjetas", "tags": [], "source_row": 92}
+{"id": "hb-092", "text": "Quiero aumentar el cupo porque voy a viajar.", "gold": "Tarjetas", "tags": [], "source_row": 93}
+{"id": "hb-093", "text": "Se me vence la de débito este mes, me mandan otra?", "gold": "Tarjetas", "tags": [], "source_row": 94}
+{"id": "hb-094", "text": "Nada más de mi parte, buen día.", "gold": "colgar", "tags": [], "source_row": 95}
+{"id": "hb-095", "text": "Quería saber cuánto me queda por pagar de la casa.", "gold": "Créditos", "tags": [], "source_row": 96}
+{"id": "hb-096", "text": "Me depositaron ayer y sigue sin aparecer la plata.", "gold": "Cuentas", "tags": [], "source_row": 97}
+{"id": "hb-097", "text": "Cuál es la página oficial de ustedes?", "gold": "ninguno", "tags": [], "source_row": 98}

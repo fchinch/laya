@@ -1,0 +1,80 @@
+{"id": "gb-001", "text": "buenos días me gustaría pedir un crédito personal", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "bank.creditos.indirect"}
+{"id": "gb-002", "text": "me podrían decir los requisitos para un préstamo de vivienda", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "bank.creditos.indirect"}
+{"id": "gb-003", "text": "necesito el dinero del vehículo ya el lunes", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "bank.creditos.indirect"}
+{"id": "gb-004", "text": "no me responden los datos del préstamo automotriz", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "bank.creditos.indirect"}
+{"id": "gb-005", "text": "necesito saber cuál es el monto de la cuota", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "bank.creditos.indirect"}
+{"id": "gb-006", "text": "holi disculpa qué tal paso con crédito porfa", "gold": "Créditos", "tags": ["direct", "asr"], "source": "bank.creditos.direct"}
+{"id": "gb-007", "text": "necesito hablar con créditos urgente me esperan", "gold": "Créditos", "tags": ["direct", "asr"], "source": "bank.creditos.direct"}
+{"id": "gb-008", "text": "no me llegan los fondos del crédito que aprobamos por eso me dicen que todo está bien pero no veo el dinero", "gold": "Créditos", "tags": ["needs-with-no", "asr"], "source": "bank.creditos.needs-with-no"}
+{"id": "gb-009", "text": "no puedo pagar la cuota del auto porque ahora cobran más y el banco no me han bajado ni un centavo", "gold": "Créditos", "tags": ["needs-with-no", "asr"], "source": "bank.creditos.needs-with-no"}
+{"id": "gb-010", "text": "tengo el préstamo pero no me llega el dinero a la cuenta y necesito que revisen eso rápido", "gold": "Créditos", "tags": ["needs-with-no", "asr"], "source": "bank.creditos.needs-with-no"}
+{"id": "gb-011", "text": "no me haga hablar con créditos solo quiero que me respondan quien me atendió antes", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank.creditos.refused"}
+{"id": "gb-012", "text": "oye no me pongan con créditos por favor solo me interesan las horas de atención", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank.creditos.refused"}
+{"id": "gb-013", "text": "no me pidas cuentas ni nada, necesito un préstamo personal urgente, dale", "gold": "Créditos", "tags": ["redirected"], "source": "bank.creditos.redirected"}
+{"id": "gb-014", "text": "oye, no es con cuentas, dime los requisitos para mi préstamo de vivienda", "gold": "Créditos", "tags": ["redirected"], "source": "bank.creditos.redirected"}
+{"id": "gb-015", "text": "oye amiga disculpa pero hice una transferencia para la tienda de la esquina y no me aparece en mi cuenta ahorros", "gold": "Cuentas", "tags": ["indirect", "asr"], "source": "bank.cuentas.indirect"}
+{"id": "gb-016", "text": "necesito saber mi saldo de cheques por favor urgente es para ver que me sobra", "gold": "Cuentas", "tags": ["indirect", "asr"], "source": "bank.cuentas.indirect"}
+{"id": "gb-017", "text": "quiero ver si me llegó el depósito del lunes que me mandaron hace días", "gold": "Cuentas", "tags": ["indirect", "asr"], "source": "bank.cuentas.indirect"}
+{"id": "gb-018", "text": "me enviaron el pago del agua y no sé por qué no aparece en mi historial de cheques", "gold": "Cuentas", "tags": ["indirect", "asr"], "source": "bank.cuentas.indirect"}
+{"id": "gb-019", "text": "oye qué onda me intenté hacer una transferencia ahora y me dice que tengo saldo cero", "gold": "Cuentas", "tags": ["indirect", "asr"], "source": "bank.cuentas.indirect"}
+{"id": "gb-020", "text": "necesito hablar con el área de cuentas ahorro ahora mismo.", "gold": "Cuentas", "tags": ["direct"], "source": "bank.cuentas.direct"}
+{"id": "gb-021", "text": "quiero hablar con el área de cuentas por favor.", "gold": "Cuentas", "tags": ["direct"], "source": "bank.cuentas.direct"}
+{"id": "gb-022", "text": "bueno hola queria saber si en mi cuenta de ahorros el saldo esta bien porque no me han cobrado la cuota", "gold": "Cuentas", "tags": ["needs-with-no", "asr"], "source": "bank.cuentas.needs-with-no"}
+{"id": "gb-023", "text": "oye man mira que me llego una transferencia de una semana y no se ha hecho el cargo en mi cuenta", "gold": "Cuentas", "tags": ["needs-with-no", "asr"], "source": "bank.cuentas.needs-with-no"}
+{"id": "gb-024", "text": "no tengo la tarjeta de cheques ya la perdí y me gustaria abrirme una nueva para cobrar mi sueldo", "gold": "Cuentas", "tags": ["needs-with-no", "asr"], "source": "bank.cuentas.needs-with-no"}
+{"id": "gb-025", "text": "solo necesito el horario de atención y me dicen cuentas, por favor", "gold": "ninguno", "tags": ["refused"], "source": "bank.cuentas.refused"}
+{"id": "gb-026", "text": "necesito un dato general, no necesito hablar con cuentas", "gold": "ninguno", "tags": ["refused"], "source": "bank.cuentas.refused"}
+{"id": "gb-027", "text": "buenos días me llama por el banco le digo que no tengo tarjetas quiero abrir una cuenta de ahorro", "gold": "Cuentas", "tags": ["redirected", "asr"], "source": "bank.cuentas.redirected"}
+{"id": "gb-028", "text": "aló si habla con el departamento de servicios bancarios le pido que me envíen mi estado de cuenta de cheques", "gold": "Cuentas", "tags": ["redirected", "asr"], "source": "bank.cuentas.redirected"}
+{"id": "gb-029", "text": "buenos días disculpen soy juan y quiero activar mi tarjeta porque ya me llego el sobre", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source": "bank.tarjetas.indirect"}
+{"id": "gb-030", "text": "oye mira tengo un cargo raro de mil quinientos dólares en mi tarjeta y no sé cuál es el que hice", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source": "bank.tarjetas.indirect"}
+{"id": "gb-031", "text": "mire mi madre me prestó la visa para comprarle un regalo y en la casa ya se perdió", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source": "bank.tarjetas.indirect"}
+{"id": "gb-032", "text": "me tocaron dos compras extrañas en pleno centro y ya la dejé en la caja del banco porque no me sirve", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source": "bank.tarjetas.indirect"}
+{"id": "gb-033", "text": "necesito que me digan cómo pago el saldo de la tarjeta con paypal porque el cajero no sale", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source": "bank.tarjetas.indirect"}
+{"id": "gb-034", "text": "necesito hablar con tarjetas ya no me da tiempo", "gold": "Tarjetas", "tags": ["direct", "asr"], "source": "bank.tarjetas.direct"}
+{"id": "gb-035", "text": "oye me pasan con tarjetas urgente", "gold": "Tarjetas", "tags": ["direct", "asr"], "source": "bank.tarjetas.direct"}
+{"id": "gb-036", "text": "no me funciona la tarjeta que me pasaron que no me hace las compras", "gold": "Tarjetas", "tags": ["needs-with-no", "asr"], "source": "bank.tarjetas.needs-with-no"}
+{"id": "gb-037", "text": "no sé qué pasó que hoy un cargo me quedó pendiente por doscientos pesos que me cobraron en un restaurante", "gold": "Tarjetas", "tags": ["needs-with-no", "asr"], "source": "bank.tarjetas.needs-with-no"}
+{"id": "gb-038", "text": "no encuentro mi tarjeta entre toda mi ropa y se me hizo un lío que si me la robaron me van a sacar todo", "gold": "Tarjetas", "tags": ["needs-with-no", "asr"], "source": "bank.tarjetas.needs-with-no"}
+{"id": "gb-039", "text": "no me pase por tarjetas por favor quiero saber el horario de la sucursal y nadie mas", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank.tarjetas.refused"}
+{"id": "gb-040", "text": "oye no me conecte con tarjetas ya saben que solo quiero una pregunta y me atendió la gerente", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank.tarjetas.refused"}
+{"id": "gb-041", "text": "necesito que me active la tarjeta de crédito", "gold": "Tarjetas", "tags": ["redirected", "asr"], "source": "bank.tarjetas.redirected"}
+{"id": "gb-042", "text": "no puedo ver el límite de la tarjeta aquí", "gold": "Tarjetas", "tags": ["redirected", "asr"], "source": "bank.tarjetas.redirected"}
+{"id": "gb-043", "text": "oye buenas tardes acá le llamo por una duda de la app, el token ya no me sirve para entrar y necesito que me den una solución ya.", "gold": "Banca en línea", "tags": ["indirect"], "source": "bank.banca_en_linea.indirect"}
+{"id": "gb-044", "text": "oye, pásame con el dueño de esa cuenta que me da error y no entra con el token, quiero el número de la cuenta.", "gold": "Banca en línea", "tags": ["indirect"], "source": "bank.banca_en_linea.indirect"}
+{"id": "gb-045", "text": "está que me falla la app todo el tiempo, no me deja ni entrar ni ver el saldo, ¿me podés ayudar con esto?", "gold": "Banca en línea", "tags": ["indirect"], "source": "bank.banca_en_linea.indirect"}
+{"id": "gb-046", "text": "no entiendo por qué no puedo entrar, el token parece estar bien pero me dice que es incorrecto, ¿cómo lo arreglo?", "gold": "Banca en línea", "tags": ["indirect"], "source": "bank.banca_en_linea.indirect"}
+{"id": "gb-047", "text": "me pasa que cada vez que intento entrar con el token se cierra la pantalla y no hago nada, qué problema más feo.", "gold": "Banca en línea", "tags": ["indirect"], "source": "bank.banca_en_linea.indirect"}
+{"id": "gb-048", "text": "necesito hablar con la banca en línea para que me pasen", "gold": "Banca en línea", "tags": ["direct", "asr"], "source": "bank.banca_en_linea.direct"}
+{"id": "gb-049", "text": "muy rápido pasenme con banca en línea por favor", "gold": "Banca en línea", "tags": ["direct", "asr"], "source": "bank.banca_en_linea.direct"}
+{"id": "gb-050", "text": "oye que no me ha llegado el dinero en la app, ya intenté con la contraseña y el token pero nada, ¿me pueden ayudar?", "gold": "Banca en línea", "tags": ["needs-with-no"], "source": "bank.banca_en_linea.needs-with-no"}
+{"id": "gb-051", "text": "oye mamá mira que no puedo entrar a la banca online dice que no puedo entrar, ¿por qué no me dejás entrar?", "gold": "Banca en línea", "tags": ["needs-with-no"], "source": "bank.banca_en_linea.needs-with-no"}
+{"id": "gb-052", "text": "qué paso con la app que no me cargó el dinero nunca, ¿por favor me ayudad a ver qué es esto?", "gold": "Banca en línea", "tags": ["needs-with-no"], "source": "bank.banca_en_linea.needs-with-no"}
+{"id": "gb-053", "text": "no me pase con banca en línea, solo me atendió y quiero ver sus horarios.", "gold": "ninguno", "tags": ["refused"], "source": "bank.banca_en_linea.refused"}
+{"id": "gb-054", "text": "no me conecte con banca en línea, solo necesito información general sobre el horario.", "gold": "ninguno", "tags": ["refused"], "source": "bank.banca_en_linea.refused"}
+{"id": "gb-055", "text": "necesito entrar a la banca en línea pero la contraseña no me deja acá me sale error y no recibo el dinero", "gold": "Banca en línea", "tags": ["redirected", "asr"], "source": "bank.banca_en_linea.redirected"}
+{"id": "gb-056", "text": "habla conmigo de banco no me vayan con créditos por favor urgente necesito usar mi token para validar la transferencia", "gold": "Banca en línea", "tags": ["redirected", "asr"], "source": "bank.banca_en_linea.redirected"}
+{"id": "gb-057", "text": "oiga si me conectan con un asesor humano enseguida que estoy fuera", "gold": "Servicio al cliente", "tags": ["human", "asr"], "source": "bank.human"}
+{"id": "gb-058", "text": "necesito hablar con un gerente o director urgente", "gold": "Servicio al cliente", "tags": ["human", "asr"], "source": "bank.human"}
+{"id": "gb-059", "text": "holaa disculpen si me pasan a una persona real", "gold": "Servicio al cliente", "tags": ["human", "asr"], "source": "bank.human"}
+{"id": "gb-060", "text": "no sirve este sistema y necesito hablar con un ejecutivo ya", "gold": "Servicio al cliente", "tags": ["human", "asr"], "source": "bank.human"}
+{"id": "gb-061", "text": "bueno buenas tardes quiero hablar con alguien del área de atención al cliente", "gold": "Servicio al cliente", "tags": ["human", "asr"], "source": "bank.human"}
+{"id": "gb-062", "text": "oye por favor quiero hablar con una persona que me entienda bien", "gold": "Servicio al cliente", "tags": ["human-with-no", "asr"], "source": "bank.human-with-no"}
+{"id": "gb-063", "text": "oye escúchame bien necesito hablar con alguien que no sea una máquina", "gold": "Servicio al cliente", "tags": ["human-with-no", "asr"], "source": "bank.human-with-no"}
+{"id": "gb-064", "text": "gracias profe, ahí va la información, hasta luego", "gold": "colgar", "tags": ["farewell"], "source": "bank.farewell"}
+{"id": "gb-065", "text": "buenos días me avisaron que por esta línea pueda pedir información general de las agencias y horarios", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank.open"}
+{"id": "gb-066", "text": "quisiera saber si el banco abre los domingos también porque tengo que hacer una gestión urgente", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank.open"}
+{"id": "gb-067", "text": "oye dime si por acá tengo que ir en persona o puedo gestionarlo desde aquí", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank.open"}
+{"id": "gb-068", "text": "necesito saber qué sucursal de esta zona atiende la hora de la tarde para poder llegar", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank.open"}
+{"id": "gb-069", "text": "quisiera una atención de información general sobre los servicios financieros que ofrecen acá", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank.open"}
+{"id": "gb-070", "text": "¿qué tal si le paso el nombre y número de documento para ver si mi turno ya salió?", "gold": "ninguno", "tags": ["open"], "source": "bank.open"}
+{"id": "gb-071", "text": "buenos días le saluda la central atención del banco de qué le ofrezco", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank.greeting"}
+{"id": "gb-072", "text": "buenas tardes soy de atención al cliente del banco en línea ¿qué puedo hacer por usted", "gold": "ninguno", "tags": ["greeting"], "source": "bank.greeting"}
+{"id": "gb-073", "text": "buenas tardes en qué puedo ayudarle con su cuenta ahorro o crédito", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank.greeting"}
+{"id": "gb-074", "text": "le escucho muy bien soy de el banco ¿en qué servicio le ayudo", "gold": "ninguno", "tags": ["greeting"], "source": "bank.greeting"}
+{"id": "gb-075", "text": "hola soy de el banco quiero saber si me escucha bien ahora", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank.greeting"}
+{"id": "gb-076", "text": "oye te hablé, no entendí eso, qué onda, ¿cómo te lo explico?", "gold": "ninguno", "tags": ["frustration"], "source": "bank.frustration"}
+{"id": "gb-077", "text": "no me repitas lo mismo que ya me dijeron, estoy harto", "gold": "ninguno", "tags": ["frustration"], "source": "bank.frustration"}
+{"id": "gb-078", "text": "oye soy yo, deja de decirme que te estoy llamando yo", "gold": "ninguno", "tags": ["frustration"], "source": "bank.frustration"}
+{"id": "gb-079", "text": "no me corten la voz que sigo acá, no dejen que me cuelguen", "gold": "ninguno", "tags": ["negated-hangup"], "source": "bank.negated-hangup"}
+{"id": "gb-080", "text": "oye no me cuelguen, por favor, ni se vayan a otro lado", "gold": "ninguno", "tags": ["negated-hangup"], "source": "bank.negated-hangup"}

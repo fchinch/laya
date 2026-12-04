@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.needs-with-no",
+ "menu": "bank",
+ "kind": "needs-with-no",
+ "intended": "Tarjetas",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco por esto: su tarjeta de crédito o débito: activarla, el límite, pagarla, un cargo en la tarjeta, la perdió, se la robaron o quiere bloquearla. En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "no me han aprobado el aumento de cupo porque no tengo empleo ahora",
+  "no me aparece que me hayan cargado el pago de la tarjeta ayer",
+  "no puedo hacer ninguna compra porque el sistema marca que está bloqueada",
+  "no me llegó la notificación del nuevo cargo de mantenimiento en mi plástico",
+  "no recibo los movimientos en la app de la tarjeta de crédito",
+  "no tengo el medio de pago conmigo porque se me perdió el celular"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me han aprobado el aumento de cupo porque no tengo empleo ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me aparece que me hayan cargado el pago de la tarjeta ayer": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no puedo hacer ninguna compra porque el sistema marca que está bloqueada": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no me llegó la notificación del nuevo cargo de mantenimiento en mi plástico": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no recibo los movimientos en la app de la tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no tengo el medio de pago conmigo porque se me perdió el celular": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me han aprobado el aumento de cupo porque no tengo empleo ahora": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no me aparece que me hayan cargado el pago de la tarjeta ayer": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no puedo hacer ninguna compra porque el sistema marca que está bloqueada": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no me llegó la notificación del nuevo cargo de mantenimiento en mi plástico": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no recibo los movimientos en la app de la tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no tengo el medio de pago conmigo porque se me perdió el celular": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}

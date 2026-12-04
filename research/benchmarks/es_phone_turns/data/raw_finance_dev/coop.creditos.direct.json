@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Créditos». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "hola me pide hablar con el área de créditos por favor",
+  "por favor con la atención de créditos",
+  "diga con créditos que me atiendan",
+  "necesito hablar con el área de créditos",
+  "páseme con créditos de una vez",
+  "con el área de créditos qué hago"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola me pide hablar con el área de créditos por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor con la atención de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "diga con créditos que me atiendan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "páseme con créditos de una vez": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "con el área de créditos qué hago": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola me pide hablar con el área de créditos por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor con la atención de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "diga con créditos que me atiendan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "páseme con créditos de una vez": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "con el área de créditos qué hago": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

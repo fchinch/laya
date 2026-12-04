@@ -15,6 +15,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 
+import finance_sets  # noqa: E402
 import metrics  # noqa: E402
 import prompts  # noqa: E402
 
@@ -24,7 +25,33 @@ FROZEN = {
     "data/independent_cases.jsonl": "7d412fbf8683963f",
     "data/independent_clinic.jsonl": "ad6b345d9a2edfc7",
     "data/frustration.jsonl": "0274d9f4143c1819",
+    # Built from another author's scenario file (build_finance_external.py).
+    "data/finance_external_bank.jsonl": "f1471364e51009dc",
+    "data/finance_external_coop.jsonl": "10d6febc29b4494e",
 }
+# The generated finance sets are frozen by the script that writes them, before any model runs
+# on them: it records their hashes here. Until it has run, the file does not exist and the
+# generated sets have no results to audit.
+FROZEN_AT_GENERATION = HERE / "data" / "finance_frozen.json"
+DEV_FROZEN_AT_GENERATION = HERE / "data" / "finance_dev_frozen.json"
+DEV2_FROZEN_AT_GENERATION = HERE / "data" / "finance_dev2_frozen.json"
+HUMAN_FROZEN_AT_GENERATION = HERE / "data" / "finance_human_frozen.json"
+HUMAN2_FROZEN_AT_GENERATION = HERE / "data" / "finance_human2_frozen.json"
+
+
+def frozen_files():
+    files = dict(FROZEN)
+    for path in (FROZEN_AT_GENERATION, DEV_FROZEN_AT_GENERATION, DEV2_FROZEN_AT_GENERATION,
+                 HUMAN_FROZEN_AT_GENERATION, HUMAN2_FROZEN_AT_GENERATION):
+        if path.exists():
+            files.update(json.loads(path.read_text(encoding="utf-8"))["files"])
+    return files
+
+
+def labels_of(dataset):
+    if dataset in finance_sets.DATASETS:
+        return finance_sets.labels(dataset)
+    return prompts.labels(dataset)
 
 
 def digest(path):
@@ -44,7 +71,8 @@ def check(condition, message, failures):
 
 def audit(results_dir=None):
     failures = []
-    for relative, expected in FROZEN.items():
+    frozen = frozen_files()
+    for relative, expected in frozen.items():
         check(digest(HERE / relative) == expected,
               f"{relative} is not the frozen file (expected {expected})", failures)
 
@@ -55,6 +83,9 @@ def audit(results_dir=None):
     for path in reports:
         report = json.loads(path.read_text(encoding="utf-8"))
         dataset = report["meta"].get("dataset", "cases")
+        if f"data/{dataset}.jsonl" not in frozen:
+            failures.append(f"{path.name}: data/{dataset}.jsonl is not a frozen set")
+            continue
         cases = {}
         for line in (HERE / "data" / f"{dataset}.jsonl").read_text(encoding="utf-8").splitlines():
             if line:
@@ -67,7 +98,7 @@ def audit(results_dir=None):
         check(len({r["id"] for r in records}) == len(records),
               f"{path.name}: a case was answered twice", failures)
 
-        labels = set(prompts.labels(dataset))
+        labels = set(labels_of(dataset))
         for record in records:
             case = cases.get(record["id"])
             if case is None:
@@ -88,7 +119,7 @@ def audit(results_dir=None):
                       f"{path.name}: {record['id']} reports {record['predicted']!r} "
                       f"but its most likely option is {best!r}", failures)
 
-        rebuilt = metrics.summarize(records, prompts.labels(dataset))
+        rebuilt = metrics.summarize(records, labels_of(dataset))
         stored = report["summary"]
         for key in ("accuracy", "macro_f1", "ece", "mean_confidence", "majority_baseline"):
             check(close(rebuilt[key], stored[key]),
@@ -107,7 +138,7 @@ def main():
         print("FAIL", failure)
     if failures:
         sys.exit(1)
-    print(f"ok: {len(FROZEN)} frozen files and {len(reports)} result files re-derived")
+    print(f"ok: {len(frozen_files())} frozen files and {len(reports)} result files re-derived")
 
 
 if __name__ == "__main__":

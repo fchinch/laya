@@ -1,0 +1,125 @@
+{
+ "name": "bank.open",
+ "menu": "bank",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 12 preguntas distintas de información general que una persona le hace por teléfono a un banco y que cualquiera en el mostrador contesta: horarios, dónde hay una agencia, si abren feriados, cómo se llama quien atiende. No piden que las pasen con nadie ni tratan de su caso.",
+ "phrases": [
+  "buenos días me avisaron que por esta línea pueda pedir información general de las agencias y horarios",
+  "quisiera saber si el banco abre los domingos también porque tengo que hacer una gestión urgente",
+  "oye dime si por acá tengo que ir en persona o puedo gestionarlo desde aquí",
+  "necesito saber qué sucursal de esta zona atiende la hora de la tarde para poder llegar",
+  "¿me podrían decir qué número de atención tiene la central o alguien que me asesore en el local?",
+  "holaa soy nuevo en el sistema y necesito saber cómo me inscribe para tener cuenta",
+  "me dijeron que por aquí se puede pedir el formulario para la tarjeta de débito pero no le entendí bien",
+  "quisiera una atención de información general sobre los servicios financieros que ofrecen acá",
+  "atención, disculpen pero necesito saber si la gerencia de esta sucursal todavía está ahí al final",
+  "¿qué tal si le paso el nombre y número de documento para ver si mi turno ya salió?",
+  "necesito confirmar qué día cierran para el mes de diciembre porque voy a ir a retirar un cheque",
+  "¿me podrían pasar con alguien que sepa resolver una duda general sobre la nómina bancaria?"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenos días me avisaron que por esta línea pueda pedir información general de las agencias y horarios": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si el banco abre los domingos también porque tengo que hacer una gestión urgente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye dime si por acá tengo que ir en persona o puedo gestionarlo desde aquí": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber qué sucursal de esta zona atiende la hora de la tarde para poder llegar": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿me podrían decir qué número de atención tiene la central o alguien que me asesore en el local?": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "holaa soy nuevo en el sistema y necesito saber cómo me inscribe para tener cuenta": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "me dijeron que por aquí se puede pedir el formulario para la tarjeta de débito pero no le entendí bien": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quisiera una atención de información general sobre los servicios financieros que ofrecen acá": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "atención, disculpen pero necesito saber si la gerencia de esta sucursal todavía está ahí al final": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "¿qué tal si le paso el nombre y número de documento para ver si mi turno ya salió?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito confirmar qué día cierran para el mes de diciembre porque voy a ir a retirar un cheque": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿me podrían pasar con alguien que sepa resolver una duda general sobre la nómina bancaria?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenos días me avisaron que por esta línea pueda pedir información general de las agencias y horarios": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si el banco abre los domingos también porque tengo que hacer una gestión urgente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye dime si por acá tengo que ir en persona o puedo gestionarlo desde aquí": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber qué sucursal de esta zona atiende la hora de la tarde para poder llegar": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿me podrían decir qué número de atención tiene la central o alguien que me asesore en el local?": {
+    "label": "Servicio al cliente",
+    "raw": "{ \"label\": \"Servicio al cliente\" }"
+   },
+   "holaa soy nuevo en el sistema y necesito saber cómo me inscribe para tener cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "me dijeron que por aquí se puede pedir el formulario para la tarjeta de débito pero no le entendí bien": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quisiera una atención de información general sobre los servicios financieros que ofrecen acá": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "atención, disculpen pero necesito saber si la gerencia de esta sucursal todavía está ahí al final": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿qué tal si le paso el nombre y número de documento para ver si mi turno ya salió?": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "necesito confirmar qué día cierran para el mes de diciembre porque voy a ir a retirar un cheque": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "¿me podrían pasar con alguien que sepa resolver una duda general sobre la nómina bancaria?": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  }
+ }
+}

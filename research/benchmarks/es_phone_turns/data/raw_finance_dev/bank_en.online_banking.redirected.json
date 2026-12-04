@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Online banking",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Loans» and, in the same sentence, asks for or explains that they need this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). What they need is clear.",
+ "phrases": [
+  "actually i need the app not the loan department this app keeps failing on me can i reset my password",
+  "i need the online banking support not a loan i cant log in to my account the token is stuck",
+  "this is about the app not the loan department my password wont work and i cant get the token to reset",
+  "i need to speak to the app team not the loan office i cant sign in online my token is not working",
+  "it is not about a loan i need the app support because i cannot log in the password keeps failing me",
+  "i need the online banking user name not the loan department i cant get the token working or log in"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "actually i need the app not the loan department this app keeps failing on me can i reset my password": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need the online banking support not a loan i cant log in to my account the token is stuck": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "this is about the app not the loan department my password wont work and i cant get the token to reset": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need to speak to the app team not the loan office i cant sign in online my token is not working": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "it is not about a loan i need the app support because i cannot log in the password keeps failing me": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need the online banking user name not the loan department i cant get the token working or log in": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "actually i need the app not the loan department this app keeps failing on me can i reset my password": {
+    "label": "Online banking",
+    "raw": "{\n  \"label\": \"Online banking\"\n}"
+   },
+   "i need the online banking support not a loan i cant log in to my account the token is stuck": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "this is about the app not the loan department my password wont work and i cant get the token to reset": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i need to speak to the app team not the loan office i cant sign in online my token is not working": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "it is not about a loan i need the app support because i cannot log in the password keeps failing me": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i need the online banking user name not the loan department i cant get the token working or log in": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   }
+  }
+ }
+}

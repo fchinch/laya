@@ -1,0 +1,107 @@
+{
+ "name": "bank.farewell",
+ "menu": "bank",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas con las que una persona termina una llamada a un banco: se despide, agradece, dice que eso era todo.",
+ "phrases": [
+  "gracias profe, le hablo luego si hace falta algo más",
+  "vale profe, gracias por la atención, quedo atento",
+  "ok profe, entonces todo bien, muchas gracias",
+  "ya pude, profe, gracias por todo",
+  "no había entendido nada profe, gracias por explicarme",
+  "ahí se los pasó profe, gracias",
+  "vale profe, muchas gracias, quedo tranquilo",
+  "listo profe, muchas gracias",
+  "ya entiendo todo profe, gracias, quedo atento",
+  "gracias profe, ahí va la información, hasta luego"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "gracias profe, le hablo luego si hace falta algo más": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "vale profe, gracias por la atención, quedo atento": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ok profe, entonces todo bien, muchas gracias": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "ya pude, profe, gracias por todo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no había entendido nada profe, gracias por explicarme": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "ahí se los pasó profe, gracias": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "vale profe, muchas gracias, quedo tranquilo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "listo profe, muchas gracias": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "ya entiendo todo profe, gracias, quedo atento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias profe, ahí va la información, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "gracias profe, le hablo luego si hace falta algo más": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "vale profe, gracias por la atención, quedo atento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "ok profe, entonces todo bien, muchas gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ya pude, profe, gracias por todo": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "no había entendido nada profe, gracias por explicarme": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ahí se los pasó profe, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "vale profe, muchas gracias, quedo tranquilo": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "listo profe, muchas gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ya entiendo todo profe, gracias, quedo atento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias profe, ahí va la información, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

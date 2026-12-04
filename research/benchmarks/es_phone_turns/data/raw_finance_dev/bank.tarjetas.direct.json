@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Tarjetas",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Tarjetas». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "por favor hable con el área de tarjetas urgentemente",
+  "necesito comunicarme con el área de tarjetas",
+  "miren, pásame con el área de tarjetas",
+  "la urgencia es con el área de tarjetas",
+  "ahora mismo quiero hablar con el área de tarjetas",
+  "quiero que me conecten con el área de tarjetas"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "por favor hable con el área de tarjetas urgentemente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito comunicarme con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "miren, pásame con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "la urgencia es con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "ahora mismo quiero hablar con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero que me conecten con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "por favor hable con el área de tarjetas urgentemente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito comunicarme con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "miren, pásame con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "la urgencia es con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "ahora mismo quiero hablar con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero que me conecten con el área de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  }
+ }
+}

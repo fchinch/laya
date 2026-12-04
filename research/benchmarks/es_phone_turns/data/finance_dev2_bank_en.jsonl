@@ -1,0 +1,60 @@
+{"id": "ee-001", "text": "my wife and i are looking at a house and wanted to see if you guys finance that", "gold": "Loans", "tags": ["indirect", "asr"]}
+{"id": "ee-002", "text": "I need some money to fix my roof, can I borrow from the bank?", "gold": "Loans", "tags": ["indirect"]}
+{"id": "ee-003", "text": "did my loan get disbursed yet, it was approved monday", "gold": "Loans", "tags": ["indirect", "asr"]}
+{"id": "ee-004", "text": "what's the rate on a used car loan right now?", "gold": "Loans", "tags": ["rates"]}
+{"id": "ee-005", "text": "put me through to loans", "gold": "Loans", "tags": ["direct"]}
+{"id": "ee-006", "text": "not cards, I want to apply for a personal loan", "gold": "Loans", "tags": ["redirected"]}
+{"id": "ee-007", "text": "how much do I still owe on the car loan", "gold": "Loans", "tags": ["indirect", "asr"]}
+{"id": "ee-008", "text": "they never told me if my loan application went through", "gold": "Loans", "tags": ["needs-with-no"]}
+{"id": "ee-009", "text": "my paycheck should have landed yesterday and the account shows nothing", "gold": "Accounts", "tags": ["needs-with-no"]}
+{"id": "ee-010", "text": "i want to open a savings account for my kid", "gold": "Accounts", "tags": ["indirect", "asr"]}
+{"id": "ee-011", "text": "I need three months of statements for a visa thing", "gold": "Accounts", "tags": ["indirect"]}
+{"id": "ee-012", "text": "what's the monthly fee on the checking account?", "gold": "Accounts", "tags": ["rates"]}
+{"id": "ee-013", "text": "connect me with accounts please", "gold": "Accounts", "tags": ["direct"]}
+{"id": "ee-014", "text": "sent money to my mom through the app and she says it never showed up", "gold": "Accounts", "tags": ["needs-with-no", "asr"]}
+{"id": "ee-015", "text": "not online banking, I got charged twice on my checking", "gold": "Accounts", "tags": ["redirected"]}
+{"id": "ee-016", "text": "I made a deposit at the teller and the balance didn't change", "gold": "Accounts", "tags": ["needs-with-no"]}
+{"id": "ee-017", "text": "i'd like to close an old checking account", "gold": "Accounts", "tags": ["indirect", "asr"]}
+{"id": "ee-018", "text": "I dropped my card somewhere downtown and want it frozen", "gold": "Cards", "tags": ["indirect"]}
+{"id": "ee-019", "text": "there's a charge from some online store I've never used", "gold": "Cards", "tags": ["needs-with-no", "asr"]}
+{"id": "ee-020", "text": "my credit card got declined at the gas station", "gold": "Cards", "tags": ["needs-with-no"]}
+{"id": "ee-021", "text": "can you raise the limit on my card", "gold": "Cards", "tags": ["indirect", "asr"]}
+{"id": "ee-022", "text": "what's the minimum payment on my card this month?", "gold": "Cards", "tags": ["indirect"]}
+{"id": "ee-023", "text": "transfer me to cards", "gold": "Cards", "tags": ["direct"]}
+{"id": "ee-024", "text": "what interest do I pay if I carry a balance on the card?", "gold": "Cards", "tags": ["rates"]}
+{"id": "ee-025", "text": "the atm ate my debit card", "gold": "Cards", "tags": ["indirect", "asr"]}
+{"id": "ee-026", "text": "not loans, my new card came and I can't activate it", "gold": "Cards", "tags": ["redirected"]}
+{"id": "ee-027", "text": "the app says my user is locked and I didn't even try to log in", "gold": "Online banking", "tags": ["needs-with-no"]}
+{"id": "ee-028", "text": "forgot my password for the website", "gold": "Online banking", "tags": ["indirect", "asr"]}
+{"id": "ee-029", "text": "the text code never comes so I can't pay anything in the app", "gold": "Online banking", "tags": ["needs-with-no"]}
+{"id": "ee-030", "text": "got a new phone and now the app doesn't recognize me", "gold": "Online banking", "tags": ["needs-with-no", "asr"]}
+{"id": "ee-031", "text": "online banking department, please", "gold": "Online banking", "tags": ["direct"]}
+{"id": "ee-032", "text": "the app keeps crashing when I open it", "gold": "Online banking", "tags": ["needs-with-no"]}
+{"id": "ee-033", "text": "not accounts, my security token device stopped working", "gold": "Online banking", "tags": ["redirected"]}
+{"id": "ee-034", "text": "how do I sign up for online banking", "gold": "Online banking", "tags": ["indirect", "asr"]}
+{"id": "ee-035", "text": "since the update I can't log in at all", "gold": "Online banking", "tags": ["needs-with-no"]}
+{"id": "ee-036", "text": "can I talk to an actual person?", "gold": "Customer service", "tags": ["human"]}
+{"id": "ee-037", "text": "a representative please", "gold": "Customer service", "tags": ["human", "asr"]}
+{"id": "ee-038", "text": "I don't want a robot, get me someone", "gold": "Customer service", "tags": ["human-with-no"]}
+{"id": "ee-039", "text": "is there an advisor available?", "gold": "Customer service", "tags": ["human"]}
+{"id": "ee-040", "text": "customer service please", "gold": "Customer service", "tags": ["direct", "asr"]}
+{"id": "ee-041", "text": "this recording isn't helping, I need a human", "gold": "Customer service", "tags": ["human-with-no"]}
+{"id": "ee-042", "text": "that's all, thanks, have a good one", "gold": "colgar", "tags": ["farewell"]}
+{"id": "ee-043", "text": "ok perfect bye", "gold": "colgar", "tags": ["farewell", "asr"]}
+{"id": "ee-044", "text": "got it, thank you, goodbye", "gold": "colgar", "tags": ["farewell"]}
+{"id": "ee-045", "text": "no I'm all set, thanks", "gold": "colgar", "tags": ["farewell"]}
+{"id": "ee-046", "text": "alright I'll just go to the branch tomorrow, thanks", "gold": "colgar", "tags": ["farewell"]}
+{"id": "ee-047", "text": "what time do you close today?", "gold": "ninguno", "tags": ["open"]}
+{"id": "ee-048", "text": "is the downtown branch open on saturday", "gold": "ninguno", "tags": ["open", "asr"]}
+{"id": "ee-049", "text": "where's the nearest branch to the airport?", "gold": "ninguno", "tags": ["open"]}
+{"id": "ee-050", "text": "am I talking to a real person?", "gold": "ninguno", "tags": ["open"]}
+{"id": "ee-051", "text": "hi, is this the bank?", "gold": "ninguno", "tags": ["greeting"]}
+{"id": "ee-052", "text": "hello hello can you hear me", "gold": "ninguno", "tags": ["greeting", "asr"]}
+{"id": "ee-053", "text": "hang on a sec, let me find the paper", "gold": "ninguno", "tags": ["greeting"]}
+{"id": "ee-054", "text": "don't send me to cards, just tell me if you're open on the holiday", "gold": "ninguno", "tags": ["refused"]}
+{"id": "ee-055", "text": "I've said the same thing three times and you still don't get it", "gold": "ninguno", "tags": ["frustration"]}
+{"id": "ee-056", "text": "this system is a joke, I'm wasting my whole morning", "gold": "ninguno", "tags": ["frustration", "asr"]}
+{"id": "ee-057", "text": "wait don't hang up yet", "gold": "ninguno", "tags": ["negated-hangup", "asr"]}
+{"id": "ee-058", "text": "can I do that over the phone or do I have to come in?", "gold": "ninguno", "tags": ["open"]}
+{"id": "ee-059", "text": "sorry, what did you say?", "gold": "ninguno", "tags": ["greeting"]}
+{"id": "ee-060", "text": "I don't want to be transferred, you just answer me", "gold": "ninguno", "tags": ["refused"]}

@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.negated-hangup",
+ "menu": "bank_en",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person on a call to a bank asking NOT to be hung up on, or saying they are not done yet. Each has a clear negation.",
+ "phrases": [
+  "do not hang up on me now i am still trying to explain this",
+  "hold on i am not finished talking to you yet",
+  "please do not disconnect the call i have to finish my sentence",
+  "don't hang up i am not done explaining my problem",
+  "i'm not done i need you to stay on the line with me",
+  "you need to stop hanging up on me right now"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "do not hang up on me now i am still trying to explain this": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hold on i am not finished talking to you yet": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please do not disconnect the call i have to finish my sentence": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "don't hang up i am not done explaining my problem": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'm not done i need you to stay on the line with me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you need to stop hanging up on me right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "do not hang up on me now i am still trying to explain this": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hold on i am not finished talking to you yet": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please do not disconnect the call i have to finish my sentence": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "don't hang up i am not done explaining my problem": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'm not done i need you to stay on the line with me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you need to stop hanging up on me right now": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

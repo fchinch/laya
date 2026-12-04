@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Online banking», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "don't put me on hold please i just want to ask something real quick about hours",
+  "no dont send me to online banking i just need to ask a question",
+  "i want to speak to an actual person and not online banking",
+  "listen i need you to answer a question and not transfer me",
+  "i am not trying to use online banking i just have a question",
+  "i would like you to answer this question please do not transfer me"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "don't put me on hold please i just want to ask something real quick about hours": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no dont send me to online banking i just need to ask a question": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i want to speak to an actual person and not online banking": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "listen i need you to answer a question and not transfer me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not trying to use online banking i just have a question": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i would like you to answer this question please do not transfer me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "don't put me on hold please i just want to ask something real quick about hours": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no dont send me to online banking i just need to ask a question": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i want to speak to an actual person and not online banking": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "listen i need you to answer a question and not transfer me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not trying to use online banking i just have a question": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i would like you to answer this question please do not transfer me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Banca en línea",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Créditos» y en la misma frase pide o explica que necesita esto: la app o la banca en línea: usuario, contraseña, token, no puede entrar o la app falla (no dinero que no llegó). Lo que necesita queda claro.",
+ "phrases": [
+  "oye hablo con atención al cliente no busquen créditos ahorita mismo quiero que me funcionen mis transferencias por la app",
+  "necesito entrar a la banca en línea pero la contraseña no me deja acá me sale error y no recibo el dinero",
+  "habla conmigo de banco no me vayan con créditos por favor urgente necesito usar mi token para validar la transferencia",
+  "no soy de créditos quiero saber por qué mi usuario no me sirve en la página web la app no carga nada ahora",
+  "necesito ayuda urgente por favor no es nada de créditos necesito el dinero que no llegó la app se me cayó",
+  "buenas tardes busco atención urgente no es créditos necesito recuperar mi contraseña para entrar a la banca en línea ahora"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye hablo con atención al cliente no busquen créditos ahorita mismo quiero que me funcionen mis transferencias por la app": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito entrar a la banca en línea pero la contraseña no me deja acá me sale error y no recibo el dinero": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "habla conmigo de banco no me vayan con créditos por favor urgente necesito usar mi token para validar la transferencia": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "no soy de créditos quiero saber por qué mi usuario no me sirve en la página web la app no carga nada ahora": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito ayuda urgente por favor no es nada de créditos necesito el dinero que no llegó la app se me cayó": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "buenas tardes busco atención urgente no es créditos necesito recuperar mi contraseña para entrar a la banca en línea ahora": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye hablo con atención al cliente no busquen créditos ahorita mismo quiero que me funcionen mis transferencias por la app": {
+    "label": "Cuentas",
+    "raw": "{\n  \"label\": \"Cuentas\"\n}"
+   },
+   "necesito entrar a la banca en línea pero la contraseña no me deja acá me sale error y no recibo el dinero": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "habla conmigo de banco no me vayan con créditos por favor urgente necesito usar mi token para validar la transferencia": {
+    "label": "Banca en línea",
+    "raw": "{\n  \"label\": \"Banca en línea\"\n}"
+   },
+   "no soy de créditos quiero saber por qué mi usuario no me sirve en la página web la app no carga nada ahora": {
+    "label": "Banca en línea",
+    "raw": "{ \"label\": \"Banca en línea\" }"
+   },
+   "necesito ayuda urgente por favor no es nada de créditos necesito el dinero que no llegó la app se me cayó": {
+    "label": "Banca en línea",
+    "raw": "{ \"label\": \"Banca en línea\" }"
+   },
+   "buenas tardes busco atención urgente no es créditos necesito recuperar mi contraseña para entrar a la banca en línea ahora": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}

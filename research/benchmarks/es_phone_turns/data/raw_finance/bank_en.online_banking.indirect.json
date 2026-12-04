@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.online_banking.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Online banking",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "hey i cant log into the app, it says my username is wrong",
+  "my password wont work when i try to sign in online",
+  "the token thing is not working, it keeps timing out on me",
+  "i am locked out of my account for some reason i cant access my balance",
+  "i can't get past the password screen on my phone at all",
+  "my security token is not generating the right code right now",
+  "i dont know what im doing wrong but i cant log in",
+  "i need help resetting my password because the app keeps failing me",
+  "the app froze up on me and wont let me do anything",
+  "my username is correct but the system says it cant find my account"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i cant log into the app, it says my username is wrong": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my password wont work when i try to sign in online": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the token thing is not working, it keeps timing out on me": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i am locked out of my account for some reason i cant access my balance": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i can't get past the password screen on my phone at all": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my security token is not generating the right code right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i dont know what im doing wrong but i cant log in": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need help resetting my password because the app keeps failing me": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app froze up on me and wont let me do anything": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my username is correct but the system says it cant find my account": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i cant log into the app, it says my username is wrong": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "my password wont work when i try to sign in online": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the token thing is not working, it keeps timing out on me": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i am locked out of my account for some reason i cant access my balance": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i can't get past the password screen on my phone at all": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "my security token is not generating the right code right now": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i dont know what im doing wrong but i cant log in": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i need help resetting my password because the app keeps failing me": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app froze up on me and wont let me do anything": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my username is correct but the system says it cant find my account": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  }
+ }
+}

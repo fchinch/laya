@@ -1,0 +1,71 @@
+{
+ "name": "coop.negated-hangup",
+ "menu": "coop",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona en una llamada a una cooperativa de ahorro y crédito que pide que NO le cuelguen o aclara que todavía no terminó. Cada una lleva una negación clara.",
+ "phrases": [
+  "oye hermano no me cuelgue que todavía me faltó un dato que digan",
+  "disculpa no me cuelgen que me estoy tardando mucho con el documento",
+  "no me cuelgues por favor que sigo revisando los montos",
+  "no me corten la llamada que tengo que terminar de revisar el estado",
+  "no me cuelguen que me faltó decirles el nombre del titular",
+  "no me cuelguen que todavía no termino de revisar los requisitos"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye hermano no me cuelgue que todavía me faltó un dato que digan": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpa no me cuelgen que me estoy tardando mucho con el documento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues por favor que sigo revisando los montos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me corten la llamada que tengo que terminar de revisar el estado": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelguen que me faltó decirles el nombre del titular": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelguen que todavía no termino de revisar los requisitos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye hermano no me cuelgue que todavía me faltó un dato que digan": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpa no me cuelgen que me estoy tardando mucho con el documento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues por favor que sigo revisando los montos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me corten la llamada que tengo que terminar de revisar el estado": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelguen que me faltó decirles el nombre del titular": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelguen que todavía no termino de revisar los requisitos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

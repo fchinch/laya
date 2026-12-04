@@ -1,6 +1,10 @@
 """Runs the frozen cases against one Laya checkpoint and archives every decision.
 
     python run.py --model convaiinnovations/laya-multilingual --rung es_criteria
+    python run.py --model /path/to/checkpoint --tag my-tag --dataset finance_bank
+
+The finance sets have one rendering, the request exactly as the voice agent sends it
+(finance_sets.RUNG), and the `lang` the agent passes for that menu.
 """
 import argparse
 import json
@@ -9,6 +13,7 @@ import platform
 import time
 from pathlib import Path
 
+import finance_sets
 import metrics
 import prompts
 
@@ -24,12 +29,34 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="convaiinnovations/laya-multilingual")
     parser.add_argument("--subfolder", default=None)
-    parser.add_argument("--rung", default="es_criteria", choices=sorted(prompts.RUNGS))
-    parser.add_argument("--dataset", default="cases", choices=sorted(prompts.MENUS))
-    parser.add_argument("--lang", default="es")
+    parser.add_argument("--rung", default=None,
+                        choices=sorted(prompts.RUNGS) + [finance_sets.RUNG],
+                        help="default es_criteria; the finance sets only have agent_menu")
+    parser.add_argument("--dataset", default="cases",
+                        choices=sorted(prompts.MENUS) + sorted(finance_sets.DATASETS))
+    parser.add_argument("--lang", default=None,
+                        help="default es; for a finance set, the language of its menu")
     parser.add_argument("--tag", default=None, help="suffix for the result file")
     parser.add_argument("--calibration", default=None)
     args = parser.parse_args()
+    is_finance = args.dataset in finance_sets.DATASETS
+    if is_finance:
+        if args.rung not in (None, finance_sets.RUNG):
+            parser.error(f"{args.dataset} only has the rendering {finance_sets.RUNG}")
+        args.rung = finance_sets.RUNG
+        args.lang = args.lang or finance_sets.lang(args.dataset)
+    else:
+        if args.rung == finance_sets.RUNG:
+            parser.error(f"{finance_sets.RUNG} is the rendering of the finance sets only")
+        args.rung = args.rung or "es_criteria"
+        args.lang = args.lang or "es"
+
+    def build(text):
+        if is_finance:
+            return finance_sets.build(args.dataset, text)
+        return prompts.build(args.rung, text, args.dataset)
+
+    labels = finance_sets.labels(args.dataset) if is_finance else prompts.labels(args.dataset)
 
     import laya
     import torch
@@ -43,12 +70,12 @@ def main():
 
     # One throwaway pass: the first forward pays for lazy initialisation and would
     # otherwise land in the latency of whichever case happens to come first.
-    state, questions = prompts.build(args.rung, cases[0]["text"], args.dataset)
+    state, questions = build(cases[0]["text"])
     agent.system_one(state, questions, lang=args.lang)
 
     records = []
     for case in cases:
-        state, questions = prompts.build(args.rung, case["text"], args.dataset)
+        state, questions = build(case["text"])
         t0 = time.perf_counter()
         result = agent.system_one(state, questions, lang=args.lang)
         latency = (time.perf_counter() - t0) * 1000
@@ -72,7 +99,7 @@ def main():
             "omp_num_threads": os.environ.get("OMP_NUM_THREADS"),
             "load_ms": load_ms,
         },
-        "summary": metrics.summarize(records, prompts.labels(args.dataset)),
+        "summary": metrics.summarize(records, labels),
         "records": records,
     }
 

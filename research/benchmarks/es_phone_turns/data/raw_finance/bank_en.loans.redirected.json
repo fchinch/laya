@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.loans.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Loans",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Accounts» and, in the same sentence, asks for or explains that they need this: a personal, home or car loan: applying, the requirements for their case, disbursement, the loan balance or installment (not late payments). What they need is clear.",
+ "phrases": [
+  "hi i need a personal loan and need to apply for one",
+  "i need to know the requirements for my car loan application",
+  "i want to know what happens with the disbursement of my loan balance",
+  "i need to set up a payment plan and i am not late with any installments",
+  "the person on the other line said this call is for personal loans not accounts so i called",
+  "i need to apply for a home loan and have some questions about the balance"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hi i need a personal loan and need to apply for one": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to know the requirements for my car loan application": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i want to know what happens with the disbursement of my loan balance": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to set up a payment plan and i am not late with any installments": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "the person on the other line said this call is for personal loans not accounts so i called": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to apply for a home loan and have some questions about the balance": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hi i need a personal loan and need to apply for one": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i need to know the requirements for my car loan application": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "i want to know what happens with the disbursement of my loan balance": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i need to set up a payment plan and i am not late with any installments": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "the person on the other line said this call is for personal loans not accounts so i called": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i need to apply for a home loan and have some questions about the balance": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   }
+  }
+ }
+}

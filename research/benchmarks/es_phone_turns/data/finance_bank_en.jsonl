@@ -1,0 +1,58 @@
+{"id": "ge-001", "text": "hi i was looking at my loan info and realized my current balance is a lot higher than i thought it would be", "gold": "Loans", "tags": ["indirect", "asr"], "source": "bank_en.loans.indirect"}
+{"id": "ge-002", "text": "i need to speak to the loans department.", "gold": "Loans", "tags": ["direct"], "source": "bank_en.loans.direct"}
+{"id": "ge-003", "text": "i need to talk to the loans department now.", "gold": "Loans", "tags": ["direct"], "source": "bank_en.loans.direct"}
+{"id": "ge-004", "text": "actually i just want to know the address of the nearest branch so don't put me through to loans", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.loans.refused"}
+{"id": "ge-005", "text": "i'm not looking for any loan i just need a phone number for a local office", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.loans.refused"}
+{"id": "ge-006", "text": "hey i need to check my balance at the chase branch downtown", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "ge-007", "text": "i just opened a new savings account and i want to know how much is in there", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "ge-008", "text": "i need to get a copy of last month's checking statement sent to my house", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "ge-009", "text": "i need to ask a question about the minimum balance requirement for my personal checking account", "gold": "Accounts", "tags": ["indirect", "asr"], "source": "bank_en.accounts.indirect"}
+{"id": "ge-010", "text": "hello i need to speak with accounts right now please", "gold": "Accounts", "tags": ["direct", "asr"], "source": "bank_en.accounts.direct"}
+{"id": "ge-011", "text": "can i get transferred to the accounts department", "gold": "Accounts", "tags": ["direct", "asr"], "source": "bank_en.accounts.direct"}
+{"id": "ge-012", "text": "i never got the statement for last month", "gold": "Accounts", "tags": ["needs-with-no", "asr"], "source": "bank_en.accounts.needs-with-no"}
+{"id": "ge-013", "text": "it does not let me check the balance", "gold": "Accounts", "tags": ["needs-with-no", "asr"], "source": "bank_en.accounts.needs-with-no"}
+{"id": "ge-014", "text": "no please do not transfer me to the accounts department", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.accounts.refused"}
+{"id": "ge-015", "text": "i just need to know the opening hours", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.accounts.refused"}
+{"id": "ge-016", "text": "hey i need help with my checking account opening balance statement", "gold": "Accounts", "tags": ["redirected", "asr"], "source": "bank_en.accounts.redirected"}
+{"id": "ge-017", "text": "no i am not calling about cards i need my savings account balance", "gold": "Accounts", "tags": ["redirected", "asr"], "source": "bank_en.accounts.redirected"}
+{"id": "ge-018", "text": "hello i need to speak to the credit card department", "gold": "Cards", "tags": ["direct", "asr"], "source": "bank_en.cards.direct"}
+{"id": "ge-019", "text": "can i get transferred to the cards division", "gold": "Cards", "tags": ["direct", "asr"], "source": "bank_en.cards.direct"}
+{"id": "ge-020", "text": "look i am calling about a general inquiry so dont put me through to cards", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.cards.refused"}
+{"id": "ge-021", "text": "i just need to know the hours for the downtown branch and i want to ask the agent something", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.cards.refused"}
+{"id": "ge-022", "text": "actually i need help with my debit card because someone tried to use it", "gold": "Cards", "tags": ["redirected", "asr"], "source": "bank_en.cards.redirected"}
+{"id": "ge-023", "text": "hey i cant log into the app, it says my username is wrong", "gold": "Online banking", "tags": ["indirect"], "source": "bank_en.online_banking.indirect"}
+{"id": "ge-024", "text": "my password wont work when i try to sign in online", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "ge-025", "text": "i can't get past the password screen on my phone at all", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "ge-026", "text": "i dont know what im doing wrong but i cant log in", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "ge-027", "text": "i need help resetting my password because the app keeps failing me", "gold": "Online banking", "tags": ["indirect", "asr"], "source": "bank_en.online_banking.indirect"}
+{"id": "ge-028", "text": "i need to speak to the online banking department", "gold": "Online banking", "tags": ["direct", "asr"], "source": "bank_en.online_banking.direct"}
+{"id": "ge-029", "text": "put me through to online banking", "gold": "Online banking", "tags": ["direct", "asr"], "source": "bank_en.online_banking.direct"}
+{"id": "ge-030", "text": "i cant get the app to open it just sits there on the splash screen", "gold": "Online banking", "tags": ["needs-with-no", "asr"], "source": "bank_en.online_banking.needs-with-no"}
+{"id": "ge-031", "text": "the app crashes as soon as i try to log in i really need help with this", "gold": "Online banking", "tags": ["needs-with-no", "asr"], "source": "bank_en.online_banking.needs-with-no"}
+{"id": "ge-032", "text": "hey i dont need online banking i just need to ask something general about a branch", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.online_banking.refused"}
+{"id": "ge-033", "text": "i just need some information about a bank branch and i dont want to go online", "gold": "ninguno", "tags": ["refused", "asr"], "source": "bank_en.online_banking.refused"}
+{"id": "ge-034", "text": "actually i need some help with my username and password cause the app is failing", "gold": "Online banking", "tags": ["redirected", "asr"], "source": "bank_en.online_banking.redirected"}
+{"id": "ge-035", "text": "hey the app keeps crashing whenever i try to open it so i need my password", "gold": "Online banking", "tags": ["redirected", "asr"], "source": "bank_en.online_banking.redirected"}
+{"id": "ge-036", "text": "hold on a sec i need to talk to someone", "gold": "Customer service", "tags": ["human", "asr"], "source": "bank_en.human"}
+{"id": "ge-037", "text": "ok thanks for your help bye", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-038", "text": "have a great day i really appreciate it", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-039", "text": "that's all i needed to do so goodbye", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-040", "text": "thanks talk to you later bye", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-041", "text": "no more questions then just wanted to say thanks", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-042", "text": "bye thanks for your time", "gold": "colgar", "tags": ["farewell", "asr"], "source": "bank_en.farewell"}
+{"id": "ge-043", "text": "do you guys close for thanksgiving this year", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-044", "text": "i need the address for the downtown branch", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-045", "text": "what time do you open tomorrow morning", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-046", "text": "which bank is this im calling", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-047", "text": "will the branches be open on labor day", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-048", "text": "hello im looking for the closest one", "gold": "ninguno", "tags": ["open", "asr"], "source": "bank_en.open"}
+{"id": "ge-049", "text": "can you hear me ok", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "ge-050", "text": "hello this is morgan calling", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "ge-051", "text": "yeah yeah this is the guy you just texted", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "ge-052", "text": "yeah i'm on the line right now", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "ge-053", "text": "just waiting there thanks", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "bank_en.greeting"}
+{"id": "ge-054", "text": "listen to me this time okay", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "ge-055", "text": "youre saying the exact same thing again i heard it the first five times", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "ge-056", "text": "sir please stop repeating the menu options i know what they are", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "bank_en.frustration"}
+{"id": "ge-057", "text": "you cannot hang up on me right now", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "bank_en.negated-hangup"}
+{"id": "ge-058", "text": "please dont put me on hold or hang up", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "bank_en.negated-hangup"}

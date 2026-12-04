@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.human-with-no",
+ "menu": "bank_en",
+ "kind": "human-with-no",
+ "intended": "Customer service",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who asks for a real person using a negation (\"I don't want a machine\", \"not the recording\"). They do not say which department or why.",
+ "phrases": [
+  "can i speak to a human right now i do not want a machine",
+  "not the recording put me on the phone with a person",
+  "i need to talk to a real person not an automated voice",
+  "hold on do not put me through to a machine",
+  "i just want to speak to a human not the recording",
+  "i don't want a machine talking to me i need help"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "can i speak to a human right now i do not want a machine": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "not the recording put me on the phone with a person": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to talk to a real person not an automated voice": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "hold on do not put me through to a machine": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want to speak to a human not the recording": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i don't want a machine talking to me i need help": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "can i speak to a human right now i do not want a machine": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "not the recording put me on the phone with a person": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i need to talk to a real person not an automated voice": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "hold on do not put me through to a machine": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want to speak to a human not the recording": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i don't want a machine talking to me i need help": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   }
+  }
+ }
+}

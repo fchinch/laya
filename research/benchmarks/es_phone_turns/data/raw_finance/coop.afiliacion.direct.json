@@ -1,0 +1,71 @@
+{
+ "name": "coop.afiliacion.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Afiliación",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Afiliación». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "necesito hablar con afiliación por favor",
+  "pásame con afiliación que es urgente",
+  "quiero que me transfieran con afiliación ya",
+  "hablen con afiliación tengo una duda con mi tarjeta",
+  "con el área de afiliación",
+  "voy a hablar con afiliación ahora mismo"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "necesito hablar con afiliación por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pásame con afiliación que es urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quiero que me transfieran con afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hablen con afiliación tengo una duda con mi tarjeta": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "con el área de afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "voy a hablar con afiliación ahora mismo": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "necesito hablar con afiliación por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pásame con afiliación que es urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quiero que me transfieran con afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hablen con afiliación tengo una duda con mi tarjeta": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "con el área de afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "voy a hablar con afiliación ahora mismo": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  }
+ }
+}

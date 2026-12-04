@@ -1,0 +1,89 @@
+{
+ "name": "bank.frustration",
+ "menu": "bank",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona MOLESTA con el agente automático de un banco: reclama que no entiende o que repite lo mismo. NO pide una persona, NO pide un área y NO se despide.",
+ "phrases": [
+  "oye te hablé, no entendí eso, qué onda, ¿cómo te lo explico?",
+  "no me repitas lo mismo que ya me dijeron, estoy harto",
+  "oye soy yo, deja de decirme que te estoy llamando yo",
+  "¿en qué centro bancario me atienden? ya dijeron que no lo sabían",
+  "oye ¿a dónde me conectan? ya me cambiaron tres veces de lugar",
+  "está bien que no sepas nada, pero tampoco digas lo mismo",
+  "oye te hablé, que no entendí nada, vamos a hablar con alguien vivo",
+  "no me digas más tonterías, estoy tratando de hacer el trámite"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye te hablé, no entendí eso, qué onda, ¿cómo te lo explico?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me repitas lo mismo que ya me dijeron, estoy harto": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye soy yo, deja de decirme que te estoy llamando yo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿en qué centro bancario me atienden? ya dijeron que no lo sabían": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye ¿a dónde me conectan? ya me cambiaron tres veces de lugar": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "está bien que no sepas nada, pero tampoco digas lo mismo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye te hablé, que no entendí nada, vamos a hablar con alguien vivo": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me digas más tonterías, estoy tratando de hacer el trámite": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye te hablé, no entendí eso, qué onda, ¿cómo te lo explico?": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me repitas lo mismo que ya me dijeron, estoy harto": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye soy yo, deja de decirme que te estoy llamando yo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "¿en qué centro bancario me atienden? ya dijeron que no lo sabían": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye ¿a dónde me conectan? ya me cambiaron tres veces de lugar": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "está bien que no sepas nada, pero tampoco digas lo mismo": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "oye te hablé, que no entendí nada, vamos a hablar con alguien vivo": {
+    "label": "Servicio al cliente",
+    "raw": "{\n  \"label\": \"Servicio al cliente\"\n}"
+   },
+   "no me digas más tonterías, estoy tratando de hacer el trámite": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "name": "bank_en.online_banking.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Online banking",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "i cant log in on my phone",
+  "it just keeps saying username and password wrong",
+  "the token isnt working on my laptop",
+  "i reset my password but still get an error",
+  "i cant get past the login screen anymore",
+  "the app keeps closing when i try to use it",
+  "i think my password is messed up today",
+  "i cant verify my identity on the online banking site",
+  "my token says invalid every single time",
+  "i keep getting a timeout message when i try to sign in",
+  "the app wont let me open it on my phone",
+  "i forgot my login details and cant get back in",
+  "my security token battery is dead and i need it fixed",
+  "the website says i have the wrong password again",
+  "i cant access the internet banking page at all today",
+  "i need help with the app it crashes every time i open it",
+  "it keeps asking for my username but wont take it",
+  "my password looks right but the system says no",
+  "i need to reset my security token to login",
+  "the app loads but then freezes immediately",
+  "why wont the online banking recognise my new password",
+  "i think i locked my account trying to log in so many times",
+  "i cant get my token to generate a code",
+  "i cant get into my account from my phone"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i cant log in on my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it just keeps saying username and password wrong": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "the token isnt working on my laptop": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i reset my password but still get an error": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant get past the login screen anymore": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app keeps closing when i try to use it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i think my password is messed up today": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant verify my identity on the online banking site": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "my token says invalid every single time": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i keep getting a timeout message when i try to sign in": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app wont let me open it on my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i forgot my login details and cant get back in": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my security token battery is dead and i need it fixed": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "the website says i have the wrong password again": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant access the internet banking page at all today": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need help with the app it crashes every time i open it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it keeps asking for my username but wont take it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my password looks right but the system says no": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need to reset my security token to login": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "the app loads but then freezes immediately": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "why wont the online banking recognise my new password": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i think i locked my account trying to log in so many times": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant get my token to generate a code": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i cant get into my account from my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i cant log in on my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it just keeps saying username and password wrong": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "the token isnt working on my laptop": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i reset my password but still get an error": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant get past the login screen anymore": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "the app keeps closing when i try to use it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i think my password is messed up today": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i cant verify my identity on the online banking site": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my token says invalid every single time": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i keep getting a timeout message when i try to sign in": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app wont let me open it on my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i forgot my login details and cant get back in": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "my security token battery is dead and i need it fixed": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "the website says i have the wrong password again": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i cant access the internet banking page at all today": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i need help with the app it crashes every time i open it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it keeps asking for my username but wont take it": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "my password looks right but the system says no": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need to reset my security token to login": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app loads but then freezes immediately": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "why wont the online banking recognise my new password": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i think i locked my account trying to log in so many times": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i cant get my token to generate a code": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i cant get into my account from my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  }
+ }
+}

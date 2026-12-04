@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Créditos». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "holaaaa disculpen ¿podrían comunicarme con el área de créditos por favor? urgente",
+  "necesito hablar con créditos urgente no me pierdan",
+  "quiero que me pasen con crédits ya",
+  "buenas tardes comunicen con el área de créditos",
+  "necesito hablar con el departamento de créditos ahora",
+  "miren por favor comunicen con créditos que es urgente"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "holaaaa disculpen ¿podrían comunicarme con el área de créditos por favor? urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos urgente no me pierdan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero que me pasen con crédits ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes comunicen con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con el departamento de créditos ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "miren por favor comunicen con créditos que es urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "holaaaa disculpen ¿podrían comunicarme con el área de créditos por favor? urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos urgente no me pierdan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero que me pasen con crédits ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes comunicen con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con el departamento de créditos ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "miren por favor comunicen con créditos que es urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

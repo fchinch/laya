@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Online banking",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "i cant get the app to open it just sits there on the splash screen",
+  "i never got my token in the mail and i really need to get in now",
+  "i dont know what i put for my login info it wont take it",
+  "my online banking site just wont let me log in it keeps rejecting me",
+  "the app crashes as soon as i try to log in i really need help with this",
+  "i cant get my token code it always says it cant verify my phone"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i cant get the app to open it just sits there on the splash screen": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i never got my token in the mail and i really need to get in now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i dont know what i put for my login info it wont take it": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "my online banking site just wont let me log in it keeps rejecting me": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "the app crashes as soon as i try to log in i really need help with this": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant get my token code it always says it cant verify my phone": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i cant get the app to open it just sits there on the splash screen": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i never got my token in the mail and i really need to get in now": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i dont know what i put for my login info it wont take it": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "my online banking site just wont let me log in it keeps rejecting me": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the app crashes as soon as i try to log in i really need help with this": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant get my token code it always says it cant verify my phone": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  }
+ }
+}

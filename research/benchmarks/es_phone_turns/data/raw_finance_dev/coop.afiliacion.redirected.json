@@ -1,0 +1,71 @@
+{
+ "name": "coop.afiliacion.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Afiliación",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Cobros» y en la misma frase pide o explica que necesita esto: hacerse socio, los requisitos para afiliarse, o actualizar sus datos de socio. Lo que necesita queda claro.",
+ "phrases": [
+  "no es cobro por favor necesito hacerme socio urgente.",
+  "quisiera saber requisitos para afiliarme a la cooperativa.",
+  "necesito actualizar mis datos de socio ahora mismo.",
+  "no se trata de cobro hago el trámite de socio.",
+  "por favor explícame requisitos para ser socio hoy.",
+  "necesito actualizar datos de socio urgentemente ahora."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no es cobro por favor necesito hacerme socio urgente.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quisiera saber requisitos para afiliarme a la cooperativa.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mis datos de socio ahora mismo.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "no se trata de cobro hago el trámite de socio.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "por favor explícame requisitos para ser socio hoy.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar datos de socio urgentemente ahora.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no es cobro por favor necesito hacerme socio urgente.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quisiera saber requisitos para afiliarme a la cooperativa.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mis datos de socio ahora mismo.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "no se trata de cobro hago el trámite de socio.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "por favor explícame requisitos para ser socio hoy.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar datos de socio urgentemente ahora.": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  }
+ }
+}

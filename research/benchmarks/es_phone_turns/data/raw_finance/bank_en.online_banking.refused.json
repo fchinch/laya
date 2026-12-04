@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Online banking», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "hey i dont need online banking i just need to ask something general about a branch",
+  "i dont want to go to online banking i only need to talk to someone real",
+  "i just need some information about a bank branch and i dont want to go online",
+  "hold on not online banking i just want to speak to an agent real quick",
+  "i'm trying to ask a simple question i don't need to go to online banking",
+  "i need to talk to a live person about a branch address not the online banking menu"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i dont need online banking i just need to ask something general about a branch": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i dont want to go to online banking i only need to talk to someone real": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i just need some information about a bank branch and i dont want to go online": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hold on not online banking i just want to speak to an agent real quick": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i'm trying to ask a simple question i don't need to go to online banking": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need to talk to a live person about a branch address not the online banking menu": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i dont need online banking i just need to ask something general about a branch": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i dont want to go to online banking i only need to talk to someone real": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i just need some information about a bank branch and i dont want to go online": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hold on not online banking i just want to speak to an agent real quick": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i'm trying to ask a simple question i don't need to go to online banking": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i need to talk to a live person about a branch address not the online banking menu": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   }
+  }
+ }
+}

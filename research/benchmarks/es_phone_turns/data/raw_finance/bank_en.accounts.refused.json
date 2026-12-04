@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Accounts», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "no please do not transfer me to the accounts department",
+  "i just need to know the opening hours",
+  "i just want to speak to someone for a simple question",
+  "no i do not want to be routed to accounts",
+  "i just want the address of the nearest branch",
+  "please do not connect me to the accounts section"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no please do not transfer me to the accounts department": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just need to know the opening hours": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want to speak to someone for a simple question": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no i do not want to be routed to accounts": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want the address of the nearest branch": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please do not connect me to the accounts section": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no please do not transfer me to the accounts department": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just need to know the opening hours": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want to speak to someone for a simple question": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "no i do not want to be routed to accounts": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want the address of the nearest branch": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "please do not connect me to the accounts section": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

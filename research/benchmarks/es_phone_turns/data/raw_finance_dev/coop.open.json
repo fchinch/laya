@@ -1,0 +1,125 @@
+{
+ "name": "coop.open",
+ "menu": "coop",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 12 preguntas distintas de información general que una persona le hace por teléfono a una cooperativa de ahorro y crédito y que cualquiera en el mostrador contesta: horarios, dónde hay una agencia, si abren feriados, cómo se llama quien atiende. No piden que las pasen con nadie ni tratan de su caso.",
+ "phrases": [
+  "buenas tardes quisiera saber si ustedes tienen agencia en zona norte",
+  "la cooperativa abre los sábados",
+  "diga por favor a quién atiende en el mostrador",
+  "necesito información de los horarios de lunes a viernes",
+  "hola qué tal me pueden decir qué ciudad tienen",
+  "necesito confirmar si atienden feriados hoy",
+  "buenas tardes quiero saber qué hora cierran",
+  "necesito saber qué ciudad tienen sucursal",
+  "buenas tardes me pueden pasar con el gerente de ventas",
+  "quisiera saber qué horario tienen el lunes",
+  "necesito consultar por qué no tienen agencia aquí",
+  "buenas tardes necesito saber cómo llamo a la agencia"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes quisiera saber si ustedes tienen agencia en zona norte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "la cooperativa abre los sábados": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga por favor a quién atiende en el mostrador": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "necesito información de los horarios de lunes a viernes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola qué tal me pueden decir qué ciudad tienen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito confirmar si atienden feriados hoy": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes quiero saber qué hora cierran": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber qué ciudad tienen sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes me pueden pasar con el gerente de ventas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber qué horario tienen el lunes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito consultar por qué no tienen agencia aquí": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes necesito saber cómo llamo a la agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes quisiera saber si ustedes tienen agencia en zona norte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "la cooperativa abre los sábados": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga por favor a quién atiende en el mostrador": {
+    "label": "Atención al socio",
+    "raw": "{ \"label\": \"Atención al socio\" }"
+   },
+   "necesito información de los horarios de lunes a viernes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola qué tal me pueden decir qué ciudad tienen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito confirmar si atienden feriados hoy": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "buenas tardes quiero saber qué hora cierran": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber qué ciudad tienen sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes me pueden pasar con el gerente de ventas": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "quisiera saber qué horario tienen el lunes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito consultar por qué no tienen agencia aquí": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes necesito saber cómo llamo a la agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

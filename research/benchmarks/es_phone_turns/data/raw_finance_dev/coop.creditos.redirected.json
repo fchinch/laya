@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Ahorros» y en la misma frase pide o explica que necesita esto: un préstamo de socio: pedirlo, los requisitos para su caso, el desembolso o la cuota de este mes (no pagos atrasados ni mora). Lo que necesita queda claro.",
+ "phrases": [
+  "oye no busco ahorros, necesito sacar un préstamo de socio urgente por eso llamo.",
+  "discúlpeme, no me interesa ahorros, me piden requisitos para pedir mi préstamo de socio.",
+  "hola, no soy cliente de ahorros, necesito saber el desembolso de mi préstamo de socio.",
+  "buenas tardes, no necesito ahorros, solo necesito el desembolso de mi préstamo de socio.",
+  "no me interesa ahorros, necesito pedir mi préstamo de socio y me dicen que no puedo.",
+  "no estoy aquí por ahorros, quiero ver requisitos para mi préstamo de socio y no pagar la cuota."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye no busco ahorros, necesito sacar un préstamo de socio urgente por eso llamo.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "discúlpeme, no me interesa ahorros, me piden requisitos para pedir mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, no soy cliente de ahorros, necesito saber el desembolso de mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes, no necesito ahorros, solo necesito el desembolso de mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no me interesa ahorros, necesito pedir mi préstamo de socio y me dicen que no puedo.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no estoy aquí por ahorros, quiero ver requisitos para mi préstamo de socio y no pagar la cuota.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye no busco ahorros, necesito sacar un préstamo de socio urgente por eso llamo.": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   },
+   "discúlpeme, no me interesa ahorros, me piden requisitos para pedir mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, no soy cliente de ahorros, necesito saber el desembolso de mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes, no necesito ahorros, solo necesito el desembolso de mi préstamo de socio.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no me interesa ahorros, necesito pedir mi préstamo de socio y me dicen que no puedo.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "no estoy aquí por ahorros, quiero ver requisitos para mi préstamo de socio y no pagar la cuota.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   }
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "name": "bank_en.open",
+ "menu": "bank_en",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 12 different general-information questions a person asks a bank on the phone that anyone at the front desk can answer: opening hours, where a branch is, whether they open on holidays, the name of who is answering. They do not ask to be transferred and are not about their own case.",
+ "phrases": [
+  "do you guys open on saturday",
+  "where is the nearest branch located",
+  "what time does this location close today",
+  "are you open on the fourth of july",
+  "what is the name of the person answering",
+  "how can i get to the downtown office",
+  "does the drive thru stay open till six",
+  "i need to find a branch near me",
+  "what time do you close on saturdays",
+  "are you open on christmas day",
+  "who am i speaking with right now",
+  "where is your main office located"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "do you guys open on saturday": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "where is the nearest branch located": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time does this location close today": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "are you open on the fourth of july": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what is the name of the person answering": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "how can i get to the downtown office": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "does the drive thru stay open till six": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need to find a branch near me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time do you close on saturdays": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "are you open on christmas day": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "who am i speaking with right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "where is your main office located": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "do you guys open on saturday": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "where is the nearest branch located": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time does this location close today": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "are you open on the fourth of july": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what is the name of the person answering": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "how can i get to the downtown office": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "does the drive thru stay open till six": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i need to find a branch near me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time do you close on saturdays": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "are you open on christmas day": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "who am i speaking with right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "where is your main office located": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

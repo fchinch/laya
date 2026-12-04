@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Créditos», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye no me pase con créditos que solo tengo una duda urgente de horarios",
+  "aló quiero hablar con el departamento de atención al cliente o alguien que me ayude",
+  "no me conecte con créditos necesito saber si hoy están atendiendo en la oficina",
+  "holaaaa no me pasen con créditos solo me gustaría consultarles la dirección",
+  "quedo atenta no me conecten con créditos por favor contesten si pueden",
+  "necesito que me respondan alguien de la cooperativa no con créditos gracias"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye no me pase con créditos que solo tengo una duda urgente de horarios": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "aló quiero hablar con el departamento de atención al cliente o alguien que me ayude": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me conecte con créditos necesito saber si hoy están atendiendo en la oficina": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "holaaaa no me pasen con créditos solo me gustaría consultarles la dirección": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quedo atenta no me conecten con créditos por favor contesten si pueden": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me respondan alguien de la cooperativa no con créditos gracias": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye no me pase con créditos que solo tengo una duda urgente de horarios": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "aló quiero hablar con el departamento de atención al cliente o alguien que me ayude": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me conecte con créditos necesito saber si hoy están atendiendo en la oficina": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "holaaaa no me pasen con créditos solo me gustaría consultarles la dirección": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "quedo atenta no me conecten con créditos por favor contesten si pueden": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me respondan alguien de la cooperativa no con créditos gracias": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

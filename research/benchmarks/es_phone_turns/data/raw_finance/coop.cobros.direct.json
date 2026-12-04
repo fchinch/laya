@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Cobros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Cobros». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "holaaaa disculpen ¿podrían comunicarme con cobros por favor urgente?",
+  "necesito hablar con cobros ya mismo.",
+  "pase cobros si por favor.",
+  "me pasan cobros.",
+  "alo, cobros por favor.",
+  "¿la atención de cobros que hablan? gracias."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "holaaaa disculpen ¿podrían comunicarme con cobros por favor urgente?": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito hablar con cobros ya mismo.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "pase cobros si por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me pasan cobros.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "alo, cobros por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "¿la atención de cobros que hablan? gracias.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "holaaaa disculpen ¿podrían comunicarme con cobros por favor urgente?": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito hablar con cobros ya mismo.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "pase cobros si por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me pasan cobros.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "alo, cobros por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "¿la atención de cobros que hablan? gracias.": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   }
+  }
+ }
+}

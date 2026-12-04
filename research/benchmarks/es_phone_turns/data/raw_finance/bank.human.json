@@ -1,0 +1,107 @@
+{
+ "name": "bank.human",
+ "menu": "bank",
+ "kind": "human",
+ "intended": "Servicio al cliente",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a un banco, la atiende un agente automático y pide hablar con una persona, un asesor o un ejecutivo, SIN decir de qué área ni para qué.",
+ "phrases": [
+  "buenas tardes le atiende el call center, en qué puedo ayudarle",
+  "oiga si me conectan con un asesor humano enseguida que estoy fuera",
+  "necesito hablar con un gerente o director urgente",
+  "holaa disculpen si me pasan a una persona real",
+  "no sirve este sistema y necesito hablar con un ejecutivo ya",
+  "bueno buenas tardes quiero hablar con alguien del área de atención al cliente",
+  "qué onda díganme si pueden ponerme con un asesor",
+  "disculpen soy cliente y me piden hablar con un ejecutivo",
+  "oye ¿me pasan con un humano para la atención?",
+  "no tengo tiempo para esto solo quiero hablar con un asesor humano ya"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes le atiende el call center, en qué puedo ayudarle": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oiga si me conectan con un asesor humano enseguida que estoy fuera": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito hablar con un gerente o director urgente": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "holaa disculpen si me pasan a una persona real": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no sirve este sistema y necesito hablar con un ejecutivo ya": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "bueno buenas tardes quiero hablar con alguien del área de atención al cliente": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "qué onda díganme si pueden ponerme con un asesor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "disculpen soy cliente y me piden hablar con un ejecutivo": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye ¿me pasan con un humano para la atención?": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no tengo tiempo para esto solo quiero hablar con un asesor humano ya": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes le atiende el call center, en qué puedo ayudarle": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oiga si me conectan con un asesor humano enseguida que estoy fuera": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito hablar con un gerente o director urgente": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "holaa disculpen si me pasan a una persona real": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no sirve este sistema y necesito hablar con un ejecutivo ya": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "bueno buenas tardes quiero hablar con alguien del área de atención al cliente": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "qué onda díganme si pueden ponerme con un asesor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "disculpen soy cliente y me piden hablar con un ejecutivo": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye ¿me pasan con un humano para la atención?": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no tengo tiempo para esto solo quiero hablar con un asesor humano ya": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  }
+ }
+}

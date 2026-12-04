@@ -1,0 +1,99 @@
+{
+ "name": "coop.farewell",
+ "menu": "coop",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas con las que una persona termina una llamada a una cooperativa de ahorro y crédito: se despide, agradece, dice que eso era todo.",
+ "phrases": [
+  "Muchísimas gracias, ya le quedo todo bien registrado, muchas gracias por la atención, hasta luego.",
+  "Gracias, ya me quedó todo claro, quedo en contacto, hasta luego.",
+  "gracias por todo ya me quedo en contacto hasta luego",
+  "Gracias, me fue muy bien, que tenga buena noche, hasta luego.",
+  "Ya le paso todo, muchas gracias por su tiempo, hasta luego.",
+  "mucha gracias ya quedo todo en orden hasta luego",
+  "Gracias por la ayuda, eso era todo, hasta luego.",
+  "Gracias, ya quedo en paz con esto, hasta luego.",
+  "ya le quedo todo muy bien, muchas gracias y saludos",
+  "muchas gracias por su tiempo, eso fue todo, hasta luego"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "Muchísimas gracias, ya le quedo todo bien registrado, muchas gracias por la atención, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, ya me quedó todo claro, quedo en contacto, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, me fue muy bien, que tenga buena noche, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Ya le paso todo, muchas gracias por su tiempo, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "mucha gracias ya quedo todo en orden hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias por la ayuda, eso era todo, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, ya quedo en paz con esto, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ya le quedo todo muy bien, muchas gracias y saludos": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "muchas gracias por su tiempo, eso fue todo, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "Muchísimas gracias, ya le quedo todo bien registrado, muchas gracias por la atención, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, ya me quedó todo claro, quedo en contacto, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, me fue muy bien, que tenga buena noche, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Ya le paso todo, muchas gracias por su tiempo, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "mucha gracias ya quedo todo en orden hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias por la ayuda, eso era todo, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, ya quedo en paz con esto, hasta luego.": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ya le quedo todo muy bien, muchas gracias y saludos": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "muchas gracias por su tiempo, eso fue todo, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

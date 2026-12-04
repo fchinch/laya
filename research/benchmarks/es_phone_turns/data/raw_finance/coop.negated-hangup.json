@@ -1,0 +1,35 @@
+{
+ "name": "coop.negated-hangup",
+ "menu": "coop",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona en una llamada a una cooperativa de ahorro y crédito que pide que NO le cuelguen o aclara que todavía no terminó. Cada una lleva una negación clara.",
+ "phrases": [
+  "no me vaya a colgar, por favor, quiero terminar de explicarle la situación.",
+  "no, no, no me cuelgue todavía que me falta dar datos."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me vaya a colgar, por favor, quiero terminar de explicarle la situación.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no, no, no me cuelgue todavía que me falta dar datos.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me vaya a colgar, por favor, quiero terminar de explicarle la situación.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no, no, no me cuelgue todavía que me falta dar datos.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

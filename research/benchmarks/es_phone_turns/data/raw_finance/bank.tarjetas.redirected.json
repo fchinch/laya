@@ -1,0 +1,234 @@
+{
+ "name": "bank.tarjetas.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Tarjetas",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Banca en línea» y en la misma frase pide o explica que necesita esto: su tarjeta de crédito o débito: activarla, el límite, pagarla, un cargo en la tarjeta, la perdió, se la robaron o quiere bloquearla. Lo que necesita queda claro.",
+ "phrases": [
+  "oye, ¿por qué no me deja usar la banca en línea?",
+  "necesito que me active la tarjeta de crédito",
+  "no puedo ver el límite de la tarjeta aquí",
+  "necesito pagar la tarjeta por teléfono",
+  "¿me cobraron un cargo extra?",
+  "perdí la tarjeta, necesito bloquearla",
+  "me robaron el plástico y quiero denunciarlo",
+  "necesito activar la tarjeta de débito",
+  "necesito ponerle límite a la tarjeta",
+  "necesito pagar mi tarjeta",
+  "necesito saber si hubo un cargo",
+  "necesito bloquear la tarjeta urgentemente",
+  "necesito denunciar el robo de la tarjeta",
+  "necesito activar la tarjeta, gracias",
+  "necesito subir el límite de la tarjeta",
+  "necesito hacerle el pago a la tarjeta",
+  "necesito saber si aparece algún cargo",
+  "necesito que me bloqueen la tarjeta",
+  "necesito reportar que me robaron la tarjeta",
+  "necesito activar mi tarjeta de crédito ya",
+  "necesito aumentar el límite de mi tarjeta",
+  "necesito pagar mi tarjeta de crédito",
+  "necesito ver si hubo algún cargo en la tarjeta",
+  "necesito que me bloqueen la tarjeta",
+  "necesito denunciar que se me robaron la tarjeta"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye, ¿por qué no me deja usar la banca en línea?": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me active la tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no puedo ver el límite de la tarjeta aquí": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar la tarjeta por teléfono": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "¿me cobraron un cargo extra?": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "perdí la tarjeta, necesito bloquearla": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "me robaron el plástico y quiero denunciarlo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar la tarjeta de débito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito ponerle límite a la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito saber si hubo un cargo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito bloquear la tarjeta urgentemente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito denunciar el robo de la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar la tarjeta, gracias": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito subir el límite de la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito hacerle el pago a la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito saber si aparece algún cargo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito que me bloqueen la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito reportar que me robaron la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar mi tarjeta de crédito ya": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito aumentar el límite de mi tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito ver si hubo algún cargo en la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito denunciar que se me robaron la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye, ¿por qué no me deja usar la banca en línea?": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me active la tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no puedo ver el límite de la tarjeta aquí": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar la tarjeta por teléfono": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "¿me cobraron un cargo extra?": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "perdí la tarjeta, necesito bloquearla": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "me robaron el plástico y quiero denunciarlo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar la tarjeta de débito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito ponerle límite a la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito saber si hubo un cargo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito bloquear la tarjeta urgentemente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito denunciar el robo de la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar la tarjeta, gracias": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito subir el límite de la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito hacerle el pago a la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito saber si aparece algún cargo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito que me bloqueen la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito reportar que me robaron la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar mi tarjeta de crédito ya": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito aumentar el límite de mi tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta de crédito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito ver si hubo algún cargo en la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito denunciar que se me robaron la tarjeta": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  }
+ }
+}

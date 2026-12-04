@@ -1,0 +1,107 @@
+{
+ "name": "coop.cobros.indirect",
+ "menu": "coop",
+ "kind": "indirect",
+ "intended": "Cobros",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: pagos atrasados, mora, un arreglo de pago, o una llamada de cobro que recibió. Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "hola buenos días mi nombre es juan y mi cuenta tiene mucho retraso",
+  "señora necesito hacer un arreglo con la mora urgente",
+  "no puedo pagar todo el mes pero ayúdeme con la situación",
+  "tengo llamadas de cobranza y estoy muy preocupado",
+  "por favor dígame cuánto me falta para saldar mi deuda",
+  "soy luis y necesito renegociar mis pagos ya",
+  "no sé qué hacer con las llamadas constantes",
+  "necesito saber si puedo pagar a plazos desde este mes",
+  "estoy pasando por una situación económica y necesito ayuda con la deuda",
+  "mi cuenta está en mora y quiero saber cómo arreglarlo antes de que me cobren"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola buenos días mi nombre es juan y mi cuenta tiene mucho retraso": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "señora necesito hacer un arreglo con la mora urgente": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no puedo pagar todo el mes pero ayúdeme con la situación": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "tengo llamadas de cobranza y estoy muy preocupado": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "por favor dígame cuánto me falta para saldar mi deuda": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "soy luis y necesito renegociar mis pagos ya": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no sé qué hacer con las llamadas constantes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber si puedo pagar a plazos desde este mes": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "estoy pasando por una situación económica y necesito ayuda con la deuda": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "mi cuenta está en mora y quiero saber cómo arreglarlo antes de que me cobren": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola buenos días mi nombre es juan y mi cuenta tiene mucho retraso": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "señora necesito hacer un arreglo con la mora urgente": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no puedo pagar todo el mes pero ayúdeme con la situación": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   },
+   "tengo llamadas de cobranza y estoy muy preocupado": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "por favor dígame cuánto me falta para saldar mi deuda": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "soy luis y necesito renegociar mis pagos ya": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no sé qué hacer con las llamadas constantes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber si puedo pagar a plazos desde este mes": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "estoy pasando por una situación económica y necesito ayuda con la deuda": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "mi cuenta está en mora y quiero saber cómo arreglarlo antes de que me cobren": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  }
+ }
+}

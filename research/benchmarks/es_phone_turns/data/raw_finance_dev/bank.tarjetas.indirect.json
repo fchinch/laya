@@ -1,0 +1,107 @@
+{
+ "name": "bank.tarjetas.indirect",
+ "menu": "bank",
+ "kind": "indirect",
+ "intended": "Tarjetas",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a un banco por esto: su tarjeta de crédito o débito: activarla, el límite, pagarla, un cargo en la tarjeta, la perdió, se la robaron o quiere bloquearla. Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "hola necesito que me habiliten el limite de mi visa",
+  "por favor me sacan la tarjeta de credito porque se me cayó",
+  "necesito consultar un cargo raro que me cobraron ayer",
+  "quiero bloquear el plástico que le entregaron a mi hijo",
+  "ayuda urgente que me robaron el débito",
+  "me están cobrando un monto que no corresponde a nada",
+  "necesito que me quiten el pin para que no la use",
+  "mi tarjeta no me deja hacer compras y no entiendo",
+  "necesito activar mi tarjeta porque ya vence",
+  "quiero avisarte que encontré el plástico y no lo quiero"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola necesito que me habiliten el limite de mi visa": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "por favor me sacan la tarjeta de credito porque se me cayó": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito consultar un cargo raro que me cobraron ayer": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero bloquear el plástico que le entregaron a mi hijo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "ayuda urgente que me robaron el débito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "me están cobrando un monto que no corresponde a nada": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito que me quiten el pin para que no la use": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "mi tarjeta no me deja hacer compras y no entiendo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar mi tarjeta porque ya vence": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero avisarte que encontré el plástico y no lo quiero": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola necesito que me habiliten el limite de mi visa": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "por favor me sacan la tarjeta de credito porque se me cayó": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito consultar un cargo raro que me cobraron ayer": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero bloquear el plástico que le entregaron a mi hijo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "ayuda urgente que me robaron el débito": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "me están cobrando un monto que no corresponde a nada": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito que me quiten el pin para que no la use": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "mi tarjeta no me deja hacer compras y no entiendo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito activar mi tarjeta porque ya vence": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "quiero avisarte que encontré el plástico y no lo quiero": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   }
+  }
+ }
+}

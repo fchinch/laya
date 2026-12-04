@@ -1,0 +1,107 @@
+{
+ "name": "coop.creditos.indirect",
+ "menu": "coop",
+ "kind": "indirect",
+ "intended": "Créditos",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: un préstamo de socio: pedirlo, los requisitos para su caso, el desembolso o la cuota de este mes (no pagos atrasados ni mora). Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "buenas tardes, quería saber si ahora sí aprueban mi préstamo de socio porque me urgieron para pagar una deuda urgente que no se podía posponer",
+  "necesito saber cuáles son los requisitos adicionales para mi caso porque tengo un préstamo anterior con ustedes pero quiero renovar el de socio",
+  "quisiera saber cuál es el desembolso para este mes de mi cuota de socio ya que el banco tardó tanto que llegué tarde y no cobraron",
+  "olvidé mencionar que necesito el préstamo de socio para arreglar unos detalles del trabajo que se complicaron en el último momento",
+  "quién me puede explicar los requisitos exactos del préstamo de socio para el mes de julio porque no me dejaron liquidar todo a tiempo",
+  "tengo un problema con mi solicitud de préstamo de socio ya que me dijeron que no había garantías suficientes pero ya cambiaron la situación",
+  "necesito saber si ya envié los requisitos del préstamo de socio o si todavía me faltan documentos porque el banco ya cobró la cuota",
+  "quién me dice cuál es el desembolso exacto para mi préstamo de socio porque se me está complicando mucho con los gastos en el mes que viene",
+  "necesito el préstamo de socio urgentemente porque se me cayó el equipo de trabajo y tuve que pagar una multa que no estaba en el presupuesto",
+  "tengo un caso pendiente del préstamo de socio y quería saber si falta algún requisito extra porque ya me dieron fecha de aprobación"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes, quería saber si ahora sí aprueban mi préstamo de socio porque me urgieron para pagar una deuda urgente que no se podía posponer": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber cuáles son los requisitos adicionales para mi caso porque tengo un préstamo anterior con ustedes pero quiero renovar el de socio": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quisiera saber cuál es el desembolso para este mes de mi cuota de socio ya que el banco tardó tanto que llegué tarde y no cobraron": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "olvidé mencionar que necesito el préstamo de socio para arreglar unos detalles del trabajo que se complicaron en el último momento": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quién me puede explicar los requisitos exactos del préstamo de socio para el mes de julio porque no me dejaron liquidar todo a tiempo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "tengo un problema con mi solicitud de préstamo de socio ya que me dijeron que no había garantías suficientes pero ya cambiaron la situación": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber si ya envié los requisitos del préstamo de socio o si todavía me faltan documentos porque el banco ya cobró la cuota": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quién me dice cuál es el desembolso exacto para mi préstamo de socio porque se me está complicando mucho con los gastos en el mes que viene": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito el préstamo de socio urgentemente porque se me cayó el equipo de trabajo y tuve que pagar una multa que no estaba en el presupuesto": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "tengo un caso pendiente del préstamo de socio y quería saber si falta algún requisito extra porque ya me dieron fecha de aprobación": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes, quería saber si ahora sí aprueban mi préstamo de socio porque me urgieron para pagar una deuda urgente que no se podía posponer": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber cuáles son los requisitos adicionales para mi caso porque tengo un préstamo anterior con ustedes pero quiero renovar el de socio": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "quisiera saber cuál es el desembolso para este mes de mi cuota de socio ya que el banco tardó tanto que llegué tarde y no cobraron": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "olvidé mencionar que necesito el préstamo de socio para arreglar unos detalles del trabajo que se complicaron en el último momento": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quién me puede explicar los requisitos exactos del préstamo de socio para el mes de julio porque no me dejaron liquidar todo a tiempo": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   },
+   "tengo un problema con mi solicitud de préstamo de socio ya que me dijeron que no había garantías suficientes pero ya cambiaron la situación": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "necesito saber si ya envié los requisitos del préstamo de socio o si todavía me faltan documentos porque el banco ya cobró la cuota": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "quién me dice cuál es el desembolso exacto para mi préstamo de socio porque se me está complicando mucho con los gastos en el mes que viene": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito el préstamo de socio urgentemente porque se me cayó el equipo de trabajo y tuve que pagar una multa que no estaba en el presupuesto": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "tengo un caso pendiente del préstamo de socio y quería saber si falta algún requisito extra porque ya me dieron fecha de aprobación": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

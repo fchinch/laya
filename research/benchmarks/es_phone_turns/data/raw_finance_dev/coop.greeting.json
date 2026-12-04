@@ -1,0 +1,107 @@
+{
+ "name": "coop.greeting",
+ "menu": "coop",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de lo que dice una persona al empezar una llamada a una cooperativa de ahorro y crédito o a mitad de ella sin pedir nada todavía: saludos, «¿me escucha?», «un momentito», frases a medias.",
+ "phrases": [
+  "buenas tardes, ¿me escucha, por favor?",
+  "diga, cooperativa ahorro y crédito, aquí atiendo.",
+  "hola, ¿podrían atenderme un momento?",
+  "buenas, soy cliente y quiero pedir ayuda.",
+  "un momentito, ¿me oye?",
+  "sí, soy yo, ¿están ahí?",
+  "buenas tardes, ¿me da atención?",
+  "sí, hola, ¿me oye, por favor?",
+  "buenas tardes, ¿me escucha?",
+  "sí, hola, ¿me escuchan?"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes, ¿me escucha, por favor?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, cooperativa ahorro y crédito, aquí atiendo.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola, ¿podrían atenderme un momento?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas, soy cliente y quiero pedir ayuda.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "un momentito, ¿me oye?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "sí, soy yo, ¿están ahí?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, ¿me da atención?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "sí, hola, ¿me oye, por favor?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, ¿me escucha?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "sí, hola, ¿me escuchan?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes, ¿me escucha, por favor?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, cooperativa ahorro y crédito, aquí atiendo.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola, ¿podrían atenderme un momento?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas, soy cliente y quiero pedir ayuda.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "un momentito, ¿me oye?": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "sí, soy yo, ¿están ahí?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, ¿me da atención?": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "sí, hola, ¿me oye, por favor?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, ¿me escucha?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "sí, hola, ¿me escuchan?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

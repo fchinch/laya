@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Banca en línea», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "no me manden a la banca en línea ya que quiero una pregunta general y hablar con alguien.",
+  "no me pase con banca en línea, solo me atendió y quiero ver sus horarios.",
+  "no me conecte con banca en línea, solo necesito información general sobre el horario.",
+  "quiero hablar con quien me atendió, no con la banca en línea por favor.",
+  "no me mande a la banca en línea, solo quiero hacer una pregunta general y hablar con quien atiende.",
+  "no me conecte con banca en línea, solo necesito que me atiendan por favor."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me manden a la banca en línea ya que quiero una pregunta general y hablar con alguien.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me pase con banca en línea, solo me atendió y quiero ver sus horarios.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me conecte con banca en línea, solo necesito información general sobre el horario.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quiero hablar con quien me atendió, no con la banca en línea por favor.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me mande a la banca en línea, solo quiero hacer una pregunta general y hablar con quien atiende.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me conecte con banca en línea, solo necesito que me atiendan por favor.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me manden a la banca en línea ya que quiero una pregunta general y hablar con alguien.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me pase con banca en línea, solo me atendió y quiero ver sus horarios.": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me conecte con banca en línea, solo necesito información general sobre el horario.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quiero hablar con quien me atendió, no con la banca en línea por favor.": {
+    "label": "Servicio al cliente",
+    "raw": "{\n  \"label\": \"Servicio al cliente\"\n}"
+   },
+   "no me mande a la banca en línea, solo quiero hacer una pregunta general y hablar con quien atiende.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me conecte con banca en línea, solo necesito que me atiendan por favor.": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  }
+ }
+}

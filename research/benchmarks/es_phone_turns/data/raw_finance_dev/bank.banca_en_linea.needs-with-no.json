@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.needs-with-no",
+ "menu": "bank",
+ "kind": "needs-with-no",
+ "intended": "Banca en línea",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco por esto: la app o la banca en línea: usuario, contraseña, token, no puede entrar o la app falla (no dinero que no llegó). En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "me pone en blanco la pantalla y no entra la app o nunca me entra",
+  "ya probé todo y no me ha dejado entrar a la banca en línea",
+  "me pide el token pero no me deja dar click y no me funciona el celular",
+  "digame cómo soluciono esto porque nunca me entra a la app del banco",
+  "no puedo entrar con la contraseña que usé y no me ha llegado la transferencia",
+  "está cargando para siempre y no me muestra la pantalla de la cuenta, ayúdeme"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "me pone en blanco la pantalla y no entra la app o nunca me entra": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "ya probé todo y no me ha dejado entrar a la banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "me pide el token pero no me deja dar click y no me funciona el celular": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "digame cómo soluciono esto porque nunca me entra a la app del banco": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "no puedo entrar con la contraseña que usé y no me ha llegado la transferencia": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "está cargando para siempre y no me muestra la pantalla de la cuenta, ayúdeme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "me pone en blanco la pantalla y no entra la app o nunca me entra": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "ya probé todo y no me ha dejado entrar a la banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "me pide el token pero no me deja dar click y no me funciona el celular": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "digame cómo soluciono esto porque nunca me entra a la app del banco": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "no puedo entrar con la contraseña que usé y no me ha llegado la transferencia": {
+    "label": "Banca en línea",
+    "raw": "{\n  \"label\": \"Banca en línea\"\n}"
+   },
+   "está cargando para siempre y no me muestra la pantalla de la cuenta, ayúdeme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}

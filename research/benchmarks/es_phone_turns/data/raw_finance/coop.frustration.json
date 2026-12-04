@@ -1,0 +1,89 @@
+{
+ "name": "coop.frustration",
+ "menu": "coop",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona MOLESTA con el agente automático de una cooperativa de ahorro y crédito: reclama que no entiende o que repite lo mismo. NO pide una persona, NO pide un área y NO se despide.",
+ "phrases": [
+  "oye si me escuchás vos no tenés el audio en el otro lado porque me estoy repitiendo igual",
+  "bueno escuchame bien por favor es la tercera vez que me dicen lo mismo en cinco minutos",
+  "mire ya no le voy a insistir porque claramente nadie me escucha en esa máquina",
+  "la atención está muy mal vos me leés mal o no entendés nada de lo que te digo",
+  "qué lata que te llame la cuenta bancaria de nuevo porque me está volviendo loco",
+  "no entiendo nada que me dice porque ya me lo dijo tres veces atrás",
+  "oye hablame con alguien que sepa esto porque con vos ya se acabó la paciencia",
+  "bueno igual va a seguir repitiendo lo mismo si seguís hablando con esta voz mal programada"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye si me escuchás vos no tenés el audio en el otro lado porque me estoy repitiendo igual": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "bueno escuchame bien por favor es la tercera vez que me dicen lo mismo en cinco minutos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mire ya no le voy a insistir porque claramente nadie me escucha en esa máquina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "la atención está muy mal vos me leés mal o no entendés nada de lo que te digo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "qué lata que te llame la cuenta bancaria de nuevo porque me está volviendo loco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no entiendo nada que me dice porque ya me lo dijo tres veces atrás": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye hablame con alguien que sepa esto porque con vos ya se acabó la paciencia": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "bueno igual va a seguir repitiendo lo mismo si seguís hablando con esta voz mal programada": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye si me escuchás vos no tenés el audio en el otro lado porque me estoy repitiendo igual": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "bueno escuchame bien por favor es la tercera vez que me dicen lo mismo en cinco minutos": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "mire ya no le voy a insistir porque claramente nadie me escucha en esa máquina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "la atención está muy mal vos me leés mal o no entendés nada de lo que te digo": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "qué lata que te llame la cuenta bancaria de nuevo porque me está volviendo loco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no entiendo nada que me dice porque ya me lo dijo tres veces atrás": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "oye hablame con alguien que sepa esto porque con vos ya se acabó la paciencia": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "bueno igual va a seguir repitiendo lo mismo si seguís hablando con esta voz mal programada": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

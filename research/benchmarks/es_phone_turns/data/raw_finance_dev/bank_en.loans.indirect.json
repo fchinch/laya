@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.loans.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Loans",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: a personal, home or car loan: applying, the requirements for their case, disbursement, the loan balance or installment (not late payments). They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "i need a home equity loan for some home repairs and i want to know if my credit score is high enough to qualify",
+  "my car loan payment is due on the first of the month and i was wondering when the money will be coming out of my account",
+  "i am planning to buy a new truck soon and want to see how much i can borrow before i start looking at dealerships",
+  "my current car is a total loss from an accident and i am trying to figure out how the settlement will cover the new loan balance",
+  "i am looking to consolidate some credit card debt into a personal loan and need to know what the current interest rates are",
+  "i have been paying my loan installments on time for the last two years but i keep getting these strange notices in the mail",
+  "i need to borrow money to pay for my son's college tuition and want to know what the requirements are for student loans",
+  "i have a home loan and want to find out how to make an extra payment this month to lower the principal balance",
+  "the bank approved my loan application but i haven't received the check yet and i need the funds urgently",
+  "i am self employed and my income fluctuates a lot so i want to make sure i can afford the monthly payments"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i need a home equity loan for some home repairs and i want to know if my credit score is high enough to qualify": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "my car loan payment is due on the first of the month and i was wondering when the money will be coming out of my account": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i am planning to buy a new truck soon and want to see how much i can borrow before i start looking at dealerships": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "my current car is a total loss from an accident and i am trying to figure out how the settlement will cover the new loan balance": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i am looking to consolidate some credit card debt into a personal loan and need to know what the current interest rates are": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i have been paying my loan installments on time for the last two years but i keep getting these strange notices in the mail": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to borrow money to pay for my son's college tuition and want to know what the requirements are for student loans": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i have a home loan and want to find out how to make an extra payment this month to lower the principal balance": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "the bank approved my loan application but i haven't received the check yet and i need the funds urgently": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i am self employed and my income fluctuates a lot so i want to make sure i can afford the monthly payments": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i need a home equity loan for some home repairs and i want to know if my credit score is high enough to qualify": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "my car loan payment is due on the first of the month and i was wondering when the money will be coming out of my account": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "i am planning to buy a new truck soon and want to see how much i can borrow before i start looking at dealerships": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "my current car is a total loss from an accident and i am trying to figure out how the settlement will cover the new loan balance": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i am looking to consolidate some credit card debt into a personal loan and need to know what the current interest rates are": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i have been paying my loan installments on time for the last two years but i keep getting these strange notices in the mail": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i need to borrow money to pay for my son's college tuition and want to know what the requirements are for student loans": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i have a home loan and want to find out how to make an extra payment this month to lower the principal balance": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "the bank approved my loan application but i haven't received the check yet and i need the funds urgently": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "i am self employed and my income fluctuates a lot so i want to make sure i can afford the monthly payments": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   }
+  }
+ }
+}

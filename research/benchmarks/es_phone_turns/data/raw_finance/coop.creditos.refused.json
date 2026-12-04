@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Créditos», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye amiga no me pasen con credito solo me queria preguntar la hora y la direccion de una agencia",
+  "no me vayan a poner con créditos por favor me contesta quien me atendio ayer si pueden",
+  "buenas tardes a ver si me pasan con alguien que atienda o sino me dicen si es urgente",
+  "no pongan con credito que yo solo pregunto si abren a las cinco o si tienen otra sucursal",
+  "disculpe no me pongan con credito de antemano solo quiero saber la dirección de la oficina mas cercana",
+  "no me metan con credito porfavor solo quiero hablar con quien me atendió la ultima vez gracias"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye amiga no me pasen con credito solo me queria preguntar la hora y la direccion de una agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me vayan a poner con créditos por favor me contesta quien me atendio ayer si pueden": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes a ver si me pasan con alguien que atienda o sino me dicen si es urgente": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no pongan con credito que yo solo pregunto si abren a las cinco o si tienen otra sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpe no me pongan con credito de antemano solo quiero saber la dirección de la oficina mas cercana": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me metan con credito porfavor solo quiero hablar con quien me atendió la ultima vez gracias": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye amiga no me pasen con credito solo me queria preguntar la hora y la direccion de una agencia": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me vayan a poner con créditos por favor me contesta quien me atendio ayer si pueden": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "buenas tardes a ver si me pasan con alguien que atienda o sino me dicen si es urgente": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no pongan con credito que yo solo pregunto si abren a las cinco o si tienen otra sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpe no me pongan con credito de antemano solo quiero saber la dirección de la oficina mas cercana": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me metan con credito porfavor solo quiero hablar con quien me atendió la ultima vez gracias": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

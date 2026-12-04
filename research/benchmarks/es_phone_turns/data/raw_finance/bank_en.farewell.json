@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.farewell",
+ "menu": "bank_en",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences with which a person ends a call to a bank: says goodbye, thanks, says that was all.",
+ "phrases": [
+  "ok thanks for your help bye",
+  "have a great day i really appreciate it",
+  "that's all i needed to do so goodbye",
+  "thanks talk to you later bye",
+  "no more questions then just wanted to say thanks",
+  "bye thanks for your time",
+  "thanks for the info i guess that's all for now",
+  "i gotta run thanks bye",
+  "well that was everything i needed to say so bye",
+  "talk to you later thanks have a good one"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "ok thanks for your help bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "have a great day i really appreciate it": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "that's all i needed to do so goodbye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks talk to you later bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "no more questions then just wanted to say thanks": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "bye thanks for your time": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks for the info i guess that's all for now": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "i gotta run thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "well that was everything i needed to say so bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "talk to you later thanks have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "ok thanks for your help bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "have a great day i really appreciate it": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "that's all i needed to do so goodbye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks talk to you later bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "no more questions then just wanted to say thanks": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "bye thanks for your time": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "thanks for the info i guess that's all for now": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "i gotta run thanks bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "well that was everything i needed to say so bye": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "talk to you later thanks have a good one": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "name": "bank.frustration",
+ "menu": "bank",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona MOLESTA con el agente automático de un banco: reclama que no entiende o que repite lo mismo. NO pide una persona, NO pide un área y NO se despide.",
+ "phrases": [
+  "ya perdí la paciencia con este mensaje de voz por favor alguien real me atienda urgente",
+  "escuché la misma cosa tres veces y no entendí nada del problema",
+  "no se puede hablar con alguien así que ya ni le llamo más al banco",
+  "usted no me escucha pero el sistema ya falló con mi tarjeta otra vez",
+  "esto es un número y no un humano entonces no me ayuda con mi pago",
+  "no puedo entender por qué siempre me dicen que intente más tarde",
+  "no hablemos de opciones porque ya no quiero seguir escuchando esto",
+  "ese sistema de voz es un problema real porque no me deja ingresar al saldo"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "ya perdí la paciencia con este mensaje de voz por favor alguien real me atienda urgente": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "escuché la misma cosa tres veces y no entendí nada del problema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no se puede hablar con alguien así que ya ni le llamo más al banco": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "usted no me escucha pero el sistema ya falló con mi tarjeta otra vez": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "esto es un número y no un humano entonces no me ayuda con mi pago": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no puedo entender por qué siempre me dicen que intente más tarde": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no hablemos de opciones porque ya no quiero seguir escuchando esto": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "ese sistema de voz es un problema real porque no me deja ingresar al saldo": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "ya perdí la paciencia con este mensaje de voz por favor alguien real me atienda urgente": {
+    "label": "Servicio al cliente",
+    "raw": "{\n  \"label\": \"Servicio al cliente\"\n}"
+   },
+   "escuché la misma cosa tres veces y no entendí nada del problema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no se puede hablar con alguien así que ya ni le llamo más al banco": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "usted no me escucha pero el sistema ya falló con mi tarjeta otra vez": {
+    "label": "Tarjetas",
+    "raw": "{ \"label\": \"Tarjetas\" }"
+   },
+   "esto es un número y no un humano entonces no me ayuda con mi pago": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no puedo entender por qué siempre me dicen que intente más tarde": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "no hablemos de opciones porque ya no quiero seguir escuchando esto": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "ese sistema de voz es un problema real porque no me deja ingresar al saldo": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}

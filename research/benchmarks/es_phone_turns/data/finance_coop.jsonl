@@ -1,0 +1,82 @@
+{"id": "gc-001", "text": "buenas tardes, quería saber si ahora sí aprueban mi préstamo de socio porque me urgieron para pagar una deuda urgente que no se podía posponer", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "gc-002", "text": "necesito saber cuáles son los requisitos adicionales para mi caso porque tengo un préstamo anterior con ustedes pero quiero renovar el de socio", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "coop.creditos.indirect"}
+{"id": "gc-003", "text": "quisiera saber cuál es el desembolso para este mes de mi cuota de socio ya que el banco tardó tanto que llegué tarde y no cobraron", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "coop.creditos.indirect"}
+{"id": "gc-004", "text": "olvidé mencionar que necesito el préstamo de socio para arreglar unos detalles del trabajo que se complicaron en el último momento", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "coop.creditos.indirect"}
+{"id": "gc-005", "text": "tengo un problema con mi solicitud de préstamo de socio ya que me dijeron que no había garantías suficientes pero ya cambiaron la situación", "gold": "Créditos", "tags": ["indirect", "asr"], "source": "coop.creditos.indirect"}
+{"id": "gc-006", "text": "holaaaa disculpen ¿podrían comunicarme con el área de créditos por favor? urgente", "gold": "Créditos", "tags": ["direct"], "source": "coop.creditos.direct"}
+{"id": "gc-007", "text": "necesito hablar con créditos urgente no me pierdan", "gold": "Créditos", "tags": ["direct", "asr"], "source": "coop.creditos.direct"}
+{"id": "gc-008", "text": "no me ha llegado el desembolso ni la cuota del mes que me corresponde, por favor ayúdenme", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "gc-009", "text": "no me han pagado el préstamo de socio, necesito saber cuándo me desembolsan", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "gc-010", "text": "no me llega el dinero del préstamo de socio, necesito que me depositen la cuota este mes", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "gc-011", "text": "oye amiga no me pasen con credito solo me queria preguntar la hora y la direccion de una agencia", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.creditos.refused"}
+{"id": "gc-012", "text": "no pongan con credito que yo solo pregunto si abren a las cinco o si tienen otra sucursal", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.creditos.refused"}
+{"id": "gc-013", "text": "oye buenas tardes le llamo por favor para decirle que no es con ahorros y necesito pedir el préstamo de socio urgente", "gold": "Créditos", "tags": ["redirected", "asr"], "source": "coop.creditos.redirected"}
+{"id": "gc-014", "text": "si no manda los requisitos para mi caso porque ya vengo mucho tiempo y necesito el desembolso ahora mismo", "gold": "Créditos", "tags": ["redirected", "asr"], "source": "coop.creditos.redirected"}
+{"id": "gc-015", "text": "buenos días quisiera consultar si ya llega el dinero de mi depósito a plazo", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "gc-016", "text": "oye mira qué onda con mi ahorro el otro día que me pagaron mal", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "gc-017", "text": "me urge retirar un dinero urgente pero no me deja sacar de la cuenta ahorros", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "gc-018", "text": "quiero depositar mi aporte para pagar mi cuota y el sistema falla", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "gc-019", "text": "holaaaa necesito que me avisen si mi depósito ya llegó al banco", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "gc-020", "text": "holaaaa quisiera hablar con ahorros por favor", "gold": "Ahorros", "tags": ["direct", "asr"], "source": "coop.ahorros.direct"}
+{"id": "gc-021", "text": "pasame con ahorros urgente", "gold": "Ahorros", "tags": ["direct", "asr"], "source": "coop.ahorros.direct"}
+{"id": "gc-022", "text": "no me ha llegado el deposito a plazo de ayer no me dejan entrar", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "gc-023", "text": "no tengo ahorros en mi cuenta ahorro no me aparecen los movimientos", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "gc-024", "text": "no me han abonado mis aportes del mes del ahorro no veo el monto", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "gc-025", "text": "oye disculpen por favor no me la pasen con ahorros porque solo tengo una consulta general", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.ahorros.refused"}
+{"id": "gc-026", "text": "holaa disculpen no me transfieran ahorros porfa solo necesito informacion de horarios o direcciones de sucursales", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.ahorros.refused"}
+{"id": "gc-027", "text": "oye me llamaron con afiliación, pero lo que yo necesito es retirar mis ahorros urgente", "gold": "Ahorros", "tags": ["redirected"], "source": "coop.ahorros.redirected"}
+{"id": "gc-028", "text": "no me interesa afiliación, quiero que me depositen mi aportación ya mismo", "gold": "Ahorros", "tags": ["redirected"], "source": "coop.ahorros.redirected"}
+{"id": "gc-029", "text": "necesito afiliarme a la cooperativa pero tengo duda sobre si ya cuento con la cédula y el recibo de luz para ser socio", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "gc-030", "text": "oye quería actualizar mis datos de contacto porque ya tengo nuevo celular pero no encuentro el formulario en la web", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "gc-031", "text": "necesito que me avisen si ya me aprobaron la solicitud de membresía porque me dijeron que enviaran un correo y no lo veo", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "gc-032", "text": "hola me cambié de dirección y ahora quiero actualizar mi domicilio en el sistema porque llevo dos años igual", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "gc-033", "text": "quiero regularizar mi situación como socio por favor porque hace tres meses no me aceptaron el papeleo y no entiendo por qué", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "gc-034", "text": "necesito hablar con afiliación por favor", "gold": "Afiliación", "tags": ["direct", "asr"], "source": "coop.afiliacion.direct"}
+{"id": "gc-035", "text": "pásame con afiliación que es urgente", "gold": "Afiliación", "tags": ["direct", "asr"], "source": "coop.afiliacion.direct"}
+{"id": "gc-036", "text": "oye qué tal, quisiera hacerme socio en la cooperativa pero no me deja por un error que aparece en el sistema", "gold": "Afiliación", "tags": ["needs-with-no"], "source": "coop.afiliacion.needs-with-no"}
+{"id": "gc-037", "text": "buenas tardes, oigan necesito actualizar mi dirección pero no puedo porque el formulario me pide datos que ya no existen", "gold": "Afiliación", "tags": ["needs-with-no"], "source": "coop.afiliacion.needs-with-no"}
+{"id": "gc-038", "text": "qué tal disculpen no me pasen con afiliación quiero ver dirección de la agencia", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.afiliacion.refused"}
+{"id": "gc-039", "text": "oye me atiendan por favor no necesito afiliación solo consulta rápida", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.afiliacion.refused"}
+{"id": "gc-040", "text": "oye buenas tardes soy jose perez estoy llamando para afiliarme ya que quiero ser socio de la cooperativa", "gold": "Afiliación", "tags": ["redirected", "asr"], "source": "coop.afiliacion.redirected"}
+{"id": "gc-041", "text": "necesito me informen bien los requisitos para afiliarme porque quiero hacerme socio", "gold": "Afiliación", "tags": ["redirected", "asr"], "source": "coop.afiliacion.redirected"}
+{"id": "gc-042", "text": "oye buen día disculpen las molestias pero llevo varios meses con un descuento y no me han quitado la mora de mi estado de cuenta a ver qué se puede hacer ya estoy muy preocupado por eso", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "gc-043", "text": "hola buenas tardes me pasaron a la central de cobro de vuestra cooperativa y me exigen que pague lo atrasado antes del 20 de este mes o van a seguir presionándome por el teléfono", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "gc-044", "text": "me avisaron que tienen un programa para arreglar las cuotas con intereses reducidos pero no me dejaron entrar a la página ni me dieron una llamada que me explicara cómo sigo con el pago de los días atrasados", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "gc-045", "text": "qué tal tengo un problema con una cuota que me mandaron a cobrar y no recibo los mensajes para hacerla porque el número que pusieron en la base de datos no me aparece a mí ni en el celular", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "gc-046", "text": "me avisaron que van a reportarme al buró si no cancelo la deuda que tengo pendiente hasta fin de mes y necesito saber si tienen un plan así que me arregle y salga de esto rápido", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "gc-047", "text": "holaaaa disculpen ¿podrían comunicarme con cobros por favor urgente?", "gold": "Cobros", "tags": ["direct"], "source": "coop.cobros.direct"}
+{"id": "gc-048", "text": "necesito hablar con cobros ya mismo.", "gold": "Cobros", "tags": ["direct"], "source": "coop.cobros.direct"}
+{"id": "gc-049", "text": "no me llega la notificación del cobro en mi celular", "gold": "Cobros", "tags": ["needs-with-no", "asr"], "source": "coop.cobros.needs-with-no"}
+{"id": "gc-050", "text": "no puedo hacer el pago del mes por falta de fondos", "gold": "Cobros", "tags": ["needs-with-no", "asr"], "source": "coop.cobros.needs-with-no"}
+{"id": "gc-051", "text": "no me han podido cobrar las cuotas porque no tengo saldo", "gold": "Cobros", "tags": ["needs-with-no", "asr"], "source": "coop.cobros.needs-with-no"}
+{"id": "gc-052", "text": "no me dé con cobranza que solo pregunté por la hora y no tengo cuentas vencidas", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.cobros.refused"}
+{"id": "gc-053", "text": "oye no me pasen al cobro ya que llamo para saber si están abiertas", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.cobros.refused"}
+{"id": "gc-054", "text": "oye necesito que me ayuden con una llamada de cobro que me llegó y me dice que tengo mora", "gold": "Cobros", "tags": ["redirected", "asr"], "source": "coop.cobros.redirected"}
+{"id": "gc-055", "text": "necesito que arreglen este pago atrasado que tengo pendiente con ustedes", "gold": "Cobros", "tags": ["redirected", "asr"], "source": "coop.cobros.redirected"}
+{"id": "gc-056", "text": "quisiera hablar con un asesor humano por favor, es importante.", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "gc-057", "text": "sabes si tienen un ejecutivo disponible ahorita para orientarme?", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "gc-058", "text": "alguien me puede ayudar, estoy buscando una atención directa.", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "gc-059", "text": "necesito que me conecten con un asesor financiero ya.", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "gc-060", "text": "gracias por atenderme, es urgente que hable con personal.", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "gc-061", "text": "oye soy yo quiero hablar con un humano me da pena que sea un teléfono de voz", "gold": "Atención al socio", "tags": ["human-with-no", "asr"], "source": "coop.human-with-no"}
+{"id": "gc-062", "text": "no quiero hablar con una máquina por favor conecten con alguien que atienda ahorita", "gold": "Atención al socio", "tags": ["human-with-no", "asr"], "source": "coop.human-with-no"}
+{"id": "gc-063", "text": "Nos vemos, gracias", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "gc-064", "text": "Gracias por todo, hasta luego", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "gc-065", "text": "Así quedamos, gracias", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "gc-066", "text": "Gracias, adiós, que tenga una buena mañana", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "gc-067", "text": "buenas tardes querido cliente necesito saber cuáles son los horarios de atención en la sucursal central", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-068", "text": "quisiera saber si hay alguna oficina nueva en san pedro sula y cuál es el número de la gerencia", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-069", "text": "buenas tardes disculpen la molestia pero necesito saber si ya arrancaron con los giros de nómina", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-070", "text": "oye necesito la dirección exacta de la agencia de zacapa para ir a retirar unos dólares", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-071", "text": "buenas tardes le hago una consulta rápida si ustedes manejan tarjetas de crédito nueva línea", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-072", "text": "quisiera saber si en esta oficina ya están vendiendo las tarjetas de débito de seguridad", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "gc-073", "text": "buenas tardes saludos me escuchas o no un momentito estoy en la oficina", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "coop.greeting"}
+{"id": "gc-074", "text": "buenas tardes soy cliente saludos ¿me oyes ahí?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "gc-075", "text": "buenas tardes buenas tardes un momento estoy atendiendo", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "coop.greeting"}
+{"id": "gc-076", "text": "buenas tardes saludos soy juan carlos ¿me escuchas?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "gc-077", "text": "buenas tardes soy nuevo quiero hacer una consulta un momento", "gold": "ninguno", "tags": ["greeting", "asr"], "source": "coop.greeting"}
+{"id": "gc-078", "text": "oye si me escuchás vos no tenés el audio en el otro lado porque me estoy repitiendo igual", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "gc-079", "text": "bueno escuchame bien por favor es la tercera vez que me dicen lo mismo en cinco minutos", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "gc-080", "text": "mire ya no le voy a insistir porque claramente nadie me escucha en esa máquina", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "gc-081", "text": "no me vaya a colgar, por favor, quiero terminar de explicarle la situación.", "gold": "ninguno", "tags": ["negated-hangup"], "source": "coop.negated-hangup"}
+{"id": "gc-082", "text": "no, no, no me cuelgue todavía que me falta dar datos.", "gold": "ninguno", "tags": ["negated-hangup"], "source": "coop.negated-hangup"}

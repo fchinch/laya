@@ -1,0 +1,99 @@
+{
+ "name": "coop.greeting",
+ "menu": "coop",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de lo que dice una persona al empezar una llamada a una cooperativa de ahorro y crédito o a mitad de ella sin pedir nada todavía: saludos, «¿me escucha?», «un momentito», frases a medias.",
+ "phrases": [
+  "buenas tardes saludos me escuchas o no un momentito estoy en la oficina",
+  "buenas tardes soy cliente saludos ¿me oyes ahí?",
+  "buenas tardes buenas tardes un momento estoy atendiendo",
+  "buenas tardes saludos soy juan carlos ¿me escuchas?",
+  "buenas tardes soy nuevo quiero hacer una consulta un momento",
+  "buenas tardes buenas tardes un momentito ¿me escuchas?",
+  "buenas tardes un momento soy cliente saludos",
+  "buenas tardes buenos días saludos ¿me oyen?",
+  "buenas tardes soy cliente saludos me escuchas?",
+  "buenas tardes saludos soy cliente un momento hablame"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes saludos me escuchas o no un momentito estoy en la oficina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy cliente saludos ¿me oyes ahí?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes buenas tardes un momento estoy atendiendo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes saludos soy juan carlos ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy nuevo quiero hacer una consulta un momento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes buenas tardes un momentito ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes un momento soy cliente saludos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes buenos días saludos ¿me oyen?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy cliente saludos me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes saludos me escuchas o no un momentito estoy en la oficina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy cliente saludos ¿me oyes ahí?": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "buenas tardes buenas tardes un momento estoy atendiendo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes saludos soy juan carlos ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy nuevo quiero hacer una consulta un momento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes buenas tardes un momentito ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes un momento soy cliente saludos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes buenos días saludos ¿me oyen?": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "buenas tardes soy cliente saludos me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "name": "coop.frustration",
+ "menu": "coop",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 8 frases distintas de una persona MOLESTA con el agente automático de una cooperativa de ahorro y crédito: reclama que no entiende o que repite lo mismo. NO pide una persona, NO pide un área y NO se despide.",
+ "phrases": [
+  "no entiendo nunca qué quiere el sistema",
+  "dale ya no la sigo escuchando por favor",
+  "está repitiendo lo mismo desde hace cinco minutos",
+  "oye ya me estás aburriendo con ese tema",
+  "mire todo lo que dice lo he escuchado antes",
+  "gracias pero le dije que no entendía nada",
+  "por favor no siga hablando igualito que antes",
+  "solo quiero que me escuche de verdad un momento"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no entiendo nunca qué quiere el sistema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "dale ya no la sigo escuchando por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "está repitiendo lo mismo desde hace cinco minutos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye ya me estás aburriendo con ese tema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mire todo lo que dice lo he escuchado antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias pero le dije que no entendía nada": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor no siga hablando igualito que antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "solo quiero que me escuche de verdad un momento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no entiendo nunca qué quiere el sistema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "dale ya no la sigo escuchando por favor": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "está repitiendo lo mismo desde hace cinco minutos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye ya me estás aburriendo con ese tema": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mire todo lo que dice lo he escuchado antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias pero le dije que no entendía nada": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "por favor no siga hablando igualito que antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "solo quiero que me escuche de verdad un momento": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

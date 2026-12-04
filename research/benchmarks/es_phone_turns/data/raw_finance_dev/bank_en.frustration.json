@@ -1,0 +1,89 @@
+{
+ "name": "bank_en.frustration",
+ "menu": "bank_en",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 8 different sentences from a person ANNOYED with the automated agent of a bank: complains that it does not understand or keeps repeating itself. They do NOT ask for a person, a department, and do NOT say goodbye.",
+ "phrases": [
+  "what do you mean i dont qualify",
+  "can you please stop saying the exact same thing",
+  "why wont you listen to me",
+  "it keeps telling me the same thing",
+  "i have to repeat everything",
+  "you are not making any sense",
+  "this is incredibly frustrating",
+  "stop repeating the same sentence over and over"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "what do you mean i dont qualify": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "can you please stop saying the exact same thing": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "why wont you listen to me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "it keeps telling me the same thing": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i have to repeat everything": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you are not making any sense": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "this is incredibly frustrating": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "stop repeating the same sentence over and over": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "what do you mean i dont qualify": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "can you please stop saying the exact same thing": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "why wont you listen to me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "it keeps telling me the same thing": {
+    "label": "ninguno",
+    "raw": "{\n\"label\": \"ninguno\"\n}"
+   },
+   "i have to repeat everything": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "you are not making any sense": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "this is incredibly frustrating": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "stop repeating the same sentence over and over": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

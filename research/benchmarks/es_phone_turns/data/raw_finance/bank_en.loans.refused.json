@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.loans.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Loans», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "actually i just want to know the address of the nearest branch so don't put me through to loans",
+  "i'm not looking for any loan i just need a phone number for a local office",
+  "look i know i'm calling the main number but please answer my question first before transfering me",
+  "i'd like to know the opening hours for tomorrow and there's no need to put me on hold",
+  "i'm just checking the location of a nearby atm i'm not calling about my account",
+  "do not transfer me to loans i just need a simple piece of information"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "actually i just want to know the address of the nearest branch so don't put me through to loans": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'm not looking for any loan i just need a phone number for a local office": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "look i know i'm calling the main number but please answer my question first before transfering me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'd like to know the opening hours for tomorrow and there's no need to put me on hold": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'm just checking the location of a nearby atm i'm not calling about my account": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "do not transfer me to loans i just need a simple piece of information": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "actually i just want to know the address of the nearest branch so don't put me through to loans": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i'm not looking for any loan i just need a phone number for a local office": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "look i know i'm calling the main number but please answer my question first before transfering me": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'd like to know the opening hours for tomorrow and there's no need to put me on hold": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i'm just checking the location of a nearby atm i'm not calling about my account": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "do not transfer me to loans i just need a simple piece of information": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

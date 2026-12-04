@@ -1,0 +1,99 @@
+{
+ "name": "bank_en.greeting",
+ "menu": "bank_en",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different things a person says when a call to a bank starts or midway without asking for anything yet: greetings, \"can you hear me?\", \"one second\", half sentences.",
+ "phrases": [
+  "hi there",
+  "can you hear me?",
+  "just a second let me check something",
+  "hello",
+  "one second",
+  "hey",
+  "is this the number for customer service",
+  "let me grab the card",
+  "hold on a moment",
+  "you there"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hi there": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just a second let me check something": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hello": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "one second": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hey": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "is this the number for customer service": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "let me grab the card": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hold on a moment": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you there": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hi there": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just a second let me check something": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hello": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "one second": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hey": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "is this the number for customer service": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "let me grab the card": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "hold on a moment": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you there": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

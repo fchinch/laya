@@ -1,0 +1,71 @@
+{
+ "name": "bank.negated-hangup",
+ "menu": "bank",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona en una llamada a un banco que pide que NO le cuelguen o aclara que todavía no terminó. Cada una lleva una negación clara.",
+ "phrases": [
+  "oye, no me cuelgues todavía que me siguen explicando algo",
+  "mira, no me cuelgues por favor que estoy hablando con el gerente",
+  "no me cuelgues, por favor no me cuelgues ahora",
+  "oye, no me cuelgues que le estoy diciendo a la operadora algo importante",
+  "no me cuelgues por favor, no me cuelgues que le estoy pasando datos",
+  "oye, no me cuelgues, por favor no me cuelgues que me están atendiendo"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye, no me cuelgues todavía que me siguen explicando algo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mira, no me cuelgues por favor que estoy hablando con el gerente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues, por favor no me cuelgues ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye, no me cuelgues que le estoy diciendo a la operadora algo importante": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues por favor, no me cuelgues que le estoy pasando datos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye, no me cuelgues, por favor no me cuelgues que me están atendiendo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye, no me cuelgues todavía que me siguen explicando algo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mira, no me cuelgues por favor que estoy hablando con el gerente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues, por favor no me cuelgues ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye, no me cuelgues que le estoy diciendo a la operadora algo importante": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me cuelgues por favor, no me cuelgues que le estoy pasando datos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye, no me cuelgues, por favor no me cuelgues que me están atendiendo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

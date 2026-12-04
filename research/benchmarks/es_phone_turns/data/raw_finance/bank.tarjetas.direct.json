@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Tarjetas",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Tarjetas». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "necesito hablar con tarjetas ya no me da tiempo",
+  "oye me pasan con tarjetas urgente",
+  "llamaba por el area de tarjetas",
+  "pasame con tarjetas",
+  "hola necesito hablar con el area de tarjetas",
+  "que la pasen con tarjetas"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "necesito hablar con tarjetas ya no me da tiempo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "oye me pasan con tarjetas urgente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "llamaba por el area de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "pasame con tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "hola necesito hablar con el area de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "que la pasen con tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "necesito hablar con tarjetas ya no me da tiempo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "oye me pasan con tarjetas urgente": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "llamaba por el area de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "pasame con tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "hola necesito hablar con el area de tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "que la pasen con tarjetas": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  }
+ }
+}

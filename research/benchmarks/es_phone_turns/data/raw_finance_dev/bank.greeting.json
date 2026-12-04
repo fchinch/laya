@@ -1,0 +1,107 @@
+{
+ "name": "bank.greeting",
+ "menu": "bank",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de lo que dice una persona al empezar una llamada a un banco o a mitad de ella sin pedir nada todavía: saludos, «¿me escucha?», «un momentito», frases a medias.",
+ "phrases": [
+  "buenas tardes, soy juan, que tal, qué onda.",
+  "diga, a ver si me escucha, que estoy en el super.",
+  "buenas tardes, soy jose, un momento que tengo que ir al baño, ¿me escuchas?",
+  "hola, soy alejandro, a ver si se escucha bien, gracias.",
+  "diga, hablo con el banco, un segundo, gracias.",
+  "buenas tardes, soy pedro, que tal, qué tal, ¿me escuchas?",
+  "hola, soy carlos, un momento, estoy en el semáforo, gracias.",
+  "buenas tardes, soy luis, que tal, un momentito, por favor.",
+  "buenas tardes, soy fernando, que tal, ¿me oyes?",
+  "hola, soy mario, un momento, que llegué tarde, gracias."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes, soy juan, que tal, qué onda.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, a ver si me escucha, que estoy en el super.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, soy jose, un momento que tengo que ir al baño, ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola, soy alejandro, a ver si se escucha bien, gracias.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, hablo con el banco, un segundo, gracias.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, soy pedro, que tal, qué tal, ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola, soy carlos, un momento, estoy en el semáforo, gracias.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, soy luis, que tal, un momentito, por favor.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, soy fernando, que tal, ¿me oyes?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola, soy mario, un momento, que llegué tarde, gracias.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes, soy juan, que tal, qué onda.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, a ver si me escucha, que estoy en el super.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes, soy jose, un momento que tengo que ir al baño, ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hola, soy alejandro, a ver si se escucha bien, gracias.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "diga, hablo con el banco, un segundo, gracias.": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "buenas tardes, soy pedro, que tal, qué tal, ¿me escuchas?": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hola, soy carlos, un momento, estoy en el semáforo, gracias.": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "buenas tardes, soy luis, que tal, un momentito, por favor.": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "buenas tardes, soy fernando, que tal, ¿me oyes?": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hola, soy mario, un momento, que llegué tarde, gracias.": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

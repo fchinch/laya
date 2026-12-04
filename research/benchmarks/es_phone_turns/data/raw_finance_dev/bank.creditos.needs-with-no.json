@@ -1,0 +1,71 @@
+{
+ "name": "bank.creditos.needs-with-no",
+ "menu": "bank",
+ "kind": "needs-with-no",
+ "intended": "Créditos",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco por esto: un préstamo personal, de vivienda o de vehículo: pedirlo, los requisitos para su caso, el desembolso, el saldo o la cuota de su préstamo (no pagos atrasados). En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "buenas tardes necesito que me ayuden con el préstamo porque no me llegaron los fondos",
+  "disculpe me dicen que el préstamo no se aprobó pero no entiendo por qué",
+  "quiero saber si ya liberaron el dinero porque no me lo han enviado todavía",
+  "necesito que me aclaren por qué no se hizo el desembolso de mi crédito",
+  "por favor díganme cuánto es la cuota del préstamo porque no tengo cómo pagarla",
+  "necesito que me digan los requisitos para pedir el préstamo porque no tengo los papeles"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes necesito que me ayuden con el préstamo porque no me llegaron los fondos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "disculpe me dicen que el préstamo no se aprobó pero no entiendo por qué": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero saber si ya liberaron el dinero porque no me lo han enviado todavía": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito que me aclaren por qué no se hizo el desembolso de mi crédito": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor díganme cuánto es la cuota del préstamo porque no tengo cómo pagarla": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito que me digan los requisitos para pedir el préstamo porque no tengo los papeles": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes necesito que me ayuden con el préstamo porque no me llegaron los fondos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "disculpe me dicen que el préstamo no se aprobó pero no entiendo por qué": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero saber si ya liberaron el dinero porque no me lo han enviado todavía": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito que me aclaren por qué no se hizo el desembolso de mi crédito": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor díganme cuánto es la cuota del préstamo porque no tengo cómo pagarla": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "necesito que me digan los requisitos para pedir el préstamo porque no tengo los papeles": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

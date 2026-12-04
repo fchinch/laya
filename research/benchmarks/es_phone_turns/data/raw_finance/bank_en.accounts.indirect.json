@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.accounts.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Accounts",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "hey i need to check my balance at the chase branch downtown",
+  "i just opened a new savings account and i want to know how much is in there",
+  "i need to get a copy of last month's checking statement sent to my house",
+  "hey i made a deposit from my other bank but it hasn't shown up yet",
+  "i think i see an error on my last statement but i need to talk to someone about it",
+  "i have a large transfer coming over from my investment account and i'm worried it didn't go through",
+  "i need to set up a recurring transfer from savings to checking every month automatically",
+  "i need to ask a question about the minimum balance requirement for my personal checking account",
+  "i deposited some cash at the atm yesterday but it still shows as pending",
+  "i'd like to update the direct deposit information for my payroll check coming up on friday"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i need to check my balance at the chase branch downtown": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i just opened a new savings account and i want to know how much is in there": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to get a copy of last month's checking statement sent to my house": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "hey i made a deposit from my other bank but it hasn't shown up yet": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i think i see an error on my last statement but i need to talk to someone about it": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i have a large transfer coming over from my investment account and i'm worried it didn't go through": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i need to set up a recurring transfer from savings to checking every month automatically": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i need to ask a question about the minimum balance requirement for my personal checking account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i deposited some cash at the atm yesterday but it still shows as pending": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i'd like to update the direct deposit information for my payroll check coming up on friday": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i need to check my balance at the chase branch downtown": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i just opened a new savings account and i want to know how much is in there": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to get a copy of last month's checking statement sent to my house": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "hey i made a deposit from my other bank but it hasn't shown up yet": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i think i see an error on my last statement but i need to talk to someone about it": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i have a large transfer coming over from my investment account and i'm worried it didn't go through": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i need to set up a recurring transfer from savings to checking every month automatically": {
+    "label": "Accounts",
+    "raw": "{\n  \"label\": \"Accounts\"\n}"
+   },
+   "i need to ask a question about the minimum balance requirement for my personal checking account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i deposited some cash at the atm yesterday but it still shows as pending": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i'd like to update the direct deposit information for my payroll check coming up on friday": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  }
+ }
+}

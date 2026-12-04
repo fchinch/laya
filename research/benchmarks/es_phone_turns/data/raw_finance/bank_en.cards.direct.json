@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.cards.direct",
+ "menu": "bank_en",
+ "kind": "direct",
+ "intended": "Cards",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who asks to be put through, connected or transferred to «Cards». All of them name the department. Half are very short.",
+ "phrases": [
+  "hello i need to speak to the credit card department",
+  "can i get transferred to the cards division",
+  "put me through to the credit card office",
+  "i need to speak to the credit cards team",
+  "i want to talk to the credit cards department",
+  "hold on i need to be transferred to the cards division"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hello i need to speak to the credit card department": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "can i get transferred to the cards division": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "put me through to the credit card office": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to speak to the credit cards team": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i want to talk to the credit cards department": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "hold on i need to be transferred to the cards division": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hello i need to speak to the credit card department": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "can i get transferred to the cards division": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "put me through to the credit card office": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to speak to the credit cards team": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i want to talk to the credit cards department": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "hold on i need to be transferred to the cards division": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   }
+  }
+ }
+}

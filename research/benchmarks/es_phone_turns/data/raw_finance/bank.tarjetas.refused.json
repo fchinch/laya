@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Tarjetas», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye si me pasan con tarjetas no le diga nada solo que le contesto a quien me atendió",
+  "no me pase por tarjetas por favor quiero saber el horario de la sucursal y nadie mas",
+  "oye no me conecte con tarjetas ya saben que solo quiero una pregunta y me atendió la gerente",
+  "no quiero tarjetas solo la atención del que me atendió y una duda sobre la agencia",
+  "oye si me meten a tarjetas me colgo solo necesito saber si la oficina cierra a las seis",
+  "no me pase a tarjetas por eso que me atendió el otro día quiero una consulta rápida"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye si me pasan con tarjetas no le diga nada solo que le contesto a quien me atendió": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no me pase por tarjetas por favor quiero saber el horario de la sucursal y nadie mas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me conecte con tarjetas ya saben que solo quiero una pregunta y me atendió la gerente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no quiero tarjetas solo la atención del que me atendió y una duda sobre la agencia": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye si me meten a tarjetas me colgo solo necesito saber si la oficina cierra a las seis": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me pase a tarjetas por eso que me atendió el otro día quiero una consulta rápida": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye si me pasan con tarjetas no le diga nada solo que le contesto a quien me atendió": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no me pase por tarjetas por favor quiero saber el horario de la sucursal y nadie mas": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "oye no me conecte con tarjetas ya saben que solo quiero una pregunta y me atendió la gerente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no quiero tarjetas solo la atención del que me atendió y una duda sobre la agencia": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye si me meten a tarjetas me colgo solo necesito saber si la oficina cierra a las seis": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me pase a tarjetas por eso que me atendió el otro día quiero una consulta rápida": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   }
+  }
+ }
+}

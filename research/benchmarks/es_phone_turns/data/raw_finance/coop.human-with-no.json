@@ -1,0 +1,71 @@
+{
+ "name": "coop.human-with-no",
+ "menu": "coop",
+ "kind": "human-with-no",
+ "intended": "Atención al socio",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide hablar con una persona de verdad usando una negación («no quiero hablar con una máquina», «con la grabación no»). No dice de qué área ni para qué.",
+ "phrases": [
+  "oye soy yo quiero hablar con un humano me da pena que sea un teléfono de voz",
+  "no quiero hablar con una máquina por favor conecten con alguien que atienda ahorita",
+  "no con la grabación ya le dije que quiero hablar con una persona",
+  "holaaaa necesito que nadie me atienda con un sistema operativo",
+  "oye mire no conozco esos menús no me quiero comunicar con la grabación",
+  "necesito que me pongan con una persona ahora mismo por favor no con la voz robótica"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye soy yo quiero hablar con un humano me da pena que sea un teléfono de voz": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no quiero hablar con una máquina por favor conecten con alguien que atienda ahorita": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no con la grabación ya le dije que quiero hablar con una persona": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "holaaaa necesito que nadie me atienda con un sistema operativo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye mire no conozco esos menús no me quiero comunicar con la grabación": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me pongan con una persona ahora mismo por favor no con la voz robótica": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye soy yo quiero hablar con un humano me da pena que sea un teléfono de voz": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no quiero hablar con una máquina por favor conecten con alguien que atienda ahorita": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no con la grabación ya le dije que quiero hablar con una persona": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "holaaaa necesito que nadie me atienda con un sistema operativo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye mire no conozco esos menús no me quiero comunicar con la grabación": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me pongan con una persona ahora mismo por favor no con la voz robótica": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

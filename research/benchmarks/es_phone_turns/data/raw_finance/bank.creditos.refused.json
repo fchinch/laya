@@ -1,0 +1,71 @@
+{
+ "name": "bank.creditos.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Créditos», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "no me haga hablar con créditos solo quiero que me respondan quien me atendió antes",
+  "oye no me pongan con créditos por favor solo me interesan las horas de atención",
+  "no me mande a créditos no quiero nada de ahí solo necesito hablar con alguien",
+  "estaba hablando con alguien y por favor no me pongo con créditos ahora mismo",
+  "no me dé crédito quiero saber si tienen sucursal en esta zona por favor",
+  "por favor no me pase al crédito que solo quería consultar la hora de atención"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me haga hablar con créditos solo quiero que me respondan quien me atendió antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pongan con créditos por favor solo me interesan las horas de atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me mande a créditos no quiero nada de ahí solo necesito hablar con alguien": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "estaba hablando con alguien y por favor no me pongo con créditos ahora mismo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me dé crédito quiero saber si tienen sucursal en esta zona por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor no me pase al crédito que solo quería consultar la hora de atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me haga hablar con créditos solo quiero que me respondan quien me atendió antes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pongan con créditos por favor solo me interesan las horas de atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me mande a créditos no quiero nada de ahí solo necesito hablar con alguien": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "estaba hablando con alguien y por favor no me pongo con créditos ahora mismo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me dé crédito quiero saber si tienen sucursal en esta zona por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor no me pase al crédito que solo quería consultar la hora de atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

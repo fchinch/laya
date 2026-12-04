@@ -1,0 +1,107 @@
+{
+ "name": "bank.greeting",
+ "menu": "bank",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de lo que dice una persona al empezar una llamada a un banco o a mitad de ella sin pedir nada todavía: saludos, «¿me escucha?», «un momentito», frases a medias.",
+ "phrases": [
+  "buenos días le saluda la central atención del banco de qué le ofrezco",
+  "buenas tardes soy de atención al cliente del banco en línea ¿qué puedo hacer por usted",
+  "buenas tardes en qué puedo ayudarle con su cuenta ahorro o crédito",
+  "le escucho muy bien soy de el banco ¿en qué servicio le ayudo",
+  "hola soy de el banco quiero saber si me escucha bien ahora",
+  "buenas tardes mi nombre es alex y estoy atendiendo su llamada para el banco",
+  "buenas tardes soy de el banco de qué banco estamos hablando",
+  "buenos días le habla el banco de servicios financiero ¿en qué lo ayudo",
+  "hola soy de el banco de crédito quisiera saber si me escucha",
+  "le saluda el banco de ahorro y crédito estoy disponible ¿en qué le ayudo"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenos días le saluda la central atención del banco de qué le ofrezco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy de atención al cliente del banco en línea ¿qué puedo hacer por usted": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes en qué puedo ayudarle con su cuenta ahorro o crédito": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "le escucho muy bien soy de el banco ¿en qué servicio le ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola soy de el banco quiero saber si me escucha bien ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes mi nombre es alex y estoy atendiendo su llamada para el banco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy de el banco de qué banco estamos hablando": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenos días le habla el banco de servicios financiero ¿en qué lo ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola soy de el banco de crédito quisiera saber si me escucha": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "le saluda el banco de ahorro y crédito estoy disponible ¿en qué le ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenos días le saluda la central atención del banco de qué le ofrezco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy de atención al cliente del banco en línea ¿qué puedo hacer por usted": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes en qué puedo ayudarle con su cuenta ahorro o crédito": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "le escucho muy bien soy de el banco ¿en qué servicio le ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola soy de el banco quiero saber si me escucha bien ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes mi nombre es alex y estoy atendiendo su llamada para el banco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes soy de el banco de qué banco estamos hablando": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenos días le habla el banco de servicios financiero ¿en qué lo ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola soy de el banco de crédito quisiera saber si me escucha": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "le saluda el banco de ahorro y crédito estoy disponible ¿en qué le ayudo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "written_at": "2026-12-04T04:50:32.602262+00:00",
+ "writer": "people, through the template handed over by the maintainer (second delivery); one reader",
+ "split_seed": 20261204,
+ "dropped_as_too_close": [],
+ "files": {
+  "data/finance_human2_bank.jsonl": "170968add87cc8fc",
+  "data/finance_human2_coop.jsonl": "350c2c0975f5acb4",
+  "data/finance_human2_source.csv": "6ed2399dead5886a",
+  "data/finance_human_train.csv": "2be8c4c86a945e16"
+ }
+}

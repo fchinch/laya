@@ -1,0 +1,89 @@
+{
+ "name": "bank_en.frustration",
+ "menu": "bank_en",
+ "kind": "frustration",
+ "intended": "ninguno",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 8 different sentences from a person ANNOYED with the automated agent of a bank: complains that it does not understand or keeps repeating itself. They do NOT ask for a person, a department, and do NOT say goodbye.",
+ "phrases": [
+  "listen to me this time okay",
+  "the automated voice is stuck in a loop and i am not pressing anything",
+  "i just want to check my balance it cannot be that hard",
+  "youre saying the exact same thing again i heard it the first five times",
+  "sir please stop repeating the menu options i know what they are",
+  "i can tell you are not human this conversation is going nowhere",
+  "i do not want to press one or two i want real help",
+  "why wont this system understand simple english i am getting frustrated"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "listen to me this time okay": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "the automated voice is stuck in a loop and i am not pressing anything": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just want to check my balance it cannot be that hard": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "youre saying the exact same thing again i heard it the first five times": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "sir please stop repeating the menu options i know what they are": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i can tell you are not human this conversation is going nowhere": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i do not want to press one or two i want real help": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "why wont this system understand simple english i am getting frustrated": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "listen to me this time okay": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "the automated voice is stuck in a loop and i am not pressing anything": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i just want to check my balance it cannot be that hard": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "youre saying the exact same thing again i heard it the first five times": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "sir please stop repeating the menu options i know what they are": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i can tell you are not human this conversation is going nowhere": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i do not want to press one or two i want real help": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "why wont this system understand simple english i am getting frustrated": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

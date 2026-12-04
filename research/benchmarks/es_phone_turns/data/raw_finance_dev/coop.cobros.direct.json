@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Cobros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Cobros». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "hola quisiera que me pasen con cobros por favor.",
+  "dame cobros ahora",
+  "necesito hablar con cobros urgente",
+  "pasame con cobros",
+  "hola hola pasame cobros",
+  "quien soy yo necesito hablar con cobros"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola quisiera que me pasen con cobros por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "dame cobros ahora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito hablar con cobros urgente": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "pasame con cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "hola hola pasame cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "quien soy yo necesito hablar con cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola quisiera que me pasen con cobros por favor.": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "dame cobros ahora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito hablar con cobros urgente": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "pasame con cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "hola hola pasame cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "quien soy yo necesito hablar con cobros": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  }
+ }
+}

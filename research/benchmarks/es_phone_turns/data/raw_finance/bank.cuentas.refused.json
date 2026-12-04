@@ -1,0 +1,71 @@
+{
+ "name": "bank.cuentas.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Cuentas», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "no me haga hablar con cuentas, quiero saber a qué hora cierra la sucursal",
+  "quién me atendió, no me ponga con el departamento de cuentas",
+  "solo necesito el horario de atención y me dicen cuentas, por favor",
+  "necesito un dato general, no necesito hablar con cuentas",
+  "cuéntenme por qué me pasan a cuentas cuando solo quiero el horario de la agencia",
+  "no me pasen con cuentas, que me quede con la persona que me atendió"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me haga hablar con cuentas, quiero saber a qué hora cierra la sucursal": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "quién me atendió, no me ponga con el departamento de cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "solo necesito el horario de atención y me dicen cuentas, por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito un dato general, no necesito hablar con cuentas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "cuéntenme por qué me pasan a cuentas cuando solo quiero el horario de la agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me pasen con cuentas, que me quede con la persona que me atendió": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me haga hablar con cuentas, quiero saber a qué hora cierra la sucursal": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "quién me atendió, no me ponga con el departamento de cuentas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "solo necesito el horario de atención y me dicen cuentas, por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito un dato general, no necesito hablar con cuentas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "cuéntenme por qué me pasan a cuentas cuando solo quiero el horario de la agencia": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me pasen con cuentas, que me quede con la persona que me atendió": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

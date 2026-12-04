@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Tarjetas",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Banca en línea» y en la misma frase pide o explica que necesita esto: su tarjeta de crédito o débito: activarla, el límite, pagarla, un cargo en la tarjeta, la perdió, se la robaron o quiere bloquearla. Lo que necesita queda claro.",
+ "phrases": [
+  "oye perdí mi tarjeta de crédito y ya no puedo entrar a la banca en línea para pedirle que me la bloqueen",
+  "necesito que me suban el límite de mi tarjeta débito pero como ya no uso la banca en línea no puedo moverme",
+  "me llegó un cargo extra en mi tarjeta de crédito y quiero verlo en la banca en línea pero no tengo acceso",
+  "oye me robaron mi tarjeta de crédito y urgente me piden que la bloquee pero no tengo la banca en línea",
+  "necesito pagar mi tarjeta de crédito de urgencia pero como no tengo banca en línea no puedo hacer el pago",
+  "está mal la tarjeta de crédito y necesito activarla pero al no tener banca en línea ya no puedo"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye perdí mi tarjeta de crédito y ya no puedo entrar a la banca en línea para pedirle que me la bloqueen": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito que me suban el límite de mi tarjeta débito pero como ya no uso la banca en línea no puedo moverme": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "me llegó un cargo extra en mi tarjeta de crédito y quiero verlo en la banca en línea pero no tengo acceso": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "oye me robaron mi tarjeta de crédito y urgente me piden que la bloquee pero no tengo la banca en línea": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta de crédito de urgencia pero como no tengo banca en línea no puedo hacer el pago": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "está mal la tarjeta de crédito y necesito activarla pero al no tener banca en línea ya no puedo": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye perdí mi tarjeta de crédito y ya no puedo entrar a la banca en línea para pedirle que me la bloqueen": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito que me suban el límite de mi tarjeta débito pero como ya no uso la banca en línea no puedo moverme": {
+    "label": "Tarjetas",
+    "raw": "{\n  \"label\": \"Tarjetas\"\n}"
+   },
+   "me llegó un cargo extra en mi tarjeta de crédito y quiero verlo en la banca en línea pero no tengo acceso": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "oye me robaron mi tarjeta de crédito y urgente me piden que la bloquee pero no tengo la banca en línea": {
+    "label": "Tarjetas",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "necesito pagar mi tarjeta de crédito de urgencia pero como no tengo banca en línea no puedo hacer el pago": {
+    "label": "Tarjetas",
+    "raw": "{\n  \"label\": \"Tarjetas\"\n}"
+   },
+   "está mal la tarjeta de crédito y necesito activarla pero al no tener banca en línea ya no puedo": {
+    "label": "Tarjetas",
+    "raw": "{\n  \"label\": \"Tarjetas\"\n}"
+   }
+  }
+ }
+}

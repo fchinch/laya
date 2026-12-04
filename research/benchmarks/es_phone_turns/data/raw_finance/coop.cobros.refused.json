@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Cobros», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "no me dé con cobranza que solo pregunté por la hora y no tengo cuentas vencidas",
+  "oye no me pasen al cobro ya que llamo para saber si están abiertas",
+  "necesito hablar con quien me atendió antes por favor no me pongan en espera",
+  "no me dé el cobro solo necesito la dirección de la agencia de hoy",
+  "oye no me pasen con cobranza que solo tengo una consulta general y no de nada más",
+  "no me dé cobranza por favor solo quería saber la hora de atención de la sucursal"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me dé con cobranza que solo pregunté por la hora y no tengo cuentas vencidas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pasen al cobro ya que llamo para saber si están abiertas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito hablar con quien me atendió antes por favor no me pongan en espera": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me dé el cobro solo necesito la dirección de la agencia de hoy": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pasen con cobranza que solo tengo una consulta general y no de nada más": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me dé cobranza por favor solo quería saber la hora de atención de la sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me dé con cobranza que solo pregunté por la hora y no tengo cuentas vencidas": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "oye no me pasen al cobro ya que llamo para saber si están abiertas": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "necesito hablar con quien me atendió antes por favor no me pongan en espera": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me dé el cobro solo necesito la dirección de la agencia de hoy": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "oye no me pasen con cobranza que solo tengo una consulta general y no de nada más": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "no me dé cobranza por favor solo quería saber la hora de atención de la sucursal": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

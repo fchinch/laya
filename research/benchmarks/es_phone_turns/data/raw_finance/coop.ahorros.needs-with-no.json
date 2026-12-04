@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.needs-with-no",
+ "menu": "coop",
+ "kind": "needs-with-no",
+ "intended": "Ahorros",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: sus ahorros, un depósito a plazo o sus aportaciones: depositar, saber el saldo o retirar. En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "no me ha llegado el deposito a plazo de ayer no me dejan entrar",
+  "no tengo ahorros en mi cuenta ahorro no me aparecen los movimientos",
+  "no me han abonado mis aportes del mes del ahorro no veo el monto",
+  "no puedo retirar el dinero de mi cuenta ahorro desde la app no lo consigo",
+  "no me deja hacer el deposito en el celular no se por qué no me deja",
+  "no me llegó el aporte que transferí ahorro me falta el ingreso"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me ha llegado el deposito a plazo de ayer no me dejan entrar": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no tengo ahorros en mi cuenta ahorro no me aparecen los movimientos": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no me han abonado mis aportes del mes del ahorro no veo el monto": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no puedo retirar el dinero de mi cuenta ahorro desde la app no lo consigo": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no me deja hacer el deposito en el celular no se por qué no me deja": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no me llegó el aporte que transferí ahorro me falta el ingreso": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me ha llegado el deposito a plazo de ayer no me dejan entrar": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no tengo ahorros en mi cuenta ahorro no me aparecen los movimientos": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "no me han abonado mis aportes del mes del ahorro no veo el monto": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no puedo retirar el dinero de mi cuenta ahorro desde la app no lo consigo": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "no me deja hacer el deposito en el celular no se por qué no me deja": {
+    "label": "Ahorros",
+    "raw": "{ \"label\": \"Ahorros\" }"
+   },
+   "no me llegó el aporte que transferí ahorro me falta el ingreso": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   }
+  }
+ }
+}

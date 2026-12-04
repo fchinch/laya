@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.cards.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Cards",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Online banking» and, in the same sentence, asks for or explains that they need this: their credit or debit card: activating it, the limit, paying it, a charge on the card, it was lost or stolen, or blocking it. What they need is clear.",
+ "phrases": [
+  "actually i need help with my debit card because someone tried to use it",
+  "this call is not for online banking i need to block my card right away",
+  "i need to speak to someone about the new limit for my credit card please",
+  "this call is not about online banking i need to activate my debit card",
+  "there was a charge on my card i dont recognize and i need it blocked",
+  "i need to explain something about my card and it has nothing to do with online banking"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "actually i need help with my debit card because someone tried to use it": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "this call is not for online banking i need to block my card right away": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to speak to someone about the new limit for my credit card please": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "this call is not about online banking i need to activate my debit card": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "there was a charge on my card i dont recognize and i need it blocked": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to explain something about my card and it has nothing to do with online banking": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "actually i need help with my debit card because someone tried to use it": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "this call is not for online banking i need to block my card right away": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   },
+   "i need to speak to someone about the new limit for my credit card please": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "this call is not about online banking i need to activate my debit card": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   },
+   "there was a charge on my card i dont recognize and i need it blocked": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to explain something about my card and it has nothing to do with online banking": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Accounts",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "i can't get into my checking account",
+  "the deposit didn't show up yet",
+  "i never got the statement for last month",
+  "i do not have the money in my savings account right day",
+  "i don't see the transfer from the other bank",
+  "it does not let me check the balance"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i can't get into my checking account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "the deposit didn't show up yet": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i never got the statement for last month": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i do not have the money in my savings account right day": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i don't see the transfer from the other bank": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "it does not let me check the balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i can't get into my checking account": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "the deposit didn't show up yet": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i never got the statement for last month": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i do not have the money in my savings account right day": {
+    "label": "Accounts",
+    "raw": "{\n  \"label\": \"Accounts\"\n}"
+   },
+   "i don't see the transfer from the other bank": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "it does not let me check the balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  }
+ }
+}

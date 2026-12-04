@@ -1,0 +1,78 @@
+{"id": "dc-001", "text": "buenas tardes me pongo en contacto por el préstamo que estoy gestionando en el crédito, necesito saber cuándo me lo van a liberar.", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "dc-002", "text": "necesito consultar si el desembolso del préstamo ya fue aprobado, estoy muy pendiente de la fecha que me indicaron.", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "dc-003", "text": "buenas tardes, quería saber si ya me liberaron el dinero del crédito porque me urge solventar unos gastos urgentes.", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "dc-004", "text": "hola, disculpen la insistencia pero me dicen que el desembolso está pendiente, quería saber cuál es el estado real de mi solicitud.", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "dc-005", "text": "necesito saber si ya me liberaron el préstamo porque me lo aprobaron y todavía no veo nada en mi cuenta.", "gold": "Créditos", "tags": ["indirect"], "source": "coop.creditos.indirect"}
+{"id": "dc-006", "text": "hola me pide hablar con el área de créditos por favor", "gold": "Créditos", "tags": ["direct", "asr"], "source": "coop.creditos.direct"}
+{"id": "dc-007", "text": "por favor con la atención de créditos", "gold": "Créditos", "tags": ["direct", "asr"], "source": "coop.creditos.direct"}
+{"id": "dc-008", "text": "no me han acreditado el dinero del préstamo de socio, ayúdenme.", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "dc-009", "text": "necesito el desembolso urgente de mi préstamo de socio, por favor.", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "dc-010", "text": "no tengo los requisitos para mi préstamo de socio, ¿podrían indicarme?", "gold": "Créditos", "tags": ["needs-with-no"], "source": "coop.creditos.needs-with-no"}
+{"id": "dc-011", "text": "oye no me pase con créditos que solo tengo una duda urgente de horarios", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.creditos.refused"}
+{"id": "dc-012", "text": "holaaaa no me pasen con créditos solo me gustaría consultarles la dirección", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.creditos.refused"}
+{"id": "dc-013", "text": "oye no busco ahorros, necesito sacar un préstamo de socio urgente por eso llamo.", "gold": "Créditos", "tags": ["redirected"], "source": "coop.creditos.redirected"}
+{"id": "dc-014", "text": "discúlpeme, no me interesa ahorros, me piden requisitos para pedir mi préstamo de socio.", "gold": "Créditos", "tags": ["redirected"], "source": "coop.creditos.redirected"}
+{"id": "dc-015", "text": "hola necesito hacer un depósito urgente al monto que acordamos y me dijeron que por teléfono ya se puede", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "dc-016", "text": "buenas tardes mi cuenta ahorros no me deja hacer depósito online y es una urgencia", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "dc-017", "text": "señor quería retirar mis ahorros pero no me funciona la app por favor me ayuda", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "dc-018", "text": "buenas tardes disculpen estoy en el extranjero y me piden unos fondos de mi cuenta ahorro", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "dc-019", "text": "necesito que me confirmen si ya me acreditaron mis ahorros para no llamar de nuevo", "gold": "Ahorros", "tags": ["indirect", "asr"], "source": "coop.ahorros.indirect"}
+{"id": "dc-020", "text": "hola pasame ahorros por favor", "gold": "Ahorros", "tags": ["direct", "asr"], "source": "coop.ahorros.direct"}
+{"id": "dc-021", "text": "hola quisiera comunicarme con el área de ahorros", "gold": "Ahorros", "tags": ["direct", "asr"], "source": "coop.ahorros.direct"}
+{"id": "dc-022", "text": "no me llegan los intereses de mis ahorros hace meses", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "dc-023", "text": "no me dejan hacer un depósito a plazo porque no me validan", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "dc-024", "text": "no me han enviado la confirmación de mi retiro hace tres días", "gold": "Ahorros", "tags": ["needs-with-no", "asr"], "source": "coop.ahorros.needs-with-no"}
+{"id": "dc-025", "text": "no me manden con ahorros, solo tengo una duda general.", "gold": "ninguno", "tags": ["refused"], "source": "coop.ahorros.refused"}
+{"id": "dc-026", "text": "oye no me la pasen con ahorros, solo quiero saber qué hora abre.", "gold": "ninguno", "tags": ["refused"], "source": "coop.ahorros.refused"}
+{"id": "dc-027", "text": "no soy de la afiliación, necesito que me dejen hacer un depósito.", "gold": "Ahorros", "tags": ["redirected"], "source": "coop.ahorros.redirected"}
+{"id": "dc-028", "text": "solicito que me consulten el saldo de mis ahorros, no es afiliación.", "gold": "Ahorros", "tags": ["redirected"], "source": "coop.ahorros.redirected"}
+{"id": "dc-029", "text": "hola quiero pedirme mi carnet de socio que es el formulario para que me dejen ingresar", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "dc-030", "text": "necesito subir la foto de mi cédula pero la aplicación me dice que no es válida", "gold": "Afiliación", "tags": ["indirect", "asr"], "source": "coop.afiliacion.indirect"}
+{"id": "dc-031", "text": "pasame con la afiliación por favor", "gold": "Afiliación", "tags": ["direct", "asr"], "source": "coop.afiliacion.direct"}
+{"id": "dc-032", "text": "necesito hablar con afiliación ya", "gold": "Afiliación", "tags": ["direct", "asr"], "source": "coop.afiliacion.direct"}
+{"id": "dc-033", "text": "oye no me pase con afiliación que solo quiero saber cuándo abren", "gold": "ninguno", "tags": ["refused", "asr"], "source": "coop.afiliacion.refused"}
+{"id": "dc-034", "text": "no es cobro por favor necesito hacerme socio urgente.", "gold": "Afiliación", "tags": ["redirected"], "source": "coop.afiliacion.redirected"}
+{"id": "dc-035", "text": "quisiera saber requisitos para afiliarme a la cooperativa.", "gold": "Afiliación", "tags": ["redirected"], "source": "coop.afiliacion.redirected"}
+{"id": "dc-036", "text": "hola buenos días mi nombre es juan y mi cuenta tiene mucho retraso", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "dc-037", "text": "señora necesito hacer un arreglo con la mora urgente", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "dc-038", "text": "no puedo pagar todo el mes pero ayúdeme con la situación", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "dc-039", "text": "tengo llamadas de cobranza y estoy muy preocupado", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "dc-040", "text": "soy luis y necesito renegociar mis pagos ya", "gold": "Cobros", "tags": ["indirect", "asr"], "source": "coop.cobros.indirect"}
+{"id": "dc-041", "text": "hola quisiera que me pasen con cobros por favor.", "gold": "Cobros", "tags": ["direct"], "source": "coop.cobros.direct"}
+{"id": "dc-042", "text": "dame cobros ahora", "gold": "Cobros", "tags": ["direct", "asr"], "source": "coop.cobros.direct"}
+{"id": "dc-043", "text": "oye perdón si te molesto, pero no tengo ni un solo peso para pagar mi cuota de este mes", "gold": "Cobros", "tags": ["needs-with-no"], "source": "coop.cobros.needs-with-no"}
+{"id": "dc-044", "text": "oye disculpame pero no me llega el mensaje para arreglar la cuota que me pasaron ayer", "gold": "Cobros", "tags": ["needs-with-no", "asr"], "source": "coop.cobros.needs-with-no"}
+{"id": "dc-045", "text": "perdona mi insistencia pero no puedo pagar esa cantidad porque mi sueldo se atrasó", "gold": "Cobros", "tags": ["needs-with-no", "asr"], "source": "coop.cobros.needs-with-no"}
+{"id": "dc-046", "text": "oye no me pase con cobros, solo tengo una duda", "gold": "ninguno", "tags": ["refused"], "source": "coop.cobros.refused"}
+{"id": "dc-047", "text": "no me conecte con cobros, solo necesito saber el horario", "gold": "ninguno", "tags": ["refused"], "source": "coop.cobros.refused"}
+{"id": "dc-048", "text": "buenas tardes no es con créditos es que tengo un pago atrasado urgente por favor ayúdeme", "gold": "Cobros", "tags": ["redirected", "asr"], "source": "coop.cobros.redirected"}
+{"id": "dc-049", "text": "hola soy yo hablando con ustedes no es por créditos sino necesito un arreglo de pago ya", "gold": "Cobros", "tags": ["redirected", "asr"], "source": "coop.cobros.redirected"}
+{"id": "dc-050", "text": "hola disculpá, quisiera hablar con una persona o con un asesor, por favor", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "dc-051", "text": "buenas tardes, necesito hablar con un ejecutivo de atención al cliente", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "dc-052", "text": "habla, conectame con un asesor humano, gracias", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "dc-053", "text": "diga, atiende, necesito que me hablen con un ejecutivo", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "dc-054", "text": "hola, atiende, quisiera hablar con un asesor, no quiero seguir con el sistema", "gold": "Atención al socio", "tags": ["human"], "source": "coop.human"}
+{"id": "dc-055", "text": "oye no me manden al correo, quiero hablar con una persona real.", "gold": "Atención al socio", "tags": ["human-with-no"], "source": "coop.human-with-no"}
+{"id": "dc-056", "text": "no, con esa grabación no me sirve, necesito que me pasen con alguien.", "gold": "Atención al socio", "tags": ["human-with-no"], "source": "coop.human-with-no"}
+{"id": "dc-057", "text": "Muchísimas gracias, ya le quedo todo bien registrado, muchas gracias por la atención, hasta luego.", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "dc-058", "text": "Gracias, ya me quedó todo claro, quedo en contacto, hasta luego.", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "dc-059", "text": "Gracias, me fue muy bien, que tenga buena noche, hasta luego.", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "dc-060", "text": "Ya le paso todo, muchas gracias por su tiempo, hasta luego.", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "dc-061", "text": "mucha gracias ya quedo todo en orden hasta luego", "gold": "colgar", "tags": ["farewell", "asr"], "source": "coop.farewell"}
+{"id": "dc-062", "text": "Gracias por la ayuda, eso era todo, hasta luego.", "gold": "colgar", "tags": ["farewell"], "source": "coop.farewell"}
+{"id": "dc-063", "text": "buenas tardes quisiera saber si ustedes tienen agencia en zona norte", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-064", "text": "la cooperativa abre los sábados", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-065", "text": "necesito información de los horarios de lunes a viernes", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-066", "text": "hola qué tal me pueden decir qué ciudad tienen", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-067", "text": "necesito confirmar si atienden feriados hoy", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-068", "text": "buenas tardes quiero saber qué hora cierran", "gold": "ninguno", "tags": ["open", "asr"], "source": "coop.open"}
+{"id": "dc-069", "text": "buenas tardes, ¿me escucha, por favor?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "dc-070", "text": "diga, cooperativa ahorro y crédito, aquí atiendo.", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "dc-071", "text": "hola, ¿podrían atenderme un momento?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "dc-072", "text": "un momentito, ¿me oye?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "dc-073", "text": "sí, soy yo, ¿están ahí?", "gold": "ninguno", "tags": ["greeting"], "source": "coop.greeting"}
+{"id": "dc-074", "text": "no entiendo nunca qué quiere el sistema", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "dc-075", "text": "está repitiendo lo mismo desde hace cinco minutos", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "dc-076", "text": "oye ya me estás aburriendo con ese tema", "gold": "ninguno", "tags": ["frustration", "asr"], "source": "coop.frustration"}
+{"id": "dc-077", "text": "oye hermano no me cuelgue que todavía me faltó un dato que digan", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "coop.negated-hangup"}
+{"id": "dc-078", "text": "disculpa no me cuelgen que me estoy tardando mucho con el documento", "gold": "ninguno", "tags": ["negated-hangup", "asr"], "source": "coop.negated-hangup"}

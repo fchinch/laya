@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.cards.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Cards», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "look i am calling about a general inquiry so dont put me through to cards",
+  "i just need to know the hours for the downtown branch and i want to ask the agent something",
+  "please dont direct me to any other department i just want to speak with you about a question i have",
+  "i am not with cards department i need an agent to help me out",
+  "i have a quick question and i do not want to be transferred to the cards team",
+  "i do not want to be transferred to another department i just want to ask you something real quick"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "look i am calling about a general inquiry so dont put me through to cards": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just need to know the hours for the downtown branch and i want to ask the agent something": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please dont direct me to any other department i just want to speak with you about a question i have": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i am not with cards department i need an agent to help me out": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i have a quick question and i do not want to be transferred to the cards team": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i do not want to be transferred to another department i just want to ask you something real quick": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "look i am calling about a general inquiry so dont put me through to cards": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i just need to know the hours for the downtown branch and i want to ask the agent something": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please dont direct me to any other department i just want to speak with you about a question i have": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not with cards department i need an agent to help me out": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i have a quick question and i do not want to be transferred to the cards team": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i do not want to be transferred to another department i just want to ask you something real quick": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

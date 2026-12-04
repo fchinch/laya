@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Cobros», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye no me pase con cobros, solo tengo una duda",
+  "quisiera hablar con la persona que me atendió antes",
+  "no me conecte con cobros, solo necesito saber el horario",
+  "no la pongan con cobros por favor",
+  "habla quien me atendió hace un momento",
+  "me interesa hablar con la persona que me atendió en la cooperativa"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye no me pase con cobros, solo tengo una duda": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera hablar con la persona que me atendió antes": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me conecte con cobros, solo necesito saber el horario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no la pongan con cobros por favor": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "habla quien me atendió hace un momento": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "me interesa hablar con la persona que me atendió en la cooperativa": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye no me pase con cobros, solo tengo una duda": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera hablar con la persona que me atendió antes": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me conecte con cobros, solo necesito saber el horario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no la pongan con cobros por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "habla quien me atendió hace un momento": {
+    "label": "Atención al socio",
+    "raw": "{ \"label\": \"Atención al socio\" }"
+   },
+   "me interesa hablar con la persona que me atendió en la cooperativa": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

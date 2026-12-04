@@ -1,0 +1,197 @@
+{
+ "name": "bank_en.cards.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Cards",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: their credit or debit card: activating it, the limit, paying it, a charge on the card, it was lost or stolen, or blocking it. They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "i need to put some money on my card right now",
+  "hello my card was declined at the grocery store",
+  "can you check why i have a thirty dollar charge i didn't make",
+  "i need to increase my credit limit by five hundred dollars",
+  "i lost my debit card this morning and need it blocked",
+  "i activated my new card yesterday but it won't work online",
+  "how much can i spend before i hit my limit today",
+  "someone tried to use my card at a gas station in another state",
+  "i need to pay off my balance but i don't know the phone number",
+  "i just got this card in the mail and need to set my pin",
+  "my card was stolen out of my wallet and i'm locked out",
+  "i'd like to pay my credit card bill by phone right now",
+  "i need to know if my card is blocked for some reason",
+  "i don't see my credit limit anywhere on the screen",
+  "the machine said my card is expired but i just got it",
+  "someone charged me for a gym membership i never joined",
+  "my card is missing and i need a new one overnighted",
+  "i want to make sure my card isn't compromised",
+  "i need to speak to someone about my cash advance limit",
+  "i just moved and need to update my address on my card"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i need to put some money on my card right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "hello my card was declined at the grocery store": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "can you check why i have a thirty dollar charge i didn't make": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to increase my credit limit by five hundred dollars": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i lost my debit card this morning and need it blocked": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i activated my new card yesterday but it won't work online": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "how much can i spend before i hit my limit today": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "someone tried to use my card at a gas station in another state": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to pay off my balance but i don't know the phone number": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i just got this card in the mail and need to set my pin": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "my card was stolen out of my wallet and i'm locked out": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i'd like to pay my credit card bill by phone right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to know if my card is blocked for some reason": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i don't see my credit limit anywhere on the screen": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "the machine said my card is expired but i just got it": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "someone charged me for a gym membership i never joined": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "my card is missing and i need a new one overnighted": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i want to make sure my card isn't compromised": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to speak to someone about my cash advance limit": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i just moved and need to update my address on my card": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i need to put some money on my card right now": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   },
+   "hello my card was declined at the grocery store": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "can you check why i have a thirty dollar charge i didn't make": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to increase my credit limit by five hundred dollars": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i lost my debit card this morning and need it blocked": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i activated my new card yesterday but it won't work online": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "how much can i spend before i hit my limit today": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "someone tried to use my card at a gas station in another state": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   },
+   "i need to pay off my balance but i don't know the phone number": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i just got this card in the mail and need to set my pin": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "my card was stolen out of my wallet and i'm locked out": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i'd like to pay my credit card bill by phone right now": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to know if my card is blocked for some reason": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i don't see my credit limit anywhere on the screen": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "the machine said my card is expired but i just got it": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   },
+   "someone charged me for a gym membership i never joined": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "my card is missing and i need a new one overnighted": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i want to make sure my card isn't compromised": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to speak to someone about my cash advance limit": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i just moved and need to update my address on my card": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   }
+  }
+ }
+}

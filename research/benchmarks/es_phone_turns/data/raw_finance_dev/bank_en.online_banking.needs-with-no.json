@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Online banking",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "hey i cant get into my account",
+  "it keeps telling me my password is wrong",
+  "i never got the token to log in",
+  "i dont have my phone right now",
+  "my screen just freezes when i tap login",
+  "i dont know what to do about it"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i cant get into my account": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it keeps telling me my password is wrong": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i never got the token to log in": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "i dont have my phone right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "my screen just freezes when i tap login": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i dont know what to do about it": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i cant get into my account": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it keeps telling me my password is wrong": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i never got the token to log in": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i dont have my phone right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "my screen just freezes when i tap login": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i dont know what to do about it": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

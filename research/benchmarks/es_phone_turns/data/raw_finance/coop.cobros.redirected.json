@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Cobros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Créditos» y en la misma frase pide o explica que necesita esto: pagos atrasados, mora, un arreglo de pago, o una llamada de cobro que recibió. Lo que necesita queda claro.",
+ "phrases": [
+  "oye necesito que me ayuden con una llamada de cobro que me llegó y me dice que tengo mora",
+  "necesito que arreglen este pago atrasado que tengo pendiente con ustedes",
+  "busco un arreglo de pago para mi deuda, no quiero créditos ahora",
+  "me están cobrando en la calle y yo quiero hablar con el banco de esta llamada de cobro",
+  "necesito que me ayuden con los pagos atrasados de mi cuenta personal",
+  "me enviaron una carta con cobro y me quedé con una mora, favor de ayudarme"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye necesito que me ayuden con una llamada de cobro que me llegó y me dice que tengo mora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito que arreglen este pago atrasado que tengo pendiente con ustedes": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "busco un arreglo de pago para mi deuda, no quiero créditos ahora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me están cobrando en la calle y yo quiero hablar con el banco de esta llamada de cobro": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito que me ayuden con los pagos atrasados de mi cuenta personal": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me enviaron una carta con cobro y me quedé con una mora, favor de ayudarme": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye necesito que me ayuden con una llamada de cobro que me llegó y me dice que tengo mora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "necesito que arreglen este pago atrasado que tengo pendiente con ustedes": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "busco un arreglo de pago para mi deuda, no quiero créditos ahora": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me están cobrando en la calle y yo quiero hablar con el banco de esta llamada de cobro": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "necesito que me ayuden con los pagos atrasados de mi cuenta personal": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "me enviaron una carta con cobro y me quedé con una mora, favor de ayudarme": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  }
+ }
+}

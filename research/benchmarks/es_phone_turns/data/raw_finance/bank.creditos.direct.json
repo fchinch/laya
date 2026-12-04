@@ -1,0 +1,71 @@
+{
+ "name": "bank.creditos.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Créditos». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "holi disculpa qué tal paso con crédito porfa",
+  "necesito hablar con créditos urgente me esperan",
+  "oye que onda ahí con los créditos",
+  "miren necesito un crédito urgentemente por favor",
+  "quedo en crédito tengo una duda",
+  "poneme con créditos ya por fa"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "holi disculpa qué tal paso con crédito porfa": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos urgente me esperan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye que onda ahí con los créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "miren necesito un crédito urgentemente por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quedo en crédito tengo una duda": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "poneme con créditos ya por fa": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "holi disculpa qué tal paso con crédito porfa": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos urgente me esperan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye que onda ahí con los créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "miren necesito un crédito urgentemente por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quedo en crédito tengo una duda": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "poneme con créditos ya por fa": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

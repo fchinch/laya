@@ -1,0 +1,71 @@
+{
+ "name": "coop.afiliacion.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Afiliación",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Afiliación». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "pasame con la afiliación por favor",
+  "necesito hablar con afiliación ya",
+  "llamando para la afiliación",
+  "habla con afiliación",
+  "quiero ser afiliado me dicen",
+  "pasame a afiliación ya"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "pasame con la afiliación por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hablar con afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "llamando para la afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "habla con afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quiero ser afiliado me dicen": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pasame a afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "pasame con la afiliación por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hablar con afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "llamando para la afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "habla con afiliación": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quiero ser afiliado me dicen": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pasame a afiliación ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  }
+ }
+}

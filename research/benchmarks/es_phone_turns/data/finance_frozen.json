@@ -1,0 +1,19 @@
+{
+ "written_at": "2026-12-03T12:52:17.581785+00:00",
+ "writer": "glm-4.7-flash:q8_0",
+ "readers": [
+  "glm-4.7-flash:q8_0",
+  "qwen3.6:35b-a3b-q8_0"
+ ],
+ "stats": {
+  "candidates": 636,
+  "kept": 220,
+  "disagreed": 188,
+  "over_cap": 228
+ },
+ "files": {
+  "data/finance_bank.jsonl": "a9b23d3829e5658d",
+  "data/finance_coop.jsonl": "693a594c9f88fdac",
+  "data/finance_bank_en.jsonl": "8cddb844317db788"
+ }
+}

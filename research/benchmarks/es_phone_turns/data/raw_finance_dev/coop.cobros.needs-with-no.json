@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.needs-with-no",
+ "menu": "coop",
+ "kind": "needs-with-no",
+ "intended": "Cobros",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: pagos atrasados, mora, un arreglo de pago, o una llamada de cobro que recibió. En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "oye perdón si te molesto, pero no tengo ni un solo peso para pagar mi cuota de este mes",
+  "no me han llamado de cobro todavía pero ya sé que me van a reclamar por lo del atraso",
+  "oye disculpame pero no me llega el mensaje para arreglar la cuota que me pasaron ayer",
+  "perdona mi insistencia pero no puedo pagar esa cantidad porque mi sueldo se atrasó",
+  "no me llegó el correo con la propuesta de pago y necesito saber qué pasa con mi cuenta",
+  "necesito que me ayuden urgente porque no tengo los fondos para cubrir lo vencido"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye perdón si te molesto, pero no tengo ni un solo peso para pagar mi cuota de este mes": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no me han llamado de cobro todavía pero ya sé que me van a reclamar por lo del atraso": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye disculpame pero no me llega el mensaje para arreglar la cuota que me pasaron ayer": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "perdona mi insistencia pero no puedo pagar esa cantidad porque mi sueldo se atrasó": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no me llegó el correo con la propuesta de pago y necesito saber qué pasa con mi cuenta": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito que me ayuden urgente porque no tengo los fondos para cubrir lo vencido": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye perdón si te molesto, pero no tengo ni un solo peso para pagar mi cuota de este mes": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "no me han llamado de cobro todavía pero ya sé que me van a reclamar por lo del atraso": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "oye disculpame pero no me llega el mensaje para arreglar la cuota que me pasaron ayer": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   },
+   "perdona mi insistencia pero no puedo pagar esa cantidad porque mi sueldo se atrasó": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "no me llegó el correo con la propuesta de pago y necesito saber qué pasa con mi cuenta": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   },
+   "necesito que me ayuden urgente porque no tengo los fondos para cubrir lo vencido": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   }
+  }
+ }
+}

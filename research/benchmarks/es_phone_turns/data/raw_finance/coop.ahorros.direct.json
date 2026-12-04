@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Ahorros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Ahorros». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "holaaaa quisiera hablar con ahorros por favor",
+  "pasame con ahorros urgente",
+  "necesito comunicarme con el área de ahorros",
+  "hola llamo por ahorros",
+  "necesito hablar con área de ahorros",
+  "holaaaa, llamo por ahorros"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "holaaaa quisiera hablar con ahorros por favor": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "pasame con ahorros urgente": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito comunicarme con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola llamo por ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito hablar con área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "holaaaa, llamo por ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "holaaaa quisiera hablar con ahorros por favor": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "pasame con ahorros urgente": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito comunicarme con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola llamo por ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito hablar con área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "holaaaa, llamo por ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  }
+ }
+}

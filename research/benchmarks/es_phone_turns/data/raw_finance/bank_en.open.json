@@ -1,0 +1,125 @@
+{
+ "name": "bank_en.open",
+ "menu": "bank_en",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 12 different general-information questions a person asks a bank on the phone that anyone at the front desk can answer: opening hours, where a branch is, whether they open on holidays, the name of who is answering. They do not ask to be transferred and are not about their own case.",
+ "phrases": [
+  "do you guys close for thanksgiving this year",
+  "i need the address for the downtown branch",
+  "what time do you open tomorrow morning",
+  "which bank is this im calling",
+  "will the branches be open on labor day",
+  "hello im looking for the closest one",
+  "who am i talking to right now",
+  "do you stay open until six pm",
+  "do you have a location in the mall",
+  "i need the main branch phone number please",
+  "is this the teller line or customer service",
+  "when do you guys shut down on sundays"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "do you guys close for thanksgiving this year": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need the address for the downtown branch": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time do you open tomorrow morning": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "which bank is this im calling": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "will the branches be open on labor day": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hello im looking for the closest one": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "who am i talking to right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "do you stay open until six pm": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "do you have a location in the mall": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need the main branch phone number please": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "is this the teller line or customer service": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "when do you guys shut down on sundays": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "do you guys close for thanksgiving this year": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need the address for the downtown branch": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "what time do you open tomorrow morning": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "which bank is this im calling": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "will the branches be open on labor day": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hello im looking for the closest one": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "who am i talking to right now": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "do you stay open until six pm": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "do you have a location in the mall": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i need the main branch phone number please": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "is this the teller line or customer service": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "when do you guys shut down on sundays": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

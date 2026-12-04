@@ -1,0 +1,63 @@
+{
+ "name": "coop.ahorros.direct",
+ "menu": "coop",
+ "kind": "direct",
+ "intended": "Ahorros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y pide que la pasen, comuniquen o transfieran con el área de «Ahorros». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "hola pasame ahorros por favor",
+  "hola quisiera comunicarme con el área de ahorros",
+  "hola por favor con el área de ahorros",
+  "necesito hablar con el departamento de ahorros, pasame",
+  "por favor con el área de ahorros, urgente",
+  "llamando para hablar con ahorros, pasame al área"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola pasame ahorros por favor": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola quisiera comunicarme con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola por favor con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito hablar con el departamento de ahorros, pasame": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "llamando para hablar con ahorros, pasame al área": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola pasame ahorros por favor": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola quisiera comunicarme con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "hola por favor con el área de ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito hablar con el departamento de ahorros, pasame": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "llamando para hablar con ahorros, pasame al área": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  }
+ }
+}

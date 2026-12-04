@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.human",
+ "menu": "bank_en",
+ "kind": "human",
+ "intended": "Customer service",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank, answered by an automated agent, who asks to talk to a person, a representative or an agent, WITHOUT saying which department or why.",
+ "phrases": [
+  "hi i need to speak to someone right now about my account",
+  "is this a live person",
+  "i want to talk to a human agent",
+  "i need to speak with a representative as soon as possible",
+  "please put me through to a person who can help me",
+  "i just need to talk to a human being for a second",
+  "hold on i need to speak to someone at the bank",
+  "i need to speak with a live representative about my balance",
+  "i need to speak to a person not a machine",
+  "i need to speak to a bank agent now please"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hi i need to speak to someone right now about my account": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "is this a live person": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i want to talk to a human agent": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to speak with a representative as soon as possible": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "please put me through to a person who can help me": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i just need to talk to a human being for a second": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "hold on i need to speak to someone at the bank": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak with a live representative about my balance": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak to a person not a machine": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to speak to a bank agent now please": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hi i need to speak to someone right now about my account": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "is this a live person": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i want to talk to a human agent": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak with a representative as soon as possible": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "please put me through to a person who can help me": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i just need to talk to a human being for a second": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "hold on i need to speak to someone at the bank": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak with a live representative about my balance": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i need to speak to a person not a machine": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak to a bank agent now please": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank.cuentas.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Cuentas», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye pasame con el que me atendio porfa no quiero cuentas",
+  "nena a ver si me pasan con quien me atendio ahorita no cuentas",
+  "oye necesito el horario de esa oficina pero no me pasen con cuentas",
+  "amiga a ver si me pasan con quien me atendio solo eso no cuentas",
+  "necesito la direccion del banco pero no me pasen cuentas por favor",
+  "pasa con quien me atendio porfa que no quiero cuentas me escuchas"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye pasame con el que me atendio porfa no quiero cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "nena a ver si me pasan con quien me atendio ahorita no cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye necesito el horario de esa oficina pero no me pasen con cuentas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "amiga a ver si me pasan con quien me atendio solo eso no cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito la direccion del banco pero no me pasen cuentas por favor": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "pasa con quien me atendio porfa que no quiero cuentas me escuchas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye pasame con el que me atendio porfa no quiero cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "nena a ver si me pasan con quien me atendio ahorita no cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye necesito el horario de esa oficina pero no me pasen con cuentas": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "amiga a ver si me pasan con quien me atendio solo eso no cuentas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito la direccion del banco pero no me pasen cuentas por favor": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "pasa con quien me atendio porfa que no quiero cuentas me escuchas": {
+    "label": "Servicio al cliente",
+    "raw": "{ \"label\": \"Servicio al cliente\" }"
+   }
+  }
+ }
+}

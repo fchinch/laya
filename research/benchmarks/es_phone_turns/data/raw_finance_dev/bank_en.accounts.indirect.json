@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.accounts.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Accounts",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "i need to see a statement from my checking account because i think i'm missing a deposit",
+  "can you tell me the balance in my savings account right now",
+  "i need to know why a transfer i made yesterday hasn't showed up yet",
+  "i would like to open a new savings account please",
+  "i haven't received a statement for my checking account in a couple of months",
+  "my direct deposit didn't show up in my account this morning",
+  "i need to verify the balance in my checking account before i go to the store",
+  "i think there might be an error with a deposit i made last week",
+  "i need to get a new statement for my savings account to send to my accountant",
+  "i'm trying to figure out why a transfer i sent has not been received yet"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i need to see a statement from my checking account because i think i'm missing a deposit": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "can you tell me the balance in my savings account right now": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to know why a transfer i made yesterday hasn't showed up yet": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i would like to open a new savings account please": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i haven't received a statement for my checking account in a couple of months": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "my direct deposit didn't show up in my account this morning": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i need to verify the balance in my checking account before i go to the store": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i think there might be an error with a deposit i made last week": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i need to get a new statement for my savings account to send to my accountant": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i'm trying to figure out why a transfer i sent has not been received yet": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i need to see a statement from my checking account because i think i'm missing a deposit": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "can you tell me the balance in my savings account right now": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i need to know why a transfer i made yesterday hasn't showed up yet": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i would like to open a new savings account please": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i haven't received a statement for my checking account in a couple of months": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "my direct deposit didn't show up in my account this morning": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to verify the balance in my checking account before i go to the store": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i think there might be an error with a deposit i made last week": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i need to get a new statement for my savings account to send to my accountant": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i'm trying to figure out why a transfer i sent has not been received yet": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  }
+ }
+}

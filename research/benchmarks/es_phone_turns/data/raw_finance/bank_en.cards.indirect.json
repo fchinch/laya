@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.cards.indirect",
+ "menu": "bank_en",
+ "kind": "indirect",
+ "intended": "Cards",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank about this: their credit or debit card: activating it, the limit, paying it, a charge on the card, it was lost or stolen, or blocking it. They describe what they need or the problem with THEIR case. They do not name any department or ask to be transferred.",
+ "phrases": [
+  "hey i need to activate my new chase card but the machine says its not registered yet",
+  "i have a weird charge on my account that i didnt make and its stressing me out",
+  "i need to lower my limit on this card because i spend way too much",
+  "my credit card got stolen yesterday and i really need to freeze the account right now",
+  "why is my card declining at the pump when i have plenty of money in the bank",
+  "i tried to pay the bill but the system keeps giving me an error code",
+  "i lost my card in the seat of my car and i cannot find it anywhere",
+  "i need to report a suspicious purchase that came through late last night",
+  "i want to put a block on the card because i think someone has my pin number",
+  "i just got my new debit card and im trying to set up my pin so i can use it"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i need to activate my new chase card but the machine says its not registered yet": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i have a weird charge on my account that i didnt make and its stressing me out": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to lower my limit on this card because i spend way too much": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "my credit card got stolen yesterday and i really need to freeze the account right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "why is my card declining at the pump when i have plenty of money in the bank": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i tried to pay the bill but the system keeps giving me an error code": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i lost my card in the seat of my car and i cannot find it anywhere": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i need to report a suspicious purchase that came through late last night": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i want to put a block on the card because i think someone has my pin number": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i just got my new debit card and im trying to set up my pin so i can use it": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i need to activate my new chase card but the machine says its not registered yet": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i have a weird charge on my account that i didnt make and its stressing me out": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   },
+   "i need to lower my limit on this card because i spend way too much": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "my credit card got stolen yesterday and i really need to freeze the account right now": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "why is my card declining at the pump when i have plenty of money in the bank": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i tried to pay the bill but the system keeps giving me an error code": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i lost my card in the seat of my car and i cannot find it anywhere": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i need to report a suspicious purchase that came through late last night": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   },
+   "i want to put a block on the card because i think someone has my pin number": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i just got my new debit card and im trying to set up my pin so i can use it": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   }
+  }
+ }
+}

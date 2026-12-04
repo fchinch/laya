@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.online_banking.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Online banking",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Loans» and, in the same sentence, asks for or explains that they need this: the app or online banking: user name, password, token, cannot log in or the app fails (not money that did not arrive). What they need is clear.",
+ "phrases": [
+  "actually i need some help with my username and password cause the app is failing",
+  "i cant log in to online banking and i need you to reset my token code",
+  "hey the app keeps crashing whenever i try to open it so i need my password",
+  "i dont want any loans i just need to reset my username and password cause it wont work",
+  "it says my password is wrong every time i try to log in to the app",
+  "im trying to use online banking but i lost my token and now i cant get in"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "actually i need some help with my username and password cause the app is failing": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant log in to online banking and i need you to reset my token code": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "hey the app keeps crashing whenever i try to open it so i need my password": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i dont want any loans i just need to reset my username and password cause it wont work": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it says my password is wrong every time i try to log in to the app": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "im trying to use online banking but i lost my token and now i cant get in": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "actually i need some help with my username and password cause the app is failing": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i cant log in to online banking and i need you to reset my token code": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "hey the app keeps crashing whenever i try to open it so i need my password": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "i dont want any loans i just need to reset my username and password cause it wont work": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "it says my password is wrong every time i try to log in to the app": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "im trying to use online banking but i lost my token and now i cant get in": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  }
+ }
+}

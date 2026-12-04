@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Ahorros» y en la misma frase pide o explica que necesita esto: un préstamo de socio: pedirlo, los requisitos para su caso, el desembolso o la cuota de este mes (no pagos atrasados ni mora). Lo que necesita queda claro.",
+ "phrases": [
+  "oye buenas tardes le llamo por favor para decirle que no es con ahorros y necesito pedir el préstamo de socio urgente",
+  "si no manda los requisitos para mi caso porque ya vengo mucho tiempo y necesito el desembolso ahora mismo",
+  "necesito pedir el préstamo de socio y no vengan con pagos atrasados ni mora, me entienden",
+  "oye buenas tardes, no soy con ahorros pero sí necesito pedir el préstamo de socio urgente",
+  "por favor me explican los requisitos para mi caso y necesito el préstamo de socio ahora",
+  "oye buenas tardes necesito pedir el préstamo de socio sin pagos atrasados ni mora urgente"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye buenas tardes le llamo por favor para decirle que no es con ahorros y necesito pedir el préstamo de socio urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "si no manda los requisitos para mi caso porque ya vengo mucho tiempo y necesito el desembolso ahora mismo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito pedir el préstamo de socio y no vengan con pagos atrasados ni mora, me entienden": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye buenas tardes, no soy con ahorros pero sí necesito pedir el préstamo de socio urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor me explican los requisitos para mi caso y necesito el préstamo de socio ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye buenas tardes necesito pedir el préstamo de socio sin pagos atrasados ni mora urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye buenas tardes le llamo por favor para decirle que no es con ahorros y necesito pedir el préstamo de socio urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "si no manda los requisitos para mi caso porque ya vengo mucho tiempo y necesito el desembolso ahora mismo": {
+    "label": "Créditos",
+    "raw": "{\n\"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "necesito pedir el préstamo de socio y no vengan con pagos atrasados ni mora, me entienden": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "oye buenas tardes, no soy con ahorros pero sí necesito pedir el préstamo de socio urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "por favor me explican los requisitos para mi caso y necesito el préstamo de socio ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye buenas tardes necesito pedir el préstamo de socio sin pagos atrasados ni mora urgente": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

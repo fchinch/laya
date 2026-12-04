@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Accounts",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "i cant log into my checking account because the app says i dont have a login yet",
+  "it doesnt show that i deposited the two hundred dollars i sent yesterday",
+  "i never got the statement for june that i asked for a few weeks ago",
+  "i dont see any money in my savings account even though i know i just transferred some over",
+  "i can't figure out how to set up a recurring transfer to my other bank",
+  "it says my account is closed but i never asked for that to happen"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i cant log into my checking account because the app says i dont have a login yet": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it doesnt show that i deposited the two hundred dollars i sent yesterday": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i never got the statement for june that i asked for a few weeks ago": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i dont see any money in my savings account even though i know i just transferred some over": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i can't figure out how to set up a recurring transfer to my other bank": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "it says my account is closed but i never asked for that to happen": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i cant log into my checking account because the app says i dont have a login yet": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "it doesnt show that i deposited the two hundred dollars i sent yesterday": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i never got the statement for june that i asked for a few weeks ago": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i dont see any money in my savings account even though i know i just transferred some over": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i can't figure out how to set up a recurring transfer to my other bank": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "it says my account is closed but i never asked for that to happen": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   }
+  }
+ }
+}

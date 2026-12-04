@@ -1,0 +1,9 @@
+{
+ "written_at": "2026-12-03T17:19:19.331238+00:00",
+ "writer": "Claude, by hand, from the label policy in finance.py",
+ "files": {
+  "data/finance_dev2_bank.jsonl": "bf1881f717d417ea",
+  "data/finance_dev2_coop.jsonl": "4f9ae07ef5be7e67",
+  "data/finance_dev2_bank_en.jsonl": "0acb6775c734fe84"
+ }
+}

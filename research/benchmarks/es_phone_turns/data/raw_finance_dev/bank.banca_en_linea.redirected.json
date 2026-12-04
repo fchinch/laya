@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Banca en línea",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Créditos» y en la misma frase pide o explica que necesita esto: la app o la banca en línea: usuario, contraseña, token, no puede entrar o la app falla (no dinero que no llegó). Lo que necesita queda claro.",
+ "phrases": [
+  "oye me tocó llamar por que la aplicación me está bloqueando",
+  "necesito la contraseña urgente no puedo entrar a la banca",
+  "oye mira me dijeron que el dinero ya llegó pero no está en la cuenta",
+  "llamé porque tengo el token y no me deja entrar al sistema",
+  "necesito que me den el usuario y la clave para ver los movimientos",
+  "me pide el token pero ya lo tengo y la app sigue fallando"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye me tocó llamar por que la aplicación me está bloqueando": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito la contraseña urgente no puedo entrar a la banca": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "oye mira me dijeron que el dinero ya llegó pero no está en la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "llamé porque tengo el token y no me deja entrar al sistema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me den el usuario y la clave para ver los movimientos": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "me pide el token pero ya lo tengo y la app sigue fallando": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye me tocó llamar por que la aplicación me está bloqueando": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito la contraseña urgente no puedo entrar a la banca": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "oye mira me dijeron que el dinero ya llegó pero no está en la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "llamé porque tengo el token y no me deja entrar al sistema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me den el usuario y la clave para ver los movimientos": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "me pide el token pero ya lo tengo y la app sigue fallando": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}

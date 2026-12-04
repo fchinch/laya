@@ -1,0 +1,71 @@
+{
+ "name": "coop.creditos.needs-with-no",
+ "menu": "coop",
+ "kind": "needs-with-no",
+ "intended": "Créditos",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: un préstamo de socio: pedirlo, los requisitos para su caso, el desembolso o la cuota de este mes (no pagos atrasados ni mora). En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "no me ha llegado el desembolso ni la cuota del mes que me corresponde, por favor ayúdenme",
+  "no puedo pedir el préstamo del socio porque no me dan los requisitos para mi caso",
+  "no me han pagado el préstamo de socio, necesito saber cuándo me desembolsan",
+  "nunca me han pagado ni un solo préstamo de socio, ayúdenme con eso ya",
+  "no tengo crédito por problemas en el socio, necesitan ayudarme con el pago",
+  "no me llega el dinero del préstamo de socio, necesito que me depositen la cuota este mes"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me ha llegado el desembolso ni la cuota del mes que me corresponde, por favor ayúdenme": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no puedo pedir el préstamo del socio porque no me dan los requisitos para mi caso": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me han pagado el préstamo de socio, necesito saber cuándo me desembolsan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "nunca me han pagado ni un solo préstamo de socio, ayúdenme con eso ya": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no tengo crédito por problemas en el socio, necesitan ayudarme con el pago": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "no me llega el dinero del préstamo de socio, necesito que me depositen la cuota este mes": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me ha llegado el desembolso ni la cuota del mes que me corresponde, por favor ayúdenme": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   },
+   "no puedo pedir el préstamo del socio porque no me dan los requisitos para mi caso": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "no me han pagado el préstamo de socio, necesito saber cuándo me desembolsan": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "nunca me han pagado ni un solo préstamo de socio, ayúdenme con eso ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no tengo crédito por problemas en el socio, necesitan ayudarme con el pago": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "no me llega el dinero del préstamo de socio, necesito que me depositen la cuota este mes": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   }
+  }
+ }
+}

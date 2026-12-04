@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.loans.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Loans",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Accounts» and, in the same sentence, asks for or explains that they need this: a personal, home or car loan: applying, the requirements for their case, disbursement, the loan balance or installment (not late payments). What they need is clear.",
+ "phrases": [
+  "hi i need to talk to a loan officer",
+  "im calling about getting a car loan",
+  "i want to apply for a personal loan",
+  "i need to know the requirements for my loan application",
+  "when can i expect the disbursement for my home loan",
+  "can you tell me my current loan balance and installment amount"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hi i need to talk to a loan officer": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "im calling about getting a car loan": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i want to apply for a personal loan": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to know the requirements for my loan application": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "when can i expect the disbursement for my home loan": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "can you tell me my current loan balance and installment amount": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hi i need to talk to a loan officer": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "im calling about getting a car loan": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i want to apply for a personal loan": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i need to know the requirements for my loan application": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "when can i expect the disbursement for my home loan": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "can you tell me my current loan balance and installment amount": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   }
+  }
+ }
+}

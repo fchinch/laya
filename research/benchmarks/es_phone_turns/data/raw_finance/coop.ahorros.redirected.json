@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Ahorros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Afiliación» y en la misma frase pide o explica que necesita esto: sus ahorros, un depósito a plazo o sus aportaciones: depositar, saber el saldo o retirar. Lo que necesita queda claro.",
+ "phrases": [
+  "oye me llamaron con afiliación, pero lo que yo necesito es retirar mis ahorros urgente",
+  "no me interesa afiliación, quiero que me depositen mi aportación ya mismo",
+  "por favor, no me dejen con afiliación, necesito saber cuánto tengo en mi depósito",
+  "oye qué tal, tengo una consulta rápida, no es por afiliación, quiero retirar mis ahorros",
+  "bueno disculpen, la verdad es que no me interesa afiliación, necesito hacer un depósito",
+  "buenas tardes, llamo por un tema aparte, no es afiliación, necesito saber el saldo de mi depósito"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye me llamaron con afiliación, pero lo que yo necesito es retirar mis ahorros urgente": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no me interesa afiliación, quiero que me depositen mi aportación ya mismo": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "por favor, no me dejen con afiliación, necesito saber cuánto tengo en mi depósito": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "oye qué tal, tengo una consulta rápida, no es por afiliación, quiero retirar mis ahorros": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "bueno disculpen, la verdad es que no me interesa afiliación, necesito hacer un depósito": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "buenas tardes, llamo por un tema aparte, no es afiliación, necesito saber el saldo de mi depósito": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye me llamaron con afiliación, pero lo que yo necesito es retirar mis ahorros urgente": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "no me interesa afiliación, quiero que me depositen mi aportación ya mismo": {
+    "label": "Ahorros",
+    "raw": "{ \"label\": \"Ahorros\" }"
+   },
+   "por favor, no me dejen con afiliación, necesito saber cuánto tengo en mi depósito": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "oye qué tal, tengo una consulta rápida, no es por afiliación, quiero retirar mis ahorros": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "bueno disculpen, la verdad es que no me interesa afiliación, necesito hacer un depósito": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "buenas tardes, llamo por un tema aparte, no es afiliación, necesito saber el saldo de mi depósito": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   }
+  }
+ }
+}

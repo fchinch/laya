@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Ahorros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Afiliación» y en la misma frase pide o explica que necesita esto: sus ahorros, un depósito a plazo o sus aportaciones: depositar, saber el saldo o retirar. Lo que necesita queda claro.",
+ "phrases": [
+  "no soy de la afiliación, necesito que me dejen hacer un depósito.",
+  "solicito que me consulten el saldo de mis ahorros, no es afiliación.",
+  "necesito retirar mis ahorros, por favor que me atiendan, no es afiliación.",
+  "no soy con afiliación, necesito hacer un depósito de mis ahorros.",
+  "necesito saber cuánto tengo en mi depósito a plazo, no es afiliación.",
+  "no soy de afiliación, necesito retirar mis aportaciones, déjenme pasar."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no soy de la afiliación, necesito que me dejen hacer un depósito.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "solicito que me consulten el saldo de mis ahorros, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito retirar mis ahorros, por favor que me atiendan, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no soy con afiliación, necesito hacer un depósito de mis ahorros.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito saber cuánto tengo en mi depósito a plazo, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no soy de afiliación, necesito retirar mis aportaciones, déjenme pasar.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no soy de la afiliación, necesito que me dejen hacer un depósito.": {
+    "label": "Ahorros",
+    "raw": "{ \"label\": \"Ahorros\" }"
+   },
+   "solicito que me consulten el saldo de mis ahorros, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{ \"label\": \"Ahorros\" }"
+   },
+   "necesito retirar mis ahorros, por favor que me atiendan, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no soy con afiliación, necesito hacer un depósito de mis ahorros.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "necesito saber cuánto tengo en mi depósito a plazo, no es afiliación.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "no soy de afiliación, necesito retirar mis aportaciones, déjenme pasar.": {
+    "label": "Ahorros",
+    "raw": "{ \"label\": \"Ahorros\" }"
+   }
+  }
+ }
+}

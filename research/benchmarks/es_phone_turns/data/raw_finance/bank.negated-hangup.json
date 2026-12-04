@@ -1,0 +1,71 @@
+{
+ "name": "bank.negated-hangup",
+ "menu": "bank",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona en una llamada a un banco que pide que NO le cuelguen o aclara que todavía no terminó. Cada una lleva una negación clara.",
+ "phrases": [
+  "no me corten la voz que sigo acá, no dejen que me cuelguen",
+  "oye no me cuelguen, por favor, ni se vayan a otro lado",
+  "estoy hablando con ustedes, no me corten todavía",
+  "no me den que me cuelguen por favor, termino en un segundo",
+  "escuchen, no me cuelguen, por favor, no me dejen en blanco",
+  "no, no me corte, que sigo hablando y no quiero que me cuelguen"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me corten la voz que sigo acá, no dejen que me cuelguen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me cuelguen, por favor, ni se vayan a otro lado": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "estoy hablando con ustedes, no me corten todavía": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me den que me cuelguen por favor, termino en un segundo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "escuchen, no me cuelguen, por favor, no me dejen en blanco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no, no me corte, que sigo hablando y no quiero que me cuelguen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me corten la voz que sigo acá, no dejen que me cuelguen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me cuelguen, por favor, ni se vayan a otro lado": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "estoy hablando con ustedes, no me corten todavía": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me den que me cuelguen por favor, termino en un segundo": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "escuchen, no me cuelguen, por favor, no me dejen en blanco": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no, no me corte, que sigo hablando y no quiero que me cuelguen": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "name": "bank.creditos.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Créditos». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "hablá con créditos por favor",
+  "necesito hablar con créditos ya",
+  "¿podés pasarme créditos?",
+  "conectame con el área de créditos",
+  "quiero hablar con créditos ahora",
+  "con créditos por favor"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hablá con créditos por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "¿podés pasarme créditos?": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "conectame con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero hablar con créditos ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hablá con créditos por favor": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito hablar con créditos ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "¿podés pasarme créditos?": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "conectame con el área de créditos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "quiero hablar con créditos ahora": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

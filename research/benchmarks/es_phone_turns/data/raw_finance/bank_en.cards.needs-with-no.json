@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.cards.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Cards",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: their credit or debit card: activating it, the limit, paying it, a charge on the card, it was lost or stolen, or blocking it. In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "i cant get the card to work for online purchases",
+  "it doesn't seem like my new card limit is showing up",
+  "i never got my replacement debit card in the mail",
+  "i cant remember my password for the mobile banking app",
+  "it says i dont have an available balance on my card",
+  "i cant pay the bill online and i really need to"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i cant get the card to work for online purchases": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it doesn't seem like my new card limit is showing up": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i never got my replacement debit card in the mail": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i cant remember my password for the mobile banking app": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it says i dont have an available balance on my card": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i cant pay the bill online and i really need to": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i cant get the card to work for online purchases": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "it doesn't seem like my new card limit is showing up": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i never got my replacement debit card in the mail": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i cant remember my password for the mobile banking app": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it says i dont have an available balance on my card": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "i cant pay the bill online and i really need to": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   }
+  }
+ }
+}

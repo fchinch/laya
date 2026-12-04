@@ -1,0 +1,71 @@
+{
+ "name": "bank.creditos.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Cuentas» y en la misma frase pide o explica que necesita esto: un préstamo personal, de vivienda o de vehículo: pedirlo, los requisitos para su caso, el desembolso, el saldo o la cuota de su préstamo (no pagos atrasados). Lo que necesita queda claro.",
+ "phrases": [
+  "hola quiero solicitar un préstamo personal urgente urgente hola",
+  "necesito información urgente sobre los requisitos para mi préstamo personal",
+  "oye necesito que me desembolsen el préstamo de vivienda ya",
+  "no soy de cuentas necesito pedir el préstamo de vehículo",
+  "necesito consultar mi saldo de préstamo de vivienda ahora mismo",
+  "necesito saber el monto de la cuota de mi préstamo personal"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola quiero solicitar un préstamo personal urgente urgente hola": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito información urgente sobre los requisitos para mi préstamo personal": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye necesito que me desembolsen el préstamo de vivienda ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no soy de cuentas necesito pedir el préstamo de vehículo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito consultar mi saldo de préstamo de vivienda ahora mismo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber el monto de la cuota de mi préstamo personal": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola quiero solicitar un préstamo personal urgente urgente hola": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito información urgente sobre los requisitos para mi préstamo personal": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye necesito que me desembolsen el préstamo de vivienda ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no soy de cuentas necesito pedir el préstamo de vehículo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito consultar mi saldo de préstamo de vivienda ahora mismo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber el monto de la cuota de mi préstamo personal": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

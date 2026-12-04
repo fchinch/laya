@@ -1,0 +1,71 @@
+{
+ "name": "coop.cobros.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Cobros",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Créditos» y en la misma frase pide o explica que necesita esto: pagos atrasados, mora, un arreglo de pago, o una llamada de cobro que recibió. Lo que necesita queda claro.",
+ "phrases": [
+  "buenas tardes no es con créditos es que tengo un pago atrasado urgente por favor ayúdeme",
+  "hola soy yo hablando con ustedes no es por créditos sino necesito un arreglo de pago ya",
+  "doy con la cooperativa por favor no es créditos necesito aclarar mis pagos atrasados",
+  "oye amiga dígame no es créditos pero me llama cobro que me molesta y necesito solución",
+  "buenas tardes dígame no es créditos pero tengo mora y necesito que me dejen pagar",
+  "buenas tardes dígame no es créditos pero recibí una llamada de cobro y necesito hablar"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes no es con créditos es que tengo un pago atrasado urgente por favor ayúdeme": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "hola soy yo hablando con ustedes no es por créditos sino necesito un arreglo de pago ya": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "doy con la cooperativa por favor no es créditos necesito aclarar mis pagos atrasados": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "oye amiga dígame no es créditos pero me llama cobro que me molesta y necesito solución": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes dígame no es créditos pero tengo mora y necesito que me dejen pagar": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "buenas tardes dígame no es créditos pero recibí una llamada de cobro y necesito hablar": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes no es con créditos es que tengo un pago atrasado urgente por favor ayúdeme": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "hola soy yo hablando con ustedes no es por créditos sino necesito un arreglo de pago ya": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   },
+   "doy con la cooperativa por favor no es créditos necesito aclarar mis pagos atrasados": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "oye amiga dígame no es créditos pero me llama cobro que me molesta y necesito solución": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "buenas tardes dígame no es créditos pero tengo mora y necesito que me dejen pagar": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "buenas tardes dígame no es créditos pero recibí una llamada de cobro y necesito hablar": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "name": "bank.farewell",
+ "menu": "bank",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas con las que una persona termina una llamada a un banco: se despide, agradece, dice que eso era todo.",
+ "phrases": [
+  "muchas gracias, chao",
+  "gracias, ya me puse al día",
+  "muchas gracias, hasta luego",
+  "gracias, me quedó claro",
+  "hasta luego, gracias",
+  "no hay problema, saludos",
+  "gracias por la atención",
+  "muchas gracias, hasta pronto",
+  "gracias, ya te aviso",
+  "gracias, que te vaya bien"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "muchas gracias, chao": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, ya me puse al día": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "muchas gracias, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, me quedó claro": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no hay problema, saludos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias por la atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "muchas gracias, hasta pronto": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, ya te aviso": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "gracias, que te vaya bien": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "muchas gracias, chao": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, ya me puse al día": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "muchas gracias, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, me quedó claro": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "no hay problema, saludos": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias por la atención": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "muchas gracias, hasta pronto": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, ya te aviso": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "gracias, que te vaya bien": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

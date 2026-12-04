@@ -1,0 +1,201 @@
+sheet,n,frase,accion
+banco,99,El comercio anuló la compra pero no veo la devolución.,Tarjetas
+banco,100,Mi crédito aparece aprobado por menos de lo que pedí.,Créditos
+banco,101,"Un momentico, estoy poniéndome los audífonos.",ninguno
+banco,102,"Necesito asistencia personalizada, no instrucciones automáticas.",Servicio al cliente
+banco,103,Necesito saber si el seguro viene incluido en la mensualidad del crédito.,Créditos
+banco,104,"Me ofrecen una tarjeta sin anualidad, quisiera detalles.",Tarjetas
+banco,105,"Le agradezco la orientación, cierro por aquí.",colgar
+banco,106,"El saldo contable no coincide con el disponible, ¿qué pasó?",Cuentas
+banco,107,Quisiera una carta de cancelación de mi préstamo anterior.,Créditos
+banco,108,Déjeme hablar con una señorita de la central.,Servicio al cliente
+banco,109,"Ya no hace falta que me atiendan, hasta pronto.",colgar
+banco,110,¿Tienen un número gratuito para llamar desde provincia?,ninguno
+banco,111,¿Puedo depositar un cheque de otro país?,Cuentas
+banco,112,Quiero separar mis ingresos de los gastos con otra cuenta.,Cuentas
+banco,113,"Vale, hasta otro rato.",colgar
+banco,114,Necesito recibir una remesa directamente en mi cuenta.,Cuentas
+banco,115,"El portal no abre en mi computadora, sale una pantalla blanca.",Banca en línea
+banco,116,"Muchas gracias, doy por terminada la consulta.",colgar
+banco,117,Voy a cortar porque entro a una reunión.,colgar
+banco,118,El teclado de la clave no aparece en la pantalla.,Banca en línea
+banco,119,¿Me prestan para comprar maquinaria agrícola?,Créditos
+banco,120,Quiero activar la huella para entrar al aplicativo.,Banca en línea
+banco,121,"No voy a continuar con esto, buen provecho.",colgar
+banco,122,Estoy pagando un préstamo con tasa variable y quisiera pasarme a fija.,Créditos
+banco,123,Me llegó un depósito de alguien que no conozco.,Cuentas
+banco,124,¿Puedo usar mi tarjeta para pagar sin contacto?,Tarjetas
+banco,125,Necesito radicar una queja con un funcionario.,Servicio al cliente
+banco,126,"Eso responde mi pregunta, que esté muy bien.",colgar
+banco,127,La sesión web se vence apenas ingreso.,Banca en línea
+banco,128,Quiero configurar las alertas de acceso al portal.,Banca en línea
+banco,129,"Disculpe, ¿usted puede comunicarme con su jefe?",Servicio al cliente
+banco,130,"Perdón, estaba hablando con mi hermano.",ninguno
+banco,131,¿Hay acceso para silla de ruedas en sus oficinas?,ninguno
+banco,132,¿Me pueden confirmar el número de referencia de una transferencia?,Cuentas
+banco,133,El cajero se tragó mi tarjeta y no la devuelve.,Tarjetas
+banco,134,"Hablamos en otra ocasión, cuídese.",colgar
+banco,135,"Mejor lo consulto cuando llegue a la casa, chau.",colgar
+banco,136,"Era una equivocación de número, disculpe.",colgar
+banco,137,Me dice que el dispositivo no está autorizado.,Banca en línea
+banco,138,¿Aceptan una propiedad de mi papá como garantía?,Créditos
+banco,139,Me salió un consumo en moneda extranjera que no entiendo.,Tarjetas
+banco,140,¿Con qué bancos tienen convenio de atención?,ninguno
+banco,141,Quiero desactivar las compras internacionales de mi tarjeta.,Tarjetas
+banco,142,¿Cómo autorizo a mi hijo para manejar mi cuenta?,Cuentas
+banco,143,¿Con qué antigüedad laboral puedo solicitar financiamiento?,Créditos
+banco,144,Quiero programar una transferencia mensual para el alquiler.,Cuentas
+banco,145,¿Me atiende alguien de la sucursal directamente?,Servicio al cliente
+banco,146,Quiero poner una reclamación formal por la atención recibida.,Servicio al cliente
+banco,147,Necesito una certificación bancaria con el número de cuenta.,Cuentas
+banco,148,"Ya encontré el dato que buscaba, muchas gracias.",colgar
+banco,149,"A ver, primero dígame qué opciones tengo.",ninguno
+banco,150,Me devolvieron un cheque por una firma que no coincide.,Cuentas
+banco,151,¿La oficina de la terminal sigue funcionando?,ninguno
+banco,152,No encuentro dónde cambiar el correo de recuperación del usuario.,Banca en línea
+banco,153,¿Me enlaza con la mesa de ayuda general?,Servicio al cliente
+banco,154,Se me olvidó la fecha de corte de la de crédito.,Tarjetas
+banco,155,¿Hay servicio de atención en otros idiomas?,ninguno
+banco,156,"Con todo respeto, prefiero tratar este asunto con un empleado.",Servicio al cliente
+banco,157,"La banda magnética se dañó, ocupo reemplazar el plástico.",Tarjetas
+banco,158,No me sirve ninguna de las opciones que me está dando el sistema.,Servicio al cliente
+banco,159,¿Hay un monto mínimo para mantener abierta la cuenta?,Cuentas
+banco,160,¿La tarjeta adicional tiene un límite separado?,Tarjetas
+banco,161,Hice un pago de la tarjeta y no se liberó el cupo.,Tarjetas
+banco,162,¿Hay financiamiento para paneles solares en la vivienda?,Créditos
+banco,163,La tarjeta virtual me figura suspendida.,Tarjetas
+banco,164,¿Puedo cambiar el día en que vence mi mensualidad?,Créditos
+banco,165,"Qué pena, marqué sin querer, me despido.",colgar
+banco,166,No puedo descargar el comprobante desde la aplicación.,Banca en línea
+banco,167,Me pide escanear el documento y se queda cargando.,Banca en línea
+banco,168,El reconocimiento facial de la aplicación no me acepta.,Banca en línea
+banco,169,Quiero convertir una compra grande en mensualidades.,Tarjetas
+banco,170,¿Cómo desvinculo el teléfono que vendí?,Banca en línea
+banco,171,Me congelaron los fondos y no sé la razón.,Cuentas
+banco,172,"No tengo tiempo ahora, finalice por favor.",colgar
+banco,173,"Cancelemos la llamada, me están esperando.",colgar
+banco,174,¿Se puede financiar la construcción por etapas?,Créditos
+banco,175,¿Se puede usar la banca virtual desde el extranjero?,Banca en línea
+banco,176,"Me pidieron un avalúo para el crédito, ¿quién lo realiza?",Créditos
+banco,177,¿Por qué me cobraron intereses si pagué el total del corte?,Tarjetas
+banco,178,El cajero recibió mis billetes pero no acreditó el depósito.,Cuentas
+banco,179,"Estoy cotizando un crédito en pesos, no en dólares.",Créditos
+banco,180,¿Me puede escuchar aunque haya ruido de fondo?,ninguno
+banco,181,"Me ofrecen un préstamo preaprobado, ¿eso ya es seguro?",Créditos
+banco,182,¿Dónde consulto los puntos que he acumulado con mis compras?,Tarjetas
+banco,183,Me aparece un código de error al validar mi identidad en la app.,Banca en línea
+banco,184,¿Hay que sacar turno para entrar a la agencia?,ninguno
+banco,185,Quiero que me devuelvan la llamada de un ejecutivo.,Servicio al cliente
+banco,186,Estoy llamando desde afuera y requiero un representante.,Servicio al cliente
+banco,187,¿Me dice si la sucursal está dentro del centro comercial?,ninguno
+banco,188,La banca digital me obliga a crear otra contraseña y no la guarda.,Banca en línea
+banco,189,"Operador, operador, eso es lo que necesito.",Servicio al cliente
+banco,190,¿Cómo se llama esta entidad exactamente?,ninguno
+banco,191,¿Qué días no trabajan por Semana Santa?,ninguno
+banco,192,El banco receptor dice que nunca recibió mi giro.,Cuentas
+banco,193,Quisiera hacer un abono directo al capital.,Créditos
+banco,194,"No me cambie de línea, todavía no he hecho la consulta.",ninguno
+banco,195,"La persona que me atendió antes me dejó en espera, necesito otro agente.",Servicio al cliente
+banco,196,¿Hay forma de que me atiendan en castellano con un operador?,Servicio al cliente
+banco,197,Necesito cambiar la dirección de entrega del plástico nuevo.,Tarjetas
+banco,198,Quiero una cuenta mancomunada para administrar los gastos del negocio.,Cuentas
+coop,99,Necesito una certificación de que pertenezco a la cooperativa.,Afiliación
+coop,100,Necesito una tabla de amortización actualizada.,Créditos
+coop,101,¿La cooperativa tiene presencia en todo el departamento?,ninguno
+coop,102,Quiero hablar con el mismo asesor que me atendió ayer.,Atención al socio
+coop,103,¿Mi jubilación cuenta como ingreso para pedir un crédito?,Créditos
+coop,104,Quiero cambiar mi firma registrada como miembro.,Afiliación
+coop,105,"Voy a entrar al médico, gracias por atender.",colgar
+coop,106,Mi libreta tiene un saldo diferente al que me dijeron en caja.,Ahorros
+coop,107,¿El préstamo tiene un seguro en caso de fallecimiento?,Créditos
+coop,108,Quiero que un encargado revise una queja que presenté la semana pasada.,Atención al socio
+coop,109,"Me surgió otra cosa, corte la llamada por favor.",colgar
+coop,110,"Disculpe, ¿es la cooperativa o una empresa diferente?",ninguno
+coop,111,¿Puedo hacer depósitos pequeños todos los días?,Ahorros
+coop,112,¿Qué pasa con mis aportes si fallezco?,Ahorros
+coop,113,"Ya conseguí el documento, no hace falta continuar.",colgar
+coop,114,Me interesa ahorrar en dólares dentro de la cooperativa.,Ahorros
+coop,115,Quiero solicitar una suspensión temporal de los cobros por incapacidad laboral.,Cobros
+coop,116,"Bueno, ahí quedamos entonces, hasta más ver.",colgar
+coop,117,"Listo, no hay pendiente de mi lado, hasta otra.",colgar
+coop,118,¿Por qué me reportaron como moroso si había un acuerdo vigente?,Cobros
+coop,119,"Me solicitaron dos referencias para el préstamo, ¿pueden ser familiares?",Créditos
+coop,120,El cobrador me dio una cifra distinta a la de la oficina.,Cobros
+coop,121,"No, déjelo nomás, que tenga buena noche.",colgar
+coop,122,¿Tienen una línea de crédito para emergencias médicas?,Créditos
+coop,123,¿Existe un monto máximo para depositar en efectivo?,Ahorros
+coop,124,Me afilié con mi cédula anterior y ahora tengo otra numeración.,Afiliación
+coop,125,Quisiera dejar una sugerencia sobre cómo están atendiendo en ventanilla.,Atención al socio
+coop,126,"Le quedo agradecido, que pase buen fin de semana.",colgar
+coop,127,Quiero evitar que le sigan cobrando al aval por mis atrasos.,Cobros
+coop,128,Me llegó una carta de cobro judicial y quiero regularizar mi préstamo.,Cobros
+coop,129,Necesito que un funcionario me atienda por teléfono y no por mensajes.,Atención al socio
+coop,130,¿Hay un buzón de sugerencias en la entrada?,ninguno
+coop,131,¿Tienen una agencia por el parque central?,ninguno
+coop,132,Quiero abrir un fondo para pagar la universidad en unos años.,Ahorros
+coop,133,"Soy extranjero con residencia, ¿me reciben como miembro?",Afiliación
+coop,134,"Todo resuelto por acá, saludos.",colgar
+coop,135,"Me tengo que bajar del bus, hablamos después.",colgar
+coop,136,"Uy, me equivoqué de institución, perdón y hasta luego.",colgar
+coop,137,Me descontaron la cuota tarde y ahora me cargaron penalidad.,Cobros
+coop,138,¿Cuánto me descuentan del desembolso por gastos administrativos?,Créditos
+coop,139,Me cambié de apellido y debo corregir mi expediente de asociado.,Afiliación
+coop,140,¿Dónde publican los horarios especiales de fin de año?,ninguno
+coop,141,¿Piden constancia de antecedentes para hacerse asociado?,Afiliación
+coop,142,Me interesa un ahorro programado para vacaciones.,Ahorros
+coop,143,¿Puedo pedir otro préstamo si me faltan dos cuotas del actual?,Créditos
+coop,144,Me descontaron una comisión por retirar mis ahorros.,Ahorros
+coop,145,¿Me comunica con el responsable de atender a los asociados?,Atención al socio
+coop,146,Tengo una situación delicada que solo explicaré a un asesor.,Atención al socio
+coop,147,Quiero que los rendimientos del plazo fijo se pasen a mi ahorro ordinario.,Ahorros
+coop,148,"Muy gentil de su parte, terminamos la comunicación.",colgar
+coop,149,¿Me confirma si hoy están trabajando normalmente?,ninguno
+coop,150,Necesito retirar el certificado antes del vencimiento.,Ahorros
+coop,151,Déjeme abrir mi agenda antes de seguir.,ninguno
+coop,152,El recibo del abono a la deuda vencida no aparece registrado.,Cobros
+coop,153,"Mándeme con el personal de atención, por favorcito.",Atención al socio
+coop,154,Mi formulario de afiliación salió rechazado por una foto borrosa.,Afiliación
+coop,155,¿Qué opciones de atención ofrece esta línea?,ninguno
+coop,156,¿Puede ponerme en comunicación con la administración?,Atención al socio
+coop,157,¿Puedo mantener mis ahorros si me pensiono?,Ahorros
+coop,158,No consigo que alguien de la cooperativa me dé una explicación.,Atención al socio
+coop,159,¿Los intereses del ahorro se capitalizan cada mes?,Ahorros
+coop,160,Quiero solicitar mi retiro definitivo como socio.,Afiliación
+coop,161,¿Se puede afiliar una pequeña empresa a la cooperativa?,Afiliación
+coop,162,Me gustaría cambiar de fiador en el crédito vigente.,Créditos
+coop,163,¿Puedo conservar mi membresía si cambio de empleador?,Afiliación
+coop,164,Tengo un crédito con garantía de vehículo y quiero liberar esa garantía.,Créditos
+coop,165,"Prefiero ir personalmente, me despido por ahora.",colgar
+coop,166,¿Dónde consigo el convenio de pago que firmé por la mora?,Cobros
+coop,167,¿Puedo pagar la deuda vencida en dos partes esta semana?,Cobros
+coop,168,Me dejaron un aviso de cobranza en la casa de mis padres.,Cobros
+coop,169,¿La afiliación se puede hacer sin ir a una oficina?,Afiliación
+coop,170,Tengo una deuda en recuperación y quiero liquidarla de una sola vez.,Cobros
+coop,171,¿Puedo mover fondos de mi ahorro corriente al fondo de aportaciones?,Ahorros
+coop,172,"Gracias, ya puedo cerrar esta llamada.",colgar
+coop,173,"Ya me llamaron de la oficina, no necesito seguir aquí.",colgar
+coop,174,Quiero un préstamo para sembrar en la próxima temporada.,Créditos
+coop,175,"Me comprometí a pagar ayer pero no pude, necesito reprogramar el acuerdo.",Cobros
+coop,176,¿Puedo elegir cuotas semanales en lugar de mensuales?,Créditos
+coop,177,Mi hijo acaba de cumplir dieciocho y quiere ingresar por su cuenta.,Afiliación
+coop,178,¿Prestan para comprar ganado a los asociados?,Créditos
+coop,179,¿Me financian un negocio que apenas va a comenzar?,Créditos
+coop,180,¿Cuál es el número de la central telefónica?,ninguno
+coop,181,¿Financian la compra de herramientas para un taller?,Créditos
+coop,182,¿Pueden asociarse dos personas de la misma familia?,Afiliación
+coop,183,¿Me permiten pagar primero las cuotas más antiguas?,Cobros
+coop,184,¿Puedo llegar sin reservar una cita?,ninguno
+coop,185,¿Me puede asignar un ejecutivo para conversar?,Atención al socio
+coop,186,"No me mande instrucciones, necesito que una persona me escuche.",Atención al socio
+coop,187,¿El local cuenta con rampa de entrada?,ninguno
+coop,188,¿Pueden revisar los intereses moratorios que me sumaron este mes?,Cobros
+coop,189,¿Quién está a cargo del servicio a los miembros?,Atención al socio
+coop,190,¿Atienden en horario corrido los miércoles?,ninguno
+coop,191,"Un ratito, que aquí no hay buena señal.",ninguno
+coop,192,Necesito el historial de movimientos de mi fondo de ahorro.,Ahorros
+coop,193,Quiero saber si ya revisaron mi capacidad de pago.,Créditos
+coop,194,¿Se puede entrar al edificio con niños?,ninguno
+coop,195,"Vengo llamando desde otra provincia, necesito un contacto humano.",Atención al socio
+coop,196,"La línea automática me confunde, ¿me busca un agente?",Atención al socio
+coop,197,¿Hay que vivir en este municipio para poder asociarse?,Afiliación
+coop,198,¿Hay una cuenta de ahorro infantil para mi nieta?,Ahorros

@@ -1,0 +1,71 @@
+{
+ "name": "bank.tarjetas.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Tarjetas», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "no me pasa con tarjetas, solo necesito saber si me pueden dar el horario",
+  "me habló un ejecutivo, por favor, quiero hablar con quien me atendió",
+  "no me deriven a tarjetas, quiero hacer una pregunta general",
+  "miren, solo necesito que me conteste quien me atendió, no quiero tarjetas",
+  "quisiera hablar con el ejecutivo que me atendió, por favor",
+  "no me pasen con tarjetas, solo necesito una información general"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me pasa con tarjetas, solo necesito saber si me pueden dar el horario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "me habló un ejecutivo, por favor, quiero hablar con quien me atendió": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me deriven a tarjetas, quiero hacer una pregunta general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "miren, solo necesito que me conteste quien me atendió, no quiero tarjetas": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "quisiera hablar con el ejecutivo que me atendió, por favor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me pasen con tarjetas, solo necesito una información general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me pasa con tarjetas, solo necesito saber si me pueden dar el horario": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "me habló un ejecutivo, por favor, quiero hablar con quien me atendió": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me deriven a tarjetas, quiero hacer una pregunta general": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "miren, solo necesito que me conteste quien me atendió, no quiero tarjetas": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "quisiera hablar con el ejecutivo que me atendió, por favor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no me pasen con tarjetas, solo necesito una información general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

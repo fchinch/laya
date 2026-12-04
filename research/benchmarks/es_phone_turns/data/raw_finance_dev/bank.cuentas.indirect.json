@@ -1,0 +1,107 @@
+{
+ "name": "bank.cuentas.indirect",
+ "menu": "bank",
+ "kind": "indirect",
+ "intended": "Cuentas",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a un banco por esto: su cuenta de ahorro o de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no le llegó. Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "necesito abrír una cuenta ahorro, ¿cuáles son los requisitos?",
+  "quiero hacer un depósito a esta cuenta, ¿cómo lo hago?",
+  "no me llegó la transferencia que me enviaron",
+  "qué saldo tengo actualmente en mis cuentas cheques",
+  "necesito ver mi estado de cuenta de ahorros",
+  "estoy aburrido, necesito dinero urgente, quiero abrir una cuenta",
+  "qué tal mi saldo, ¿cuánto tengo disponible ahorros?",
+  "el dinero no llegó a mi cuenta, ¿qué hago?",
+  "necesito transferir dinero pero no se me va, ¿está bien?",
+  "están abiertas mis cuentas ahorro y cheques, ¿dónde están mis estados?"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "necesito abrír una cuenta ahorro, ¿cuáles son los requisitos?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "quiero hacer un depósito a esta cuenta, ¿cómo lo hago?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no me llegó la transferencia que me enviaron": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "qué saldo tengo actualmente en mis cuentas cheques": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito ver mi estado de cuenta de ahorros": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "estoy aburrido, necesito dinero urgente, quiero abrir una cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "qué tal mi saldo, ¿cuánto tengo disponible ahorros?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "el dinero no llegó a mi cuenta, ¿qué hago?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito transferir dinero pero no se me va, ¿está bien?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "están abiertas mis cuentas ahorro y cheques, ¿dónde están mis estados?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "necesito abrír una cuenta ahorro, ¿cuáles son los requisitos?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "quiero hacer un depósito a esta cuenta, ¿cómo lo hago?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no me llegó la transferencia que me enviaron": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "qué saldo tengo actualmente en mis cuentas cheques": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito ver mi estado de cuenta de ahorros": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "estoy aburrido, necesito dinero urgente, quiero abrir una cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "qué tal mi saldo, ¿cuánto tengo disponible ahorros?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "el dinero no llegó a mi cuenta, ¿qué hago?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "necesito transferir dinero pero no se me va, ¿está bien?": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "están abiertas mis cuentas ahorro y cheques, ¿dónde están mis estados?": {
+    "label": "Cuentas",
+    "raw": "{\n  \"label\": \"Cuentas\"\n}"
+   }
+  }
+ }
+}

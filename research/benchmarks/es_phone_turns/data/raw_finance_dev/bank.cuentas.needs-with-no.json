@@ -1,0 +1,63 @@
+{
+ "name": "bank.cuentas.needs-with-no",
+ "menu": "bank",
+ "kind": "needs-with-no",
+ "intended": "Cuentas",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco por esto: su cuenta de ahorro o de cheques: abrir una, el saldo, el estado de cuenta, un depósito o una transferencia que no le llegó. En TODAS cuenta su problema con una negación («no me llega», «no puedo», «no me han», «nunca me», «no tengo»), y SÍ necesita que la ayuden con eso. No nombra ningún departamento.",
+ "phrases": [
+  "no me llegó la transferencia que me enviaron",
+  "sabe no me han autorizado la apertura de la cuenta",
+  "no puedo ver el saldo de mis ahorros",
+  "no tengo estado de cuenta para mostrarle",
+  "no me llegó el dinero que deposité hoy",
+  "sabe nunca me han abierto la cuenta"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "sabe no me han autorizado la apertura de la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no puedo ver el saldo de mis ahorros": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no tengo estado de cuenta para mostrarle": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no me llegó el dinero que deposité hoy": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "sabe nunca me han abierto la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "sabe no me han autorizado la apertura de la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no puedo ver el saldo de mis ahorros": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "no tengo estado de cuenta para mostrarle": {
+    "label": "Cuentas",
+    "raw": "{ \"label\": \"Cuentas\" }"
+   },
+   "no me llegó el dinero que deposité hoy": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "sabe nunca me han abierto la cuenta": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "name": "bank.human",
+ "menu": "bank",
+ "kind": "human",
+ "intended": "Servicio al cliente",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a un banco, la atiende un agente automático y pide hablar con una persona, un asesor o un ejecutivo, SIN decir de qué área ni para qué.",
+ "phrases": [
+  "por favor déjeme hablar con un ejecutivo de cuenta",
+  "necesito asesoría urgente de alguien con autoridad",
+  "no puedo resolver esto con el sistema quiero humano",
+  "oye me pasas con un asesor de préstamos",
+  "llámame con un ejecutivo ahora mismo",
+  "necesito hablar con alguien que tenga permiso para resolver esto",
+  "por favor sube de categoría al asistente",
+  "quiero hablar con un gerente de banco",
+  "no puedo seguir con este mensaje de voz",
+  "necesito atención personalizada inmediata con un asesor"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "por favor déjeme hablar con un ejecutivo de cuenta": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito asesoría urgente de alguien con autoridad": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no puedo resolver esto con el sistema quiero humano": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "oye me pasas con un asesor de préstamos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "llámame con un ejecutivo ahora mismo": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito hablar con alguien que tenga permiso para resolver esto": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "por favor sube de categoría al asistente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quiero hablar con un gerente de banco": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no puedo seguir con este mensaje de voz": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito atención personalizada inmediata con un asesor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "por favor déjeme hablar con un ejecutivo de cuenta": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito asesoría urgente de alguien con autoridad": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no puedo resolver esto con el sistema quiero humano": {
+    "label": "Servicio al cliente",
+    "raw": "{ \"label\": \"Servicio al cliente\" }"
+   },
+   "oye me pasas con un asesor de préstamos": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "llámame con un ejecutivo ahora mismo": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "necesito hablar con alguien que tenga permiso para resolver esto": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "por favor sube de categoría al asistente": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quiero hablar con un gerente de banco": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "no puedo seguir con este mensaje de voz": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito atención personalizada inmediata con un asesor": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.cards.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Cards",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Online banking» and, in the same sentence, asks for or explains that they need this: their credit or debit card: activating it, the limit, paying it, a charge on the card, it was lost or stolen, or blocking it. What they need is clear.",
+ "phrases": [
+  "no this call is not about online banking i actually need to block my card right now cause i think it got stolen",
+  "i dont need online banking help i just need to activate my debit card so i can go to the store today",
+  "listen im not doing online banking i just need to pay off a charge on my card and ask about my limit",
+  "i was calling about online banking but i changed my mind i actually need to report my credit card lost",
+  "no this is not for online banking i need to know why there is a charge on my debit card",
+  "i dont need online banking support i need to block my card now and talk to a person about it"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no this call is not about online banking i actually need to block my card right now cause i think it got stolen": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i dont need online banking help i just need to activate my debit card so i can go to the store today": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "listen im not doing online banking i just need to pay off a charge on my card and ask about my limit": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i was calling about online banking but i changed my mind i actually need to report my credit card lost": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "no this is not for online banking i need to know why there is a charge on my debit card": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   },
+   "i dont need online banking support i need to block my card now and talk to a person about it": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no this call is not about online banking i actually need to block my card right now cause i think it got stolen": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   },
+   "i dont need online banking help i just need to activate my debit card so i can go to the store today": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "listen im not doing online banking i just need to pay off a charge on my card and ask about my limit": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   },
+   "i was calling about online banking but i changed my mind i actually need to report my credit card lost": {
+    "label": "Cards",
+    "raw": "{\"label\": \"Cards\"}"
+   },
+   "no this is not for online banking i need to know why there is a charge on my debit card": {
+    "label": "Cards",
+    "raw": "{ \"label\": \"Cards\" }"
+   },
+   "i dont need online banking support i need to block my card now and talk to a person about it": {
+    "label": "Cards",
+    "raw": "{\n  \"label\": \"Cards\"\n}"
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "written_at": "2026-12-03T23:16:45.460229+00:00",
+ "writer": "people, through the template handed over by the maintainer; one reader",
+ "dropped_as_too_close": [
+  "banco #76: Hasta qué hora atienden los sábados?"
+ ],
+ "files": {
+  "data/finance_human_bank.jsonl": "906891caf4ec1594",
+  "data/finance_human_coop.jsonl": "dbfb5b4a3b646d19",
+  "data/finance_human_source.csv": "c8a8678ba1347e17"
+ }
+}

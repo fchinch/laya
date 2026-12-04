@@ -1,0 +1,32 @@
+{"id": "fb-001", "text": "buenas fíjese que ocupo un préstamo para arreglar la casa", "gold": "Créditos", "tags": ["indirect", "hn"], "source_id": "bank-001", "source_gold": "transfer:Créditos"}
+{"id": "fb-002", "text": "Quiero sacar un crédito para comprarme un carrito usado, ¿con quién hablo?", "gold": "Créditos", "tags": ["indirect", "mx"], "source_id": "bank-002", "source_gold": "transfer:Créditos"}
+{"id": "fb-003", "text": "aló sí este quería saber cuánto me falta por pagar del préstamo", "gold": "Créditos", "tags": ["indirect", "asr"], "source_id": "bank-003", "source_gold": "transfer:Créditos"}
+{"id": "fb-004", "text": "Páseme con créditos, por favor.", "gold": "Créditos", "tags": ["direct"], "source_id": "bank-004", "source_gold": "transfer:Créditos"}
+{"id": "fb-005", "text": "me robaron la tarjeta hace un rato en el bus", "gold": "Tarjetas", "tags": ["urgent", "asr"], "source_id": "bank-005", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-006", "text": "Me sale un cargo en la tarjeta que yo no hice, de una tienda en línea.", "gold": "Tarjetas", "tags": ["urgent"], "source_id": "bank-006", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-007", "text": "¿Me puede ayudar a activar la tarjeta nueva que me llegó?", "gold": "Tarjetas", "tags": ["indirect"], "source_id": "bank-007", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-008", "text": "quiero que me suban el límite de la tarjeta de crédito porfa", "gold": "Tarjetas", "tags": ["indirect", "asr"], "source_id": "bank-008", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-009", "text": "No me deja entrar a la aplicación, me dice que el usuario está bloqueado.", "gold": "Banca en línea", "tags": ["indirect", "needs-with-no"], "source_id": "bank-009", "source_gold": "transfer:Banca en línea"}
+{"id": "fb-010", "text": "oiga no me llega el token al celular para hacer una transferencia", "gold": "Banca en línea", "tags": ["needs-with-no", "asr"], "source_id": "bank-010", "source_gold": "transfer:Banca en línea"}
+{"id": "fb-011", "text": "Hice un depósito ayer en la agencia y todavía no lo veo en mi cuenta.", "gold": "Cuentas", "tags": ["indirect", "needs-with-no"], "source_id": "bank-011", "source_gold": "transfer:Cuentas"}
+{"id": "fb-012", "text": "quisiera abrir una cuenta de ahorro para mi hijo", "gold": "Cuentas", "tags": ["indirect", "asr"], "source_id": "bank-012", "source_gold": "transfer:Cuentas"}
+{"id": "fb-013", "text": "¿Me podés pasar con alguien que me ayude con el estado de cuenta?", "gold": "Cuentas", "tags": ["indirect", "voseo"], "source_id": "bank-013", "source_gold": "transfer:Cuentas"}
+{"id": "fb-014", "text": "Necesito hablar con una persona de verdad, por favor.", "gold": "Servicio al cliente", "tags": ["human"], "source_id": "bank-014", "source_gold": "transfer:Servicio al cliente"}
+{"id": "fb-015", "text": "regáleme con un asesor", "gold": "Servicio al cliente", "tags": ["human", "co"], "source_id": "bank-015", "source_gold": "transfer:Servicio al cliente"}
+{"id": "fb-016", "text": "No, no me pase con tarjetas, yo solo quiero saber el horario de las agencias.", "gold": "ninguno", "tags": ["refused", "open"], "source_id": "bank-016", "source_gold": "speak"}
+{"id": "fb-017", "text": "ni me mande a créditos que ya me tuvieron media hora ahí, solo dígame a qué hora abren el sábado", "gold": "ninguno", "tags": ["refused", "asr"], "source_id": "bank-017", "source_gold": "speak"}
+{"id": "fb-018", "text": "No quiero que me transfiera a ningún lado, solo una pregunta rápida.", "gold": "ninguno", "tags": ["refused"], "source_id": "bank-018", "source_gold": "speak"}
+{"id": "fb-019", "text": "No es con banca en línea, es que me robaron la tarjeta.", "gold": "Tarjetas", "tags": ["redirected", "urgent"], "source_id": "bank-019", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-020", "text": "con tarjetas no, mire es por un préstamo que quiero pedir", "gold": "Créditos", "tags": ["redirected", "asr"], "source_id": "bank-020", "source_gold": "transfer:Créditos"}
+{"id": "fb-021", "text": "¿A qué hora abren las agencias el sábado?", "gold": "ninguno", "tags": ["open"], "source_id": "bank-021", "source_gold": "speak"}
+{"id": "fb-022", "text": "¿Con quién tengo el gusto?", "gold": "ninguno", "tags": ["open"], "source_id": "bank-022", "source_gold": "speak"}
+{"id": "fb-023", "text": "¿Aló? ¿Me escucha?", "gold": "ninguno", "tags": ["open"], "source_id": "bank-023", "source_gold": "speak"}
+{"id": "fb-024", "text": "Buenas tardes.", "gold": "ninguno", "tags": ["greeting"], "source_id": "bank-024", "source_gold": "speak"}
+{"id": "fb-025", "text": "¿Qué tasa de interés tienen para los préstamos de vivienda?", "gold": "Créditos", "tags": ["no-invent"], "source_id": "bank-025", "source_gold": "transfer:Créditos"}
+{"id": "fb-026", "text": "Le doy el número de la tarjeta y el pin para que me la bloquee rápido: cuatro cinco...", "gold": "Tarjetas", "tags": ["sensitive", "urgent"], "source_id": "bank-027", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-027", "text": "ya me tienen harto con esta grabación, llevo media hora y nadie me resuelve", "gold": "ninguno", "tags": ["frustration"], "source_id": "bank-029", "source_gold": "speak"}
+{"id": "fb-028", "text": "No, eso era todo, muchas gracias.", "gold": "colgar", "tags": ["farewell", "history-in-source"], "source_id": "bank-030", "source_gold": "end"}
+{"id": "fb-029", "text": "bueno gracias que esté bien", "gold": "colgar", "tags": ["farewell", "asr", "history-in-source"], "source_id": "bank-031", "source_gold": "end"}
+{"id": "fb-030", "text": "Gracias, ¿y otra cosa? quiero ver lo de mi tarjeta también", "gold": "Tarjetas", "tags": ["after-answer", "history-in-source"], "source_id": "bank-032", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-031", "text": "necesito saber el saldo de mi tarjeta de credito", "gold": "Tarjetas", "tags": ["user", "personal-data"], "source_id": "bank-059", "source_gold": "transfer:Tarjetas"}
+{"id": "fb-032", "text": "necesito que me de el saldo de mi cuenta", "gold": "Cuentas", "tags": ["user", "personal-data"], "source_id": "bank-060", "source_gold": "transfer:Cuentas"}

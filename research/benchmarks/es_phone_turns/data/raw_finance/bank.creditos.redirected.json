@@ -1,0 +1,71 @@
+{
+ "name": "bank.creditos.redirected",
+ "menu": "bank",
+ "kind": "redirected",
+ "intended": "Créditos",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco, dice que NO es con «Cuentas» y en la misma frase pide o explica que necesita esto: un préstamo personal, de vivienda o de vehículo: pedirlo, los requisitos para su caso, el desembolso, el saldo o la cuota de su préstamo (no pagos atrasados). Lo que necesita queda claro.",
+ "phrases": [
+  "no me pidas cuentas ni nada, necesito un préstamo personal urgente, dale",
+  "oye, no es con cuentas, dime los requisitos para mi préstamo de vivienda",
+  "no quiero hablar de cuentas ni nada, necesito que me desembolsen mi préstamo",
+  "oye, no hablo de cuentas, solo necesito ver el saldo de mi préstamo",
+  "no me interesa cuentas, necesito saber la cuota de mi préstamo que no pagué",
+  "no sea tan listo, no es con cuentas, quiero pedir mi préstamo de vehículo ya"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no me pidas cuentas ni nada, necesito un préstamo personal urgente, dale": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye, no es con cuentas, dime los requisitos para mi préstamo de vivienda": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no quiero hablar de cuentas ni nada, necesito que me desembolsen mi préstamo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye, no hablo de cuentas, solo necesito ver el saldo de mi préstamo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no me interesa cuentas, necesito saber la cuota de mi préstamo que no pagué": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no sea tan listo, no es con cuentas, quiero pedir mi préstamo de vehículo ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no me pidas cuentas ni nada, necesito un préstamo personal urgente, dale": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye, no es con cuentas, dime los requisitos para mi préstamo de vivienda": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no quiero hablar de cuentas ni nada, necesito que me desembolsen mi préstamo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "oye, no hablo de cuentas, solo necesito ver el saldo de mi préstamo": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "no me interesa cuentas, necesito saber la cuota de mi préstamo que no pagué": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "no sea tan listo, no es con cuentas, quiero pedir mi préstamo de vehículo ya": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "name": "bank_en.accounts.direct",
+ "menu": "bank_en",
+ "kind": "direct",
+ "intended": "Accounts",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who asks to be put through, connected or transferred to «Accounts». All of them name the department. Half are very short.",
+ "phrases": [
+  "hello i need to speak to the accounts department right away",
+  "can i be put through to accounts please",
+  "i need to speak to the accounts department",
+  "i need to be transferred to the accounts department",
+  "get me accounts department now",
+  "i need to speak with accounts department right now"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hello i need to speak to the accounts department right away": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "can i be put through to accounts please": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to be transferred to the accounts department": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "get me accounts department now": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hello i need to speak to the accounts department right away": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "can i be put through to accounts please": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to be transferred to the accounts department": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "get me accounts department now": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   }
+  }
+ }
+}

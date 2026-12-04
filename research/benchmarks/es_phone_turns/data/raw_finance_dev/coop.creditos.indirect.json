@@ -1,0 +1,107 @@
+{
+ "name": "coop.creditos.indirect",
+ "menu": "coop",
+ "kind": "indirect",
+ "intended": "Créditos",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: un préstamo de socio: pedirlo, los requisitos para su caso, el desembolso o la cuota de este mes (no pagos atrasados ni mora). Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "buenas tardes me pongo en contacto por el préstamo que estoy gestionando en el crédito, necesito saber cuándo me lo van a liberar.",
+  "hola, disculpen por las molestias pero vengo a preguntar si ya pasé los requisitos para el préstamo del socio y cuando puedo cobrar.",
+  "necesito consultar si el desembolso del préstamo ya fue aprobado, estoy muy pendiente de la fecha que me indicaron.",
+  "buenas tardes, quería saber si ya me liberaron el dinero del crédito porque me urge solventar unos gastos urgentes.",
+  "estoy al tanto de mi préstamo pero quería confirmar si ya se hizo el cobro de la cuota o si debo esperar otro día.",
+  "hola, disculpen la insistencia pero me dicen que el desembolso está pendiente, quería saber cuál es el estado real de mi solicitud.",
+  "necesito saber si ya me liberaron el préstamo porque me lo aprobaron y todavía no veo nada en mi cuenta.",
+  "buenas tardes, quisiera consultar si ya pasaron los requisitos del crédito y si ya me pueden desembolsar el dinero.",
+  "hola, disculpen las molestias pero quiero saber si ya me enviaron el dinero del préstamo porque me urge pagar una deuda.",
+  "necesito confirmar si ya me liberaron el crédito del socio o si todavía está en proceso, me quedé sin respuesta en otro lugar."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes me pongo en contacto por el préstamo que estoy gestionando en el crédito, necesito saber cuándo me lo van a liberar.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, disculpen por las molestias pero vengo a preguntar si ya pasé los requisitos para el préstamo del socio y cuando puedo cobrar.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito consultar si el desembolso del préstamo ya fue aprobado, estoy muy pendiente de la fecha que me indicaron.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes, quería saber si ya me liberaron el dinero del crédito porque me urge solventar unos gastos urgentes.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "estoy al tanto de mi préstamo pero quería confirmar si ya se hizo el cobro de la cuota o si debo esperar otro día.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, disculpen la insistencia pero me dicen que el desembolso está pendiente, quería saber cuál es el estado real de mi solicitud.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber si ya me liberaron el préstamo porque me lo aprobaron y todavía no veo nada en mi cuenta.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes, quisiera consultar si ya pasaron los requisitos del crédito y si ya me pueden desembolsar el dinero.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, disculpen las molestias pero quiero saber si ya me enviaron el dinero del préstamo porque me urge pagar una deuda.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito confirmar si ya me liberaron el crédito del socio o si todavía está en proceso, me quedé sin respuesta en otro lugar.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes me pongo en contacto por el préstamo que estoy gestionando en el crédito, necesito saber cuándo me lo van a liberar.": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   },
+   "hola, disculpen por las molestias pero vengo a preguntar si ya pasé los requisitos para el préstamo del socio y cuando puedo cobrar.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "necesito consultar si el desembolso del préstamo ya fue aprobado, estoy muy pendiente de la fecha que me indicaron.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "buenas tardes, quería saber si ya me liberaron el dinero del crédito porque me urge solventar unos gastos urgentes.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "estoy al tanto de mi préstamo pero quería confirmar si ya se hizo el cobro de la cuota o si debo esperar otro día.": {
+    "label": "Cobros",
+    "raw": "{\n  \"label\": \"Cobros\"\n}"
+   },
+   "hola, disculpen la insistencia pero me dicen que el desembolso está pendiente, quería saber cuál es el estado real de mi solicitud.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "necesito saber si ya me liberaron el préstamo porque me lo aprobaron y todavía no veo nada en mi cuenta.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   },
+   "buenas tardes, quisiera consultar si ya pasaron los requisitos del crédito y si ya me pueden desembolsar el dinero.": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "hola, disculpen las molestias pero quiero saber si ya me enviaron el dinero del préstamo porque me urge pagar una deuda.": {
+    "label": "Créditos",
+    "raw": "{ \"label\": \"Créditos\" }"
+   },
+   "necesito confirmar si ya me liberaron el crédito del socio o si todavía está en proceso, me quedé sin respuesta en otro lugar.": {
+    "label": "Créditos",
+    "raw": "{\n  \"label\": \"Cr\\u00e9ditos\"\n}"
+   }
+  }
+ }
+}

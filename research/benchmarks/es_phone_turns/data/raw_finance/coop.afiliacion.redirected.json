@@ -1,0 +1,209 @@
+{
+ "name": "coop.afiliacion.redirected",
+ "menu": "coop",
+ "kind": "redirected",
+ "intended": "Afiliación",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, dice que NO es con «Cobros» y en la misma frase pide o explica que necesita esto: hacerse socio, los requisitos para afiliarse, o actualizar sus datos de socio. Lo que necesita queda claro.",
+ "phrases": [
+  "oye buenas tardes soy jose perez estoy llamando para afiliarme ya que quiero ser socio de la cooperativa",
+  "necesito me informen bien los requisitos para afiliarme porque quiero hacerme socio",
+  "ola necesito actualizar mis datos personales de socio como hago",
+  "que tal necesito hacerme socio ahora mismo urgente por favor",
+  "holi que necesito para afiliarme necesito hacerme socio",
+  "necesito actualizar mi datos socio urgentemente que tengo una duda urgente",
+  "necesito que me digan requisitos para afiliarme soy nuevo en esto",
+  "oye ya soy socio pero necesito actualizar mis datos urgentemente",
+  "hola quiero hacerme socio necesito requisitos ahora",
+  "necesito afiliarme urgentemente que requisitos necesito",
+  "me falta actualizar mis datos de socio me urge urgente",
+  "necesito hacerme socio para empezar a ahorrar ahorita",
+  "hola quiero afiliarme urgente como hago",
+  "necesito requisitos para ser socio ahorita",
+  "oye quiero actualizar mis datos de socio ya",
+  "necesito hacerme socio urgente por favor",
+  "necesito requisitos para ser socio urgente",
+  "oye soy jose y quiero afiliarme ahorita",
+  "necesito requisitos para afiliarme por favor",
+  "necesito actualizar mis datos de socio me urge",
+  "oye quiero hacerme socio y necesito requisitos",
+  "necesito requisitos para ser socio urgente",
+  "necesito hacerme socio urgente",
+  "necesito actualizar mis datos de socio urgente"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye buenas tardes soy jose perez estoy llamando para afiliarme ya que quiero ser socio de la cooperativa": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito me informen bien los requisitos para afiliarme porque quiero hacerme socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "ola necesito actualizar mis datos personales de socio como hago": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "que tal necesito hacerme socio ahora mismo urgente por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "holi que necesito para afiliarme necesito hacerme socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mi datos socio urgentemente que tengo una duda urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito que me digan requisitos para afiliarme soy nuevo en esto": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye ya soy socio pero necesito actualizar mis datos urgentemente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola quiero hacerme socio necesito requisitos ahora": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito afiliarme urgentemente que requisitos necesito": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "me falta actualizar mis datos de socio me urge urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio para empezar a ahorrar ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola quiero afiliarme urgente como hago": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito requisitos para ser socio ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quiero actualizar mis datos de socio ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio urgente por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye soy jose y quiero afiliarme ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito requisitos para afiliarme por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quiero hacerme socio y necesito requisitos": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mis datos de socio urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye buenas tardes soy jose perez estoy llamando para afiliarme ya que quiero ser socio de la cooperativa": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito me informen bien los requisitos para afiliarme porque quiero hacerme socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "ola necesito actualizar mis datos personales de socio como hago": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "que tal necesito hacerme socio ahora mismo urgente por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "holi que necesito para afiliarme necesito hacerme socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mi datos socio urgentemente que tengo una duda urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito que me digan requisitos para afiliarme soy nuevo en esto": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye ya soy socio pero necesito actualizar mis datos urgentemente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola quiero hacerme socio necesito requisitos ahora": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito afiliarme urgentemente que requisitos necesito": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "me falta actualizar mis datos de socio me urge urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio para empezar a ahorrar ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola quiero afiliarme urgente como hago": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito requisitos para ser socio ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quiero actualizar mis datos de socio ya": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio urgente por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye soy jose y quiero afiliarme ahorita": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito requisitos para afiliarme por favor": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quiero hacerme socio y necesito requisitos": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito hacerme socio urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito actualizar mis datos de socio urgente": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   }
+  }
+ }
+}

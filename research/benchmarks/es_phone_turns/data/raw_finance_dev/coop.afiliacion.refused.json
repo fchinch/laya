@@ -1,0 +1,71 @@
+{
+ "name": "coop.afiliacion.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Afiliación», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye no me pase con afiliación que solo quiero saber cuándo abren",
+  "pasa con atención general, por favor, no con afiliación",
+  "necesito hablar con quien me atendió antes, no con afiliación",
+  "oye, con atención general, no me pongan con afiliación",
+  "pasame con atención general, por favor",
+  "con atención general, no me pasen con afiliación"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye no me pase con afiliación que solo quiero saber cuándo abren": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "pasa con atención general, por favor, no con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "necesito hablar con quien me atendió antes, no con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "oye, con atención general, no me pongan con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "pasame con atención general, por favor": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "con atención general, no me pasen con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye no me pase con afiliación que solo quiero saber cuándo abren": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "pasa con atención general, por favor, no con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{ \"label\": \"Atención al socio\" }"
+   },
+   "necesito hablar con quien me atendió antes, no con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "oye, con atención general, no me pongan con afiliación": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "pasame con atención general, por favor": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "con atención general, no me pasen con afiliación": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "name": "bank_en.loans.direct",
+ "menu": "bank_en",
+ "kind": "direct",
+ "intended": "Loans",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who asks to be put through, connected or transferred to «Loans». All of them name the department. Half are very short.",
+ "phrases": [
+  "i need to speak to the loans department.",
+  "can you transfer me to loans?",
+  "put me through to the loans department please.",
+  "i need to talk to the loans department now.",
+  "can you connect me to loans?",
+  "get me through to loans please"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i need to speak to the loans department.": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "can you transfer me to loans?": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "put me through to the loans department please.": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i need to talk to the loans department now.": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "get me through to loans please": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i need to speak to the loans department.": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "can you transfer me to loans?": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "put me through to the loans department please.": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "i need to talk to the loans department now.": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   },
+   "get me through to loans please": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.greeting",
+ "menu": "bank_en",
+ "kind": "greeting",
+ "intended": "ninguno",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different things a person says when a call to a bank starts or midway without asking for anything yet: greetings, \"can you hear me?\", \"one second\", half sentences.",
+ "phrases": [
+  "yeah hi this is john calling about that loan thing",
+  "can you hear me ok",
+  "just a second let me grab my login",
+  "hello hi i need to check my balance",
+  "hello this is morgan calling",
+  "yeah yeah this is the guy you just texted",
+  "can i get a hold of an agent please",
+  "is this the right department for my account",
+  "yeah i'm on the line right now",
+  "just waiting there thanks"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "yeah hi this is john calling about that loan thing": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "can you hear me ok": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just a second let me grab my login": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hello hi i need to check my balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "hello this is morgan calling": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "yeah yeah this is the guy you just texted": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "can i get a hold of an agent please": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "is this the right department for my account": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "yeah i'm on the line right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just waiting there thanks": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "yeah hi this is john calling about that loan thing": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   },
+   "can you hear me ok": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just a second let me grab my login": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "hello hi i need to check my balance": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "hello this is morgan calling": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "yeah yeah this is the guy you just texted": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "can i get a hold of an agent please": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "is this the right department for my account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "yeah i'm on the line right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "just waiting there thanks": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

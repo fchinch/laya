@@ -1,0 +1,107 @@
+{
+ "name": "coop.human",
+ "menu": "coop",
+ "kind": "human",
+ "intended": "Atención al socio",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito, la atiende un agente automático y pide hablar con una persona, un asesor o un ejecutivo, SIN decir de qué área ni para qué.",
+ "phrases": [
+  "buenas tardes le atiende el banco cooperativo, ¿en qué le ayudo?",
+  "quisiera hablar con un asesor humano por favor, es importante.",
+  "sabes si tienen un ejecutivo disponible ahorita para orientarme?",
+  "me da gusto hablar con usted, necesito una consulta de ahorros.",
+  "alguien me puede ayudar, estoy buscando una atención directa.",
+  "necesito que me conecten con un asesor financiero ya.",
+  "gracias por atenderme, es urgente que hable con personal.",
+  "me podrían pasar con un ejecutivo del departamento de ahorros?",
+  "por favor pasenme con un agente que me pueda ayudar.",
+  "muy buenas tardes, necesito hablar con un asesor humano."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes le atiende el banco cooperativo, ¿en qué le ayudo?": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera hablar con un asesor humano por favor, es importante.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "sabes si tienen un ejecutivo disponible ahorita para orientarme?": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "me da gusto hablar con usted, necesito una consulta de ahorros.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "alguien me puede ayudar, estoy buscando una atención directa.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "necesito que me conecten con un asesor financiero ya.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "gracias por atenderme, es urgente que hable con personal.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "me podrían pasar con un ejecutivo del departamento de ahorros?": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "por favor pasenme con un agente que me pueda ayudar.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "muy buenas tardes, necesito hablar con un asesor humano.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes le atiende el banco cooperativo, ¿en qué le ayudo?": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "quisiera hablar con un asesor humano por favor, es importante.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "sabes si tienen un ejecutivo disponible ahorita para orientarme?": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "me da gusto hablar con usted, necesito una consulta de ahorros.": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "alguien me puede ayudar, estoy buscando una atención directa.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "necesito que me conecten con un asesor financiero ya.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "gracias por atenderme, es urgente que hable con personal.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "me podrían pasar con un ejecutivo del departamento de ahorros?": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "por favor pasenme con un agente que me pueda ayudar.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "muy buenas tardes, necesito hablar con un asesor humano.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

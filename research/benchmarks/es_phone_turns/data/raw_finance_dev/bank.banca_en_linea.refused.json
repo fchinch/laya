@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.refused",
+ "menu": "bank",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y dice claramente que NO la pasen con «Banca en línea», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "por favor no me pase con banca en línea que solo tengo una duda rápida",
+  "oiga hola no me pasen con banca en línea que solo quiero consultar un horario",
+  "bueno no me conecte con banca en línea solo hago una pregunta rápida",
+  "mejor no me conecte con banca en línea solo quiero hablar con quien me atendió",
+  "buenas no me pongan con banca en línea solo tengo una duda general",
+  "oye no me pasen con banca en línea solo quiero consultar la dirección de una agencia"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "por favor no me pase con banca en línea que solo tengo una duda rápida": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oiga hola no me pasen con banca en línea que solo quiero consultar un horario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "bueno no me conecte con banca en línea solo hago una pregunta rápida": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "mejor no me conecte con banca en línea solo quiero hablar con quien me atendió": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "buenas no me pongan con banca en línea solo tengo una duda general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pasen con banca en línea solo quiero consultar la dirección de una agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "por favor no me pase con banca en línea que solo tengo una duda rápida": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oiga hola no me pasen con banca en línea que solo quiero consultar un horario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "bueno no me conecte con banca en línea solo hago una pregunta rápida": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "mejor no me conecte con banca en línea solo quiero hablar con quien me atendió": {
+    "label": "Servicio al cliente",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "buenas no me pongan con banca en línea solo tengo una duda general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pasen con banca en línea solo quiero consultar la dirección de una agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

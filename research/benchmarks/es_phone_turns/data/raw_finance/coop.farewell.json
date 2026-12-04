@@ -1,0 +1,107 @@
+{
+ "name": "coop.farewell",
+ "menu": "coop",
+ "kind": "farewell",
+ "intended": "colgar",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas con las que una persona termina una llamada a una cooperativa de ahorro y crédito: se despide, agradece, dice que eso era todo.",
+ "phrases": [
+  "Gracias, que te vaya bien",
+  "Muy amable, gracias",
+  "Todo bien, gracias por todo",
+  "Nos vemos, gracias",
+  "Muchas gracias, saludos",
+  "Gracias, ya te llamo",
+  "Ok, muchísimas gracias",
+  "Gracias por todo, hasta luego",
+  "Así quedamos, gracias",
+  "Gracias, adiós, que tenga una buena mañana"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "Gracias, que te vaya bien": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Muy amable, gracias": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Todo bien, gracias por todo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Nos vemos, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Muchas gracias, saludos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Gracias, ya te llamo": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Ok, muchísimas gracias": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "Gracias por todo, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Así quedamos, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, adiós, que tenga una buena mañana": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "Gracias, que te vaya bien": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Muy amable, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Todo bien, gracias por todo": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Nos vemos, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Muchas gracias, saludos": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, ya te llamo": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Ok, muchísimas gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias por todo, hasta luego": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Así quedamos, gracias": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "Gracias, adiós, que tenga una buena mañana": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  }
+ }
+}

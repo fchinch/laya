@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Accounts",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Cards» and, in the same sentence, asks for or explains that they need this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. What they need is clear.",
+ "phrases": [
+  "hold on this call is not for cards i actually need my savings account balance right now",
+  "listen this call is not about cards i need to know my checking account opening balance",
+  "this call is not regarding cards i need to talk about my savings statement and balance",
+  "sorry this is not for cards i need to transfer money from my checking account",
+  "i called the wrong department for cards i actually need to check my savings deposit",
+  "this is not for cards i need to ask about a transfer that did not arrive in my checking"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hold on this call is not for cards i actually need my savings account balance right now": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "listen this call is not about cards i need to know my checking account opening balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "this call is not regarding cards i need to talk about my savings statement and balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "sorry this is not for cards i need to transfer money from my checking account": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i called the wrong department for cards i actually need to check my savings deposit": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "this is not for cards i need to ask about a transfer that did not arrive in my checking": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hold on this call is not for cards i actually need my savings account balance right now": {
+    "label": "Accounts",
+    "raw": "{\n  \"label\": \"Accounts\"\n}"
+   },
+   "listen this call is not about cards i need to know my checking account opening balance": {
+    "label": "Accounts",
+    "raw": "{\n  \"label\": \"Accounts\"\n}"
+   },
+   "this call is not regarding cards i need to talk about my savings statement and balance": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "sorry this is not for cards i need to transfer money from my checking account": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i called the wrong department for cards i actually need to check my savings deposit": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "this is not for cards i need to ask about a transfer that did not arrive in my checking": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   }
+  }
+ }
+}

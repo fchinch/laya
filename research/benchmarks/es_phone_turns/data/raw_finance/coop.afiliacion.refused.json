@@ -1,0 +1,71 @@
+{
+ "name": "coop.afiliacion.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Afiliación», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye disculpen me pasan con la afiliación porque solo quiero preguntar horarios de la sucursal",
+  "no me pasen con afiliación gracias me interesa la atención del personal de hoy",
+  "qué tal disculpen no me pasen con afiliación quiero ver dirección de la agencia",
+  "oye me atiendan por favor no necesito afiliación solo consulta rápida",
+  "por favor no me pasen con afiliación ya que me gustaría atención directa",
+  "disculpen qué tal no me pasen con afiliación solo necesito ver horarios"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye disculpen me pasan con la afiliación porque solo quiero preguntar horarios de la sucursal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no me pasen con afiliación gracias me interesa la atención del personal de hoy": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "qué tal disculpen no me pasen con afiliación quiero ver dirección de la agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me atiendan por favor no necesito afiliación solo consulta rápida": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor no me pasen con afiliación ya que me gustaría atención directa": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "disculpen qué tal no me pasen con afiliación solo necesito ver horarios": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye disculpen me pasan con la afiliación porque solo quiero preguntar horarios de la sucursal": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "no me pasen con afiliación gracias me interesa la atención del personal de hoy": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "qué tal disculpen no me pasen con afiliación quiero ver dirección de la agencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me atiendan por favor no necesito afiliación solo consulta rápida": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "por favor no me pasen con afiliación ya que me gustaría atención directa": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "disculpen qué tal no me pasen con afiliación solo necesito ver horarios": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   }
+  }
+ }
+}

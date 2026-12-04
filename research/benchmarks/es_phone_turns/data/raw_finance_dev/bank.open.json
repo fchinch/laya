@@ -1,0 +1,125 @@
+{
+ "name": "bank.open",
+ "menu": "bank",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 12 preguntas distintas de información general que una persona le hace por teléfono a un banco y que cualquiera en el mostrador contesta: horarios, dónde hay una agencia, si abren feriados, cómo se llama quien atiende. No piden que las pasen con nadie ni tratan de su caso.",
+ "phrases": [
+  "buenas tardes necesito saber si tienen una sucursal abierta aquí en la colonia el jardín",
+  "disculpe qué hora abren los sábados",
+  "oye me gustaría saber si esta sucursal cierra por el día de la muerte",
+  "me podrían decir cuál es el nombre de la gerente de esta oficina",
+  "por favor ¿a qué hora cierran el lunes",
+  "necesito saber si tienen una agencia en la zona centro porque aquí no encuentro",
+  "quisiera saber si atienden los domingos",
+  "si no hay nadie qué hora viene alguien",
+  "oye tengo que hacer una transferencia rápida y quiero saber si me atienden ahora",
+  "hola buenas tardes ¿cómo es el horario de hoy",
+  "necesito la dirección exacta de la sucursal de la avenida principal",
+  "por favor ¿cuál es el teléfono de la zona norte"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes necesito saber si tienen una sucursal abierta aquí en la colonia el jardín": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpe qué hora abren los sábados": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me gustaría saber si esta sucursal cierra por el día de la muerte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "me podrían decir cuál es el nombre de la gerente de esta oficina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor ¿a qué hora cierran el lunes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber si tienen una agencia en la zona centro porque aquí no encuentro": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si atienden los domingos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "si no hay nadie qué hora viene alguien": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye tengo que hacer una transferencia rápida y quiero saber si me atienden ahora": {
+    "label": "Cuentas",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "hola buenas tardes ¿cómo es el horario de hoy": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito la dirección exacta de la sucursal de la avenida principal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor ¿cuál es el teléfono de la zona norte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes necesito saber si tienen una sucursal abierta aquí en la colonia el jardín": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpe qué hora abren los sábados": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me gustaría saber si esta sucursal cierra por el día de la muerte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "me podrían decir cuál es el nombre de la gerente de esta oficina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor ¿a qué hora cierran el lunes": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber si tienen una agencia en la zona centro porque aquí no encuentro": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si atienden los domingos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "si no hay nadie qué hora viene alguien": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "oye tengo que hacer una transferencia rápida y quiero saber si me atienden ahora": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola buenas tardes ¿cómo es el horario de hoy": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito la dirección exacta de la sucursal de la avenida principal": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "por favor ¿cuál es el teléfono de la zona norte": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Ahorros», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye no me pongan con ahorros, yo solo quiero hablar con atención al cliente.",
+  "pasame con atención al cliente, no con ahorros.",
+  "no me manden con ahorros, solo tengo una duda general.",
+  "oye no me la pasen con ahorros, solo quiero saber qué hora abre.",
+  "atención al cliente, no me la pasen con ahorros.",
+  "oye no me pongan con ahorros, solo me atienda alguien del banco, por favor."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye no me pongan con ahorros, yo solo quiero hablar con atención al cliente.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "pasame con atención al cliente, no con ahorros.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me manden con ahorros, solo tengo una duda general.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me la pasen con ahorros, solo quiero saber qué hora abre.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "atención al cliente, no me la pasen con ahorros.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "oye no me pongan con ahorros, solo me atienda alguien del banco, por favor.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye no me pongan con ahorros, yo solo quiero hablar con atención al cliente.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "pasame con atención al cliente, no con ahorros.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "no me manden con ahorros, solo tengo una duda general.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me la pasen con ahorros, solo quiero saber qué hora abre.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "atención al cliente, no me la pasen con ahorros.": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye no me pongan con ahorros, solo me atienda alguien del banco, por favor.": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   }
+  }
+ }
+}

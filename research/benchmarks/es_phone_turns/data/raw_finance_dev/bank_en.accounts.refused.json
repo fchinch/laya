@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.refused",
+ "menu": "bank_en",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says clearly NOT to transfer them to «Accounts», because they only want to ask something general (opening hours, a branch address) or want the agent to answer. They do NOT ask for any other department or a person.",
+ "phrases": [
+  "no i do not want to speak to accounts at all i just need to ask something quick",
+  "i need to speak to a real person not accounts because i just have a general question",
+  "please dont send me to accounts i want to ask about their hours and thats it",
+  "can you help me out without transferring me to the accounts department",
+  "i only need to ask a quick question about general info please",
+  "i am not looking for accounts i just need to ask the agent something"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "no i do not want to speak to accounts at all i just need to ask something quick": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i need to speak to a real person not accounts because i just have a general question": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "please dont send me to accounts i want to ask about their hours and thats it": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "can you help me out without transferring me to the accounts department": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i only need to ask a quick question about general info please": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not looking for accounts i just need to ask the agent something": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "no i do not want to speak to accounts at all i just need to ask something quick": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "i need to speak to a real person not accounts because i just have a general question": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "please dont send me to accounts i want to ask about their hours and thats it": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "can you help me out without transferring me to the accounts department": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i only need to ask a quick question about general info please": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not looking for accounts i just need to ask the agent something": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

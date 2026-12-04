@@ -1,0 +1,55 @@
+{
+ "name": "bank_en.online_banking.direct",
+ "menu": "bank_en",
+ "kind": "direct",
+ "intended": "Online banking",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who asks to be put through, connected or transferred to «Online banking». All of them name the department. Half are very short.",
+ "phrases": [
+  "I need to speak to the online banking department.",
+  "i need to speak with online banking please",
+  "Can you transfer me to online banking?",
+  "i need to be connected to online banking",
+  "Put me through to the online banking department now.",
+  "I need to speak with the online banking department."
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i need to speak with online banking please": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "Can you transfer me to online banking?": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need to be connected to online banking": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "Put me through to the online banking department now.": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i need to speak with online banking please": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "Can you transfer me to online banking?": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "i need to be connected to online banking": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "Put me through to the online banking department now.": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "name": "coop.open",
+ "menu": "coop",
+ "kind": "open",
+ "intended": "ninguno",
+ "cap": 6,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 12 preguntas distintas de información general que una persona le hace por teléfono a una cooperativa de ahorro y crédito y que cualquiera en el mostrador contesta: horarios, dónde hay una agencia, si abren feriados, cómo se llama quien atiende. No piden que las pasen con nadie ni tratan de su caso.",
+ "phrases": [
+  "buenas tardes querido cliente necesito saber cuáles son los horarios de atención en la sucursal central",
+  "quisiera saber si hay alguna oficina nueva en san pedro sula y cuál es el número de la gerencia",
+  "oye amiga pregúntale a algún gerente si la cooperativa abre los domingos porque necesito pagar mi crédito urgente",
+  "holaa bueno necesito el nombre del gerente que atiende este turno del día",
+  "quisiera saber cuál es el número de la oficina de cobranzas en el centro de la ciudad",
+  "buenas tardes disculpen la molestia pero necesito saber si ya arrancaron con los giros de nómina",
+  "oye necesito la dirección exacta de la agencia de zacapa para ir a retirar unos dólares",
+  "no se por qué no me deja entrar a internet pero necesito que me confirmen si mi pago fue registrado",
+  "buenas tardes le hago una consulta rápida si ustedes manejan tarjetas de crédito nueva línea",
+  "quisiera saber si en esta oficina ya están vendiendo las tarjetas de débito de seguridad",
+  "oye me podrían decir si mañana siquiera van a tener atención de caja por un momento",
+  "necesito saber qué pasadizo necesito tomar para llegar a la oficina de mensajería de la cooperativa"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "buenas tardes querido cliente necesito saber cuáles son los horarios de atención en la sucursal central": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si hay alguna oficina nueva en san pedro sula y cuál es el número de la gerencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye amiga pregúntale a algún gerente si la cooperativa abre los domingos porque necesito pagar mi crédito urgente": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "holaa bueno necesito el nombre del gerente que atiende este turno del día": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "quisiera saber cuál es el número de la oficina de cobranzas en el centro de la ciudad": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "buenas tardes disculpen la molestia pero necesito saber si ya arrancaron con los giros de nómina": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye necesito la dirección exacta de la agencia de zacapa para ir a retirar unos dólares": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no se por qué no me deja entrar a internet pero necesito que me confirmen si mi pago fue registrado": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "buenas tardes le hago una consulta rápida si ustedes manejan tarjetas de crédito nueva línea": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si en esta oficina ya están vendiendo las tarjetas de débito de seguridad": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me podrían decir si mañana siquiera van a tener atención de caja por un momento": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito saber qué pasadizo necesito tomar para llegar a la oficina de mensajería de la cooperativa": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "buenas tardes querido cliente necesito saber cuáles son los horarios de atención en la sucursal central": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si hay alguna oficina nueva en san pedro sula y cuál es el número de la gerencia": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye amiga pregúntale a algún gerente si la cooperativa abre los domingos porque necesito pagar mi crédito urgente": {
+    "label": "Atención al socio",
+    "raw": "{ \"label\": \"Atención al socio\" }"
+   },
+   "holaa bueno necesito el nombre del gerente que atiende este turno del día": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber cuál es el número de la oficina de cobranzas en el centro de la ciudad": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "buenas tardes disculpen la molestia pero necesito saber si ya arrancaron con los giros de nómina": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "oye necesito la dirección exacta de la agencia de zacapa para ir a retirar unos dólares": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no se por qué no me deja entrar a internet pero necesito que me confirmen si mi pago fue registrado": {
+    "label": "Cobros",
+    "raw": "{ \"label\": \"Cobros\" }"
+   },
+   "buenas tardes le hago una consulta rápida si ustedes manejan tarjetas de crédito nueva línea": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quisiera saber si en esta oficina ya están vendiendo las tarjetas de débito de seguridad": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye me podrían decir si mañana siquiera van a tener atención de caja por un momento": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "necesito saber qué pasadizo necesito tomar para llegar a la oficina de mensajería de la cooperativa": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   }
+  }
+ }
+}

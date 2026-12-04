@@ -1,0 +1,51 @@
+{"id": "hc2-001", "text": "Necesito una certificación de que pertenezco a la cooperativa.", "gold": "Afiliación", "tags": [], "source_row": 99}
+{"id": "hc2-002", "text": "¿La cooperativa tiene presencia en todo el departamento?", "gold": "ninguno", "tags": [], "source_row": 101}
+{"id": "hc2-003", "text": "Quiero hablar con el mismo asesor que me atendió ayer.", "gold": "Atención al socio", "tags": [], "source_row": 102}
+{"id": "hc2-004", "text": "Quiero cambiar mi firma registrada como miembro.", "gold": "Afiliación", "tags": [], "source_row": 104}
+{"id": "hc2-005", "text": "Mi libreta tiene un saldo diferente al que me dijeron en caja.", "gold": "Ahorros", "tags": [], "source_row": 106}
+{"id": "hc2-006", "text": "¿El préstamo tiene un seguro en caso de fallecimiento?", "gold": "Créditos", "tags": [], "source_row": 107}
+{"id": "hc2-007", "text": "Disculpe, ¿es la cooperativa o una empresa diferente?", "gold": "ninguno", "tags": [], "source_row": 110}
+{"id": "hc2-008", "text": "¿Qué pasa con mis aportes si fallezco?", "gold": "Ahorros", "tags": [], "source_row": 112}
+{"id": "hc2-009", "text": "Ya conseguí el documento, no hace falta continuar.", "gold": "colgar", "tags": [], "source_row": 113}
+{"id": "hc2-010", "text": "Me interesa ahorrar en dólares dentro de la cooperativa.", "gold": "Ahorros", "tags": [], "source_row": 114}
+{"id": "hc2-011", "text": "Quiero solicitar una suspensión temporal de los cobros por incapacidad laboral.", "gold": "Cobros", "tags": [], "source_row": 115}
+{"id": "hc2-012", "text": "Bueno, ahí quedamos entonces, hasta más ver.", "gold": "colgar", "tags": [], "source_row": 116}
+{"id": "hc2-013", "text": "Listo, no hay pendiente de mi lado, hasta otra.", "gold": "colgar", "tags": [], "source_row": 117}
+{"id": "hc2-014", "text": "¿Por qué me reportaron como moroso si había un acuerdo vigente?", "gold": "Cobros", "tags": [], "source_row": 118}
+{"id": "hc2-015", "text": "¿Tienen una línea de crédito para emergencias médicas?", "gold": "Créditos", "tags": [], "source_row": 122}
+{"id": "hc2-016", "text": "Quisiera dejar una sugerencia sobre cómo están atendiendo en ventanilla.", "gold": "Atención al socio", "tags": [], "source_row": 125}
+{"id": "hc2-017", "text": "Necesito que un funcionario me atienda por teléfono y no por mensajes.", "gold": "Atención al socio", "tags": [], "source_row": 129}
+{"id": "hc2-018", "text": "¿Hay un buzón de sugerencias en la entrada?", "gold": "ninguno", "tags": [], "source_row": 130}
+{"id": "hc2-019", "text": "¿Tienen una agencia por el parque central?", "gold": "ninguno", "tags": [], "source_row": 131}
+{"id": "hc2-020", "text": "Me tengo que bajar del bus, hablamos después.", "gold": "colgar", "tags": [], "source_row": 135}
+{"id": "hc2-021", "text": "Me descontaron la cuota tarde y ahora me cargaron penalidad.", "gold": "Cobros", "tags": [], "source_row": 137}
+{"id": "hc2-022", "text": "¿Piden constancia de antecedentes para hacerse asociado?", "gold": "Afiliación", "tags": [], "source_row": 141}
+{"id": "hc2-023", "text": "Me interesa un ahorro programado para vacaciones.", "gold": "Ahorros", "tags": [], "source_row": 142}
+{"id": "hc2-024", "text": "¿Me comunica con el responsable de atender a los asociados?", "gold": "Atención al socio", "tags": [], "source_row": 145}
+{"id": "hc2-025", "text": "Quiero que los rendimientos del plazo fijo se pasen a mi ahorro ordinario.", "gold": "Ahorros", "tags": [], "source_row": 147}
+{"id": "hc2-026", "text": "Muy gentil de su parte, terminamos la comunicación.", "gold": "colgar", "tags": [], "source_row": 148}
+{"id": "hc2-027", "text": "¿Me confirma si hoy están trabajando normalmente?", "gold": "ninguno", "tags": [], "source_row": 149}
+{"id": "hc2-028", "text": "El recibo del abono a la deuda vencida no aparece registrado.", "gold": "Cobros", "tags": [], "source_row": 152}
+{"id": "hc2-029", "text": "No consigo que alguien de la cooperativa me dé una explicación.", "gold": "Atención al socio", "tags": [], "source_row": 158}
+{"id": "hc2-030", "text": "¿Los intereses del ahorro se capitalizan cada mes?", "gold": "Ahorros", "tags": [], "source_row": 159}
+{"id": "hc2-031", "text": "Quiero solicitar mi retiro definitivo como socio.", "gold": "Afiliación", "tags": [], "source_row": 160}
+{"id": "hc2-032", "text": "Me gustaría cambiar de fiador en el crédito vigente.", "gold": "Créditos", "tags": [], "source_row": 162}
+{"id": "hc2-033", "text": "Tengo un crédito con garantía de vehículo y quiero liberar esa garantía.", "gold": "Créditos", "tags": [], "source_row": 164}
+{"id": "hc2-034", "text": "¿Puedo pagar la deuda vencida en dos partes esta semana?", "gold": "Cobros", "tags": [], "source_row": 167}
+{"id": "hc2-035", "text": "Me dejaron un aviso de cobranza en la casa de mis padres.", "gold": "Cobros", "tags": [], "source_row": 168}
+{"id": "hc2-036", "text": "¿La afiliación se puede hacer sin ir a una oficina?", "gold": "Afiliación", "tags": [], "source_row": 169}
+{"id": "hc2-037", "text": "¿Puedo mover fondos de mi ahorro corriente al fondo de aportaciones?", "gold": "Ahorros", "tags": [], "source_row": 171}
+{"id": "hc2-038", "text": "Gracias, ya puedo cerrar esta llamada.", "gold": "colgar", "tags": [], "source_row": 172}
+{"id": "hc2-039", "text": "Ya me llamaron de la oficina, no necesito seguir aquí.", "gold": "colgar", "tags": [], "source_row": 173}
+{"id": "hc2-040", "text": "Quiero un préstamo para sembrar en la próxima temporada.", "gold": "Créditos", "tags": [], "source_row": 174}
+{"id": "hc2-041", "text": "Me comprometí a pagar ayer pero no pude, necesito reprogramar el acuerdo.", "gold": "Cobros", "tags": [], "source_row": 175}
+{"id": "hc2-042", "text": "¿Puedo elegir cuotas semanales en lugar de mensuales?", "gold": "Créditos", "tags": [], "source_row": 176}
+{"id": "hc2-043", "text": "¿Me financian un negocio que apenas va a comenzar?", "gold": "Créditos", "tags": [], "source_row": 179}
+{"id": "hc2-044", "text": "¿Cuál es el número de la central telefónica?", "gold": "ninguno", "tags": [], "source_row": 180}
+{"id": "hc2-045", "text": "¿Pueden asociarse dos personas de la misma familia?", "gold": "Afiliación", "tags": [], "source_row": 182}
+{"id": "hc2-046", "text": "¿Me puede asignar un ejecutivo para conversar?", "gold": "Atención al socio", "tags": [], "source_row": 185}
+{"id": "hc2-047", "text": "¿Quién está a cargo del servicio a los miembros?", "gold": "Atención al socio", "tags": [], "source_row": 189}
+{"id": "hc2-048", "text": "Quiero saber si ya revisaron mi capacidad de pago.", "gold": "Créditos", "tags": [], "source_row": 193}
+{"id": "hc2-049", "text": "¿Se puede entrar al edificio con niños?", "gold": "ninguno", "tags": [], "source_row": 194}
+{"id": "hc2-050", "text": "¿Hay que vivir en este municipio para poder asociarse?", "gold": "Afiliación", "tags": [], "source_row": 197}
+{"id": "hc2-051", "text": "¿Hay una cuenta de ahorro infantil para mi nieta?", "gold": "Ahorros", "tags": [], "source_row": 198}

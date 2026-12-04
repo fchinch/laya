@@ -1,0 +1,107 @@
+{
+ "name": "coop.afiliacion.indirect",
+ "menu": "coop",
+ "kind": "indirect",
+ "intended": "Afiliación",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: hacerse socio, los requisitos para afiliarse, o actualizar sus datos de socio. Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "necesito afiliarme a la cooperativa pero tengo duda sobre si ya cuento con la cédula y el recibo de luz para ser socio",
+  "oye quería actualizar mis datos de contacto porque ya tengo nuevo celular pero no encuentro el formulario en la web",
+  "quién me atiende urgente por favor estoy en las oficinas de este momento y necesito afiliar a mi esposa",
+  "buenas tardes disculpen el papeleo se me hizo un poco confuso la primera vez que me afilí y ahora quiero regularizar",
+  "necesito que me avisen si ya me aprobaron la solicitud de membresía porque me dijeron que enviaran un correo y no lo veo",
+  "hola me cambié de dirección y ahora quiero actualizar mi domicilio en el sistema porque llevo dos años igual",
+  "pueden asesorarme un momento por favor me dijeron que para ser socio debe ser titular de la cuenta y no se si aplica esto",
+  "quiero regularizar mi situación como socio por favor porque hace tres meses no me aceptaron el papeleo y no entiendo por qué",
+  "necesito afiliarme urgentemente porque necesito sacar un crédito para mi negocio pero me dicen que debo ser socio primero",
+  "buenas tardes estoy llamando para pedir mi nueva tarjeta porque cambió mi número de documento y necesito actualizar los datos"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "necesito afiliarme a la cooperativa pero tengo duda sobre si ya cuento con la cédula y el recibo de luz para ser socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quería actualizar mis datos de contacto porque ya tengo nuevo celular pero no encuentro el formulario en la web": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quién me atiende urgente por favor estoy en las oficinas de este momento y necesito afiliar a mi esposa": {
+    "label": "Atención al socio",
+    "raw": "{\"label\": \"Atención al socio\"}"
+   },
+   "buenas tardes disculpen el papeleo se me hizo un poco confuso la primera vez que me afilí y ahora quiero regularizar": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me avisen si ya me aprobaron la solicitud de membresía porque me dijeron que enviaran un correo y no lo veo": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola me cambié de dirección y ahora quiero actualizar mi domicilio en el sistema porque llevo dos años igual": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pueden asesorarme un momento por favor me dijeron que para ser socio debe ser titular de la cuenta y no se si aplica esto": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "quiero regularizar mi situación como socio por favor porque hace tres meses no me aceptaron el papeleo y no entiendo por qué": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito afiliarme urgentemente porque necesito sacar un crédito para mi negocio pero me dicen que debo ser socio primero": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "buenas tardes estoy llamando para pedir mi nueva tarjeta porque cambió mi número de documento y necesito actualizar los datos": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Tarjetas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "necesito afiliarme a la cooperativa pero tengo duda sobre si ya cuento con la cédula y el recibo de luz para ser socio": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "oye quería actualizar mis datos de contacto porque ya tengo nuevo celular pero no encuentro el formulario en la web": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quién me atiende urgente por favor estoy en las oficinas de este momento y necesito afiliar a mi esposa": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "buenas tardes disculpen el papeleo se me hizo un poco confuso la primera vez que me afilí y ahora quiero regularizar": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito que me avisen si ya me aprobaron la solicitud de membresía porque me dijeron que enviaran un correo y no lo veo": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "hola me cambié de dirección y ahora quiero actualizar mi domicilio en el sistema porque llevo dos años igual": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "pueden asesorarme un momento por favor me dijeron que para ser socio debe ser titular de la cuenta y no se si aplica esto": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "quiero regularizar mi situación como socio por favor porque hace tres meses no me aceptaron el papeleo y no entiendo por qué": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito afiliarme urgentemente porque necesito sacar un crédito para mi negocio pero me dicen que debo ser socio primero": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "buenas tardes estoy llamando para pedir mi nueva tarjeta porque cambió mi número de documento y necesito actualizar los datos": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

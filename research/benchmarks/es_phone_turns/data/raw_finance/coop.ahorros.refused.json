@@ -1,0 +1,71 @@
+{
+ "name": "coop.ahorros.refused",
+ "menu": "coop",
+ "kind": "refused",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a una cooperativa de ahorro y crédito y dice claramente que NO la pasen con «Ahorros», porque solo quiere hacer una pregunta general (horario, dirección de una agencia) o que le conteste quien la atendió. NO pide ningún otro departamento ni una persona.",
+ "phrases": [
+  "oye disculpen por favor no me la pasen con ahorros porque solo tengo una consulta general",
+  "holaa disculpen no me transfieran ahorros porfa solo necesito informacion de horarios o direcciones de sucursales",
+  "disculpen si pueden atenderme porfa que no me la pasen a ahorros ya que necesito informacion general",
+  "hola disculpen me llamo a esta linea pero no me pasen ahorros porfa solo quisiera una aclaracion",
+  "oye buenos dias disculpen por favor no me conecten con ahorros solo necesito saber horario de atención",
+  "hola disculpen por favor me podrian atenderme sin que me la pasen a ahorros solo tengo una duda"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "oye disculpen por favor no me la pasen con ahorros porque solo tengo una consulta general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "holaa disculpen no me transfieran ahorros porfa solo necesito informacion de horarios o direcciones de sucursales": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "disculpen si pueden atenderme porfa que no me la pasen a ahorros ya que necesito informacion general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola disculpen me llamo a esta linea pero no me pasen ahorros porfa solo quisiera una aclaracion": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "oye buenos dias disculpen por favor no me conecten con ahorros solo necesito saber horario de atención": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "hola disculpen por favor me podrian atenderme sin que me la pasen a ahorros solo tengo una duda": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "oye disculpen por favor no me la pasen con ahorros porque solo tengo una consulta general": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "holaa disculpen no me transfieran ahorros porfa solo necesito informacion de horarios o direcciones de sucursales": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "disculpen si pueden atenderme porfa que no me la pasen a ahorros ya que necesito informacion general": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hola disculpen me llamo a esta linea pero no me pasen ahorros porfa solo quisiera una aclaracion": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "oye buenos dias disculpen por favor no me conecten con ahorros solo necesito saber horario de atención": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "hola disculpen por favor me podrian atenderme sin que me la pasen a ahorros solo tengo una duda": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank.banca_en_linea.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Banca en línea",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Banca en línea». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "hola buenos días quiero hablar con banca en línea por favor",
+  "pase con banca en línea que necesito",
+  "buenas tardes quería comunicarme con banca en línea",
+  "banca en línea por favor con el señor gómez",
+  "necesito que me conecten con banca en línea",
+  "alo banco banco en línea con el departamento"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola buenos días quiero hablar con banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "pase con banca en línea que necesito": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "buenas tardes quería comunicarme con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "banca en línea por favor con el señor gómez": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me conecten con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "alo banco banco en línea con el departamento": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola buenos días quiero hablar con banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "pase con banca en línea que necesito": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "buenas tardes quería comunicarme con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "banca en línea por favor con el señor gómez": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me conecten con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "alo banco banco en línea con el departamento": {
+    "label": "Banca en línea",
+    "raw": "{ \"label\": \"Banca en línea\" }"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.loans.needs-with-no",
+ "menu": "bank_en",
+ "kind": "needs-with-no",
+ "intended": "Loans",
+ "cap": 3,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank about this: a personal, home or car loan: applying, the requirements for their case, disbursement, the loan balance or installment (not late payments). In ALL of them the problem is stated with a negation (\"I can't\", \"it doesn't\", \"I never got\", \"I don't have\"), and they DO need help with it. They do not name any department.",
+ "phrases": [
+  "i cant log into my account online to check how much i owe on the personal loan i took out last year",
+  "it doesnt look like the funds for my car loan disbursement were applied to the account even though i got the confirmation text",
+  "i never got a statement in the mail with the current loan balance or the next payment due date attached to it",
+  "i dont have the document they said was required to finish processing the application for the new home loan",
+  "i cant figure out how to make a payment on the installment plan for the balance i owe for the car",
+  "i dont see where i can view the specific breakdown of charges or interest on my loan balance online"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "i cant log into my account online to check how much i owe on the personal loan i took out last year": {
+    "label": "Online banking",
+    "raw": "{\"label\": \"Online banking\"}"
+   },
+   "it doesnt look like the funds for my car loan disbursement were applied to the account even though i got the confirmation text": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i never got a statement in the mail with the current loan balance or the next payment due date attached to it": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i dont have the document they said was required to finish processing the application for the new home loan": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i cant figure out how to make a payment on the installment plan for the balance i owe for the car": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Créditos\"}"
+   },
+   "i dont see where i can view the specific breakdown of charges or interest on my loan balance online": {
+    "label": "Loans",
+    "raw": "{\"label\": \"Loans\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "i cant log into my account online to check how much i owe on the personal loan i took out last year": {
+    "label": "Online banking",
+    "raw": "{ \"label\": \"Online banking\" }"
+   },
+   "it doesnt look like the funds for my car loan disbursement were applied to the account even though i got the confirmation text": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i never got a statement in the mail with the current loan balance or the next payment due date attached to it": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i dont have the document they said was required to finish processing the application for the new home loan": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i cant figure out how to make a payment on the installment plan for the balance i owe for the car": {
+    "label": "Loans",
+    "raw": "{\n  \"label\": \"Loans\"\n}"
+   },
+   "i dont see where i can view the specific breakdown of charges or interest on my loan balance online": {
+    "label": "Loans",
+    "raw": "{ \"label\": \"Loans\" }"
+   }
+  }
+ }
+}

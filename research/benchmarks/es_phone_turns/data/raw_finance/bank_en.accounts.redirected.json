@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.accounts.redirected",
+ "menu": "bank_en",
+ "kind": "redirected",
+ "intended": "Accounts",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person calling a bank who says it is NOT for «Cards» and, in the same sentence, asks for or explains that they need this: their savings or checking account: opening one, the balance, a statement, a deposit or a transfer that did not arrive. What they need is clear.",
+ "phrases": [
+  "hey i need help with my checking account opening balance statement",
+  "no i am not calling about cards i need my savings account balance",
+  "i have a savings account and i need a statement for my check",
+  "i need to make a deposit into my savings account but the transfer hasnt arrived",
+  "i did not receive my statement yet and i need it urgently for my checking account",
+  "i am calling about my savings account and i need a deposit confirmed"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hey i need help with my checking account opening balance statement": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "no i am not calling about cards i need my savings account balance": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i have a savings account and i need a statement for my check": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to make a deposit into my savings account but the transfer hasnt arrived": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "i did not receive my statement yet and i need it urgently for my checking account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i am calling about my savings account and i need a deposit confirmed": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hey i need help with my checking account opening balance statement": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "no i am not calling about cards i need my savings account balance": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   },
+   "i have a savings account and i need a statement for my check": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i need to make a deposit into my savings account but the transfer hasnt arrived": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i did not receive my statement yet and i need it urgently for my checking account": {
+    "label": "Accounts",
+    "raw": "{\"label\": \"Accounts\"}"
+   },
+   "i am calling about my savings account and i need a deposit confirmed": {
+    "label": "Accounts",
+    "raw": "{ \"label\": \"Accounts\" }"
+   }
+  }
+ }
+}

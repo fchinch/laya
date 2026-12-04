@@ -1,0 +1,107 @@
+{
+ "name": "bank_en.human",
+ "menu": "bank_en",
+ "kind": "human",
+ "intended": "Customer service",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 10 different sentences from a person calling a bank, answered by an automated agent, who asks to talk to a person, a representative or an agent, WITHOUT saying which department or why.",
+ "phrases": [
+  "hold on a sec i need to talk to someone",
+  "is there a human i can speak with right now",
+  "i need to speak to an agent i cant do this over the phone",
+  "i want a representative please put me through to them",
+  "i need to speak with a person right now",
+  "can i please get a live operator on the line",
+  "im sorry this is for an agent not a machine",
+  "i need to talk to someone who actually works here",
+  "i dont want to do this automated thing anymore",
+  "put me on the phone with a person thank you"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hold on a sec i need to talk to someone": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "is there a human i can speak with right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to speak to an agent i cant do this over the phone": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i want a representative please put me through to them": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to speak with a person right now": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "can i please get a live operator on the line": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "im sorry this is for an agent not a machine": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i need to talk to someone who actually works here": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   },
+   "i dont want to do this automated thing anymore": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   },
+   "put me on the phone with a person thank you": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Servicio al cliente\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hold on a sec i need to talk to someone": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "is there a human i can speak with right now": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak to an agent i cant do this over the phone": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i want a representative please put me through to them": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "i need to speak with a person right now": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "can i please get a live operator on the line": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "im sorry this is for an agent not a machine": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i need to talk to someone who actually works here": {
+    "label": "Customer service",
+    "raw": "{ \"label\": \"Customer service\" }"
+   },
+   "i dont want to do this automated thing anymore": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   },
+   "put me on the phone with a person thank you": {
+    "label": "Customer service",
+    "raw": "{\"label\": \"Customer service\"}"
+   }
+  }
+ }
+}

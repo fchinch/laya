@@ -1,0 +1,71 @@
+{
+ "name": "bank_en.negated-hangup",
+ "menu": "bank_en",
+ "kind": "negated-hangup",
+ "intended": "ninguno",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Write 6 different sentences from a person on a call to a bank asking NOT to be hung up on, or saying they are not done yet. Each has a clear negation.",
+ "phrases": [
+  "you cannot hang up on me right now",
+  "please dont put me on hold or hang up",
+  "i am not finished talking about this yet",
+  "no i am not done with you",
+  "you gotta let me finish what i am saying",
+  "i am not letting you go until we are done here"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "you cannot hang up on me right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please dont put me on hold or hang up": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not finished talking about this yet": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "no i am not done with you": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you gotta let me finish what i am saying": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not letting you go until we are done here": {
+    "label": "colgar",
+    "raw": "{\"label\": \"colgar\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "you cannot hang up on me right now": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "please dont put me on hold or hang up": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not finished talking about this yet": {
+    "label": "ninguno",
+    "raw": "{ \"label\": \"ninguno\" }"
+   },
+   "no i am not done with you": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "you gotta let me finish what i am saying": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "i am not letting you go until we are done here": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   }
+  }
+ }
+}

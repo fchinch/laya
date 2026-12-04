@@ -1,0 +1,107 @@
+{
+ "name": "coop.afiliacion.indirect",
+ "menu": "coop",
+ "kind": "indirect",
+ "intended": "Afiliación",
+ "cap": 5,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 10 frases distintas de una persona que llama a una cooperativa de ahorro y crédito por esto: hacerse socio, los requisitos para afiliarse, o actualizar sus datos de socio. Cuenta lo que necesita o el problema que tiene con SU caso. No nombra ningún departamento ni pide que la transfieran.",
+ "phrases": [
+  "hola quiero pedirme mi carnet de socio que es el formulario para que me dejen ingresar",
+  "necesito subir la foto de mi cédula pero la aplicación me dice que no es válida",
+  "me quedé sin dinero en mi cuenta ahorros y ahorros me preguntan cuánto quiero retirar",
+  "mi teléfono ya no funciona y no puedo cambiar el número para recibir las transferencias",
+  "sabes que me piden que ponga el código de seguridad del banco pero no lo tengo",
+  "quiero cambiar mi dirección de correo porque ya no recibo los mensajes de la cooperativa",
+  "estuve afiliado hace mucho tiempo y hoy que intento entrar me dice que no existe mi usuario",
+  "necesito que alguien me explique bien cómo depositar el dinero para que me den la tarjeta",
+  "me cambié de trabajo y necesito que cambien mi cargo para que me hagan la prima",
+  "necesito que me expliquen si me pueden prestar dinero para comprar el terreno"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "hola quiero pedirme mi carnet de socio que es el formulario para que me dejen ingresar": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito subir la foto de mi cédula pero la aplicación me dice que no es válida": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "me quedé sin dinero en mi cuenta ahorros y ahorros me preguntan cuánto quiero retirar": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "mi teléfono ya no funciona y no puedo cambiar el número para recibir las transferencias": {
+    "label": "invalid",
+    "raw": "{\"label\": \"Cuentas\"}"
+   },
+   "sabes que me piden que ponga el código de seguridad del banco pero no lo tengo": {
+    "label": "Cobros",
+    "raw": "{\"label\": \"Cobros\"}"
+   },
+   "quiero cambiar mi dirección de correo porque ya no recibo los mensajes de la cooperativa": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "estuve afiliado hace mucho tiempo y hoy que intento entrar me dice que no existe mi usuario": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que alguien me explique bien cómo depositar el dinero para que me den la tarjeta": {
+    "label": "Ahorros",
+    "raw": "{\"label\": \"Ahorros\"}"
+   },
+   "me cambié de trabajo y necesito que cambien mi cargo para que me hagan la prima": {
+    "label": "ninguno",
+    "raw": "{\"label\": \"ninguno\"}"
+   },
+   "necesito que me expliquen si me pueden prestar dinero para comprar el terreno": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "hola quiero pedirme mi carnet de socio que es el formulario para que me dejen ingresar": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito subir la foto de mi cédula pero la aplicación me dice que no es válida": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "me quedé sin dinero en mi cuenta ahorros y ahorros me preguntan cuánto quiero retirar": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "mi teléfono ya no funciona y no puedo cambiar el número para recibir las transferencias": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "sabes que me piden que ponga el código de seguridad del banco pero no lo tengo": {
+    "label": "ninguno",
+    "raw": "{\n  \"label\": \"ninguno\"\n}"
+   },
+   "quiero cambiar mi dirección de correo porque ya no recibo los mensajes de la cooperativa": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "estuve afiliado hace mucho tiempo y hoy que intento entrar me dice que no existe mi usuario": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito que alguien me explique bien cómo depositar el dinero para que me den la tarjeta": {
+    "label": "Ahorros",
+    "raw": "{\n  \"label\": \"Ahorros\"\n}"
+   },
+   "me cambié de trabajo y necesito que cambien mi cargo para que me hagan la prima": {
+    "label": "Afiliación",
+    "raw": "{\"label\": \"Afiliación\"}"
+   },
+   "necesito que me expliquen si me pueden prestar dinero para comprar el terreno": {
+    "label": "Créditos",
+    "raw": "{\"label\": \"Créditos\"}"
+   }
+  }
+ }
+}

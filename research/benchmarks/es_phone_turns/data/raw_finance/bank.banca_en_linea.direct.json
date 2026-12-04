@@ -1,0 +1,218 @@
+{
+ "name": "bank.banca_en_linea.direct",
+ "menu": "bank",
+ "kind": "direct",
+ "intended": "Banca en línea",
+ "cap": 2,
+ "writer": "glm-4.7-flash:q8_0",
+ "prompt": "Escribí 6 frases distintas de una persona que llama a un banco y pide que la pasen, comuniquen o transfieran con el área de «Banca en línea». Todas nombran el área. La mitad son muy cortas.",
+ "phrases": [
+  "necesito hablar con la banca en línea para que me pasen",
+  "muy rápido pasenme con banca en línea por favor",
+  "estoy intentando entrar al sistema y no puedo, banca en línea, pasen",
+  "por favor, con quién de la banca en línea hablo ahora mismo",
+  "necesito con urgencia alguien del área de banca en línea me ayude",
+  "la banca en línea no me deja entrar, conecten con el departamento",
+  "con el área de banca en línea por favor",
+  "tengo que entrar a banca en línea pero me da error, hablen con ellos",
+  "el sistema de banca en línea está caído, por favor comuníquenme",
+  "hablen con el módulo de banca en línea, es importante",
+  "con la banca en línea me hablan, necesito que me transferan",
+  "está todo en banca en línea, la pasan con el sistema",
+  "hablen con el departamento de banca en línea, urgente",
+  "necesito que la banca en línea me ayude a loguearme",
+  "con el área de banca en línea me conecto, por favor",
+  "por favor, pasenme con banca en línea, es de noche y no puedo",
+  "con el área de banca en línea tengo un problema",
+  "pasenme al sistema de banca en línea, estoy bloqueada",
+  "necesito que me pasen con banca en línea, por favor",
+  "estoy esperando que me pasen con banca en línea",
+  "necesito hablar con el sistema de banca en línea ya",
+  "banca en línea por favor, necesito una solución urgente",
+  "con el área de banca en línea me transfieren, por favor",
+  "necesito que me pasen con banca en línea para hacer",
+  "por favor hablen con banca en línea, estoy bloqueada"
+ ],
+ "readings": {
+  "glm-4.7-flash:q8_0": {
+   "necesito hablar con la banca en línea para que me pasen": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "muy rápido pasenme con banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "estoy intentando entrar al sistema y no puedo, banca en línea, pasen": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor, con quién de la banca en línea hablo ahora mismo": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito con urgencia alguien del área de banca en línea me ayude": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "la banca en línea no me deja entrar, conecten con el departamento": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con el área de banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "tengo que entrar a banca en línea pero me da error, hablen con ellos": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "el sistema de banca en línea está caído, por favor comuníquenme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "hablen con el módulo de banca en línea, es importante": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con la banca en línea me hablan, necesito que me transferan": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "está todo en banca en línea, la pasan con el sistema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "hablen con el departamento de banca en línea, urgente": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que la banca en línea me ayude a loguearme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor, pasenme con banca en línea, es de noche y no puedo": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con el área de banca en línea tengo un problema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "pasenme al sistema de banca en línea, estoy bloqueada": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me pasen con banca en línea, por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "estoy esperando que me pasen con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito hablar con el sistema de banca en línea ya": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "banca en línea por favor, necesito una solución urgente": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor hablen con banca en línea, estoy bloqueada": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  },
+  "qwen3.6:35b-a3b-q8_0": {
+   "necesito hablar con la banca en línea para que me pasen": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "muy rápido pasenme con banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "estoy intentando entrar al sistema y no puedo, banca en línea, pasen": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor, con quién de la banca en línea hablo ahora mismo": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito con urgencia alguien del área de banca en línea me ayude": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "la banca en línea no me deja entrar, conecten con el departamento": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con el área de banca en línea por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "tengo que entrar a banca en línea pero me da error, hablen con ellos": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "el sistema de banca en línea está caído, por favor comuníquenme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "hablen con el módulo de banca en línea, es importante": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con la banca en línea me hablan, necesito que me transferan": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "está todo en banca en línea, la pasan con el sistema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "hablen con el departamento de banca en línea, urgente": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que la banca en línea me ayude a loguearme": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor, pasenme con banca en línea, es de noche y no puedo": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "con el área de banca en línea tengo un problema": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "pasenme al sistema de banca en línea, estoy bloqueada": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito que me pasen con banca en línea, por favor": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "estoy esperando que me pasen con banca en línea": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "necesito hablar con el sistema de banca en línea ya": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "banca en línea por favor, necesito una solución urgente": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   },
+   "por favor hablen con banca en línea, estoy bloqueada": {
+    "label": "Banca en línea",
+    "raw": "{\"label\": \"Banca en línea\"}"
+   }
+  }
+ }
+}
